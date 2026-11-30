@@ -1,0 +1,60 @@
+{
+  "id": "c70d36d3-1464-47aa-b1dd-d387e7536fd7",
+  "owner": {
+    "agentId": "main",
+    "sessionKey": "agent:main:main",
+    "accountId": "default"
+  },
+  "agentId": "main",
+  "name": "Morning clips digest (8:15 AM)",
+  "description": "Daily Telegram digest of clip views and Vyro status (views, approvals, earnings, time left)",
+  "enabled": true,
+  "createdAtMs": 1792723168030,
+  "schedule": {
+    "kind": "cron",
+    "expr": "15 8 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "TELEGRAM HYGIENE (William, 2026-11-08): Send at most ONE message per run, and only for a finished result, a failure, or a decision William must make. Never send progress, status or 'in progress / retrying / working on it / digest follows' messages, and do not use the message tool mid-run for progress. ALWAYS SEND (William, 2026-11-08): this job must send its one message every run, even on a slow day or when nothing changed; a one-line 'no change' with the key numbers is correct. Never reply NO_REPLY for this job. It is a routine report he wants to see daily. When a decision is needed, name the specific clip or item and offer 2-3 clear options so he can answer in one word.\n\nBuild William's morning clips digest. (1) Run via exec: python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/sync_results.py ; then python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/sync_results.py --report . Then run python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/sync_buffer.py (restored 2026-11-22; trimmed: skips posts sent more than 72 h ago, stops on the first HTTP 429, never use --all). If it exits with HTTP 429 or a quota limit, do not retry: read the latest rows of projects/clips/buffer-snapshots.csv instead and say the Buffer numbers are stale, with the last sync date. Otherwise report Buffer numbers as current. Buffer metrics lag the platforms, so say so when a number looks low. Include a compact line per PUBLISHED post; compare platforms for the same clip (thin evidence while n is small); list scheduled posts only as a count with the next go-live time. William confirmed 2026-10-23 that the six YouTube Shorts have NO distribution (0 views): do not treat that as a content verdict. (2) Using the browser tool (default profile, already signed in), open https://app.vyro.com/campaigns/add-clips and read the My campaigns cards (Earned, Views, Left, Paid out %) and 'My submissions' counts (Pending / Approved) for each campaign. READ ONLY: never click Submit post, Join, payouts, connect, cash out, invite or settings, and never type into a form. Use ONE tab; if the Vyro tab is in use by another job, skip this step and say so. If a per-post list or status is visible, note any REJECTED post and the reason. CURRENT SUBMISSIONS (as of 2026-10-24): one YouTube post (MW4) from Oct 22, plus mw4-01 TikTok (submitted 2026-10-23 ~9:25 PM ET) and mw4-01 Instagram (~9:30 PM ET). Report each as still pending, approved or rejected, with hours since submission. If a post is newly approved, record first seen now (true time is between the previous check and now). Append one line to vyro-snapshots.csv (ts_et,campaign,earned,vyro_views,pending,approved,days_left,paid_out_pct). (3) RELEASING THE QUEUE: do NOT submit anything yourself. If Approved is 1 or more and projects/clips/vyro-submissions.json or buffer-state.json shows live posts not yet submitted, make sure automation f24e4bed-cce9-41c4-9c16-c0365ae54b1b ('Vyro submit sweeper (10 min)'; supersedes the old hourly 768c132c job, which stays disabled) is enabled, and force-run it once, then say so in the digest. YouTube clips 4-6 (MvAUQTqSJMQ, 5u1X6MOG_3Q, 8CUJx3OjL_4) are on HOLD: they have zero distribution, so submitting them earns nothing; do not submit them unless William says so. Do NOT contact Vyro support. If any unexpected prompt, terms, payment or identity request appears, stop and tell William. (4) Send William ONE Telegram message under 190 words, plain text: FIRST the Vyro approval status (each pending submission, hours since submitted, approved/pending/rejected) and whether the submit queue was released; then a compact per-post list (clip, platform, views, % of the 5,000 threshold); Vyro totals (earned, days left, % budget paid out); anything rejected or stalled; and one honest observation labelled thin evidence while there are fewer than ~10 posts per pattern. Never state conclusions the numbers do not support.",
+    "lightContext": true,
+    "toolsAllow": [
+      "*"
+    ],
+    "model": "anthropic/claude-sonnet-5-5"
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "5390086974"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "account",
+    "ownerSessionKey": "agent:main:main",
+    "ownerAccountId": "default"
+  },
+  "state": {
+    "nextRunAtMs": 1795353300000,
+    "lastRunAtMs": 1795266900055,
+    "lastRunStatus": "ok",
+    "lastStatus": "ok",
+    "lastDurationMs": 23152,
+    "lastDelivered": true,
+    "lastDeliveryStatus": "delivered",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 0,
+    "consecutiveSkipped": 0
+  },
+  "updatedAtMs": 1795352778121,
+  "configRevision": "sha256:cYbnfJfaR_lvv1d996VDeZlB0K0RKAmLoMQWI7-2ENM",
+  "nextRunAtMs": 1795353300000,
+  "lastRunAtMs": 1795266900055,
+  "lastRunStatus": "ok",
+  "lastDelivered": true,
+  "lastDeliveryStatus": "delivered",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}

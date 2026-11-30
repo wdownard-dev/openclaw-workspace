@@ -1,0 +1,64 @@
+{
+  "id": "5d74728f-89d4-4456-a88c-d9ca8eae2b57",
+  "owner": {
+    "agentId": "main",
+    "sessionKey": "agent:main:main",
+    "accountId": "default"
+  },
+  "agentId": "main",
+  "name": "Clip stats snapshot (twice daily)",
+  "description": "Snapshots public YouTube views (sync_results.py). Buffer sync (sync_buffer.py, trimmed) restored 2026-11-22 after the quota reset (about 11/22 18:30 ET); a 429 is ignored silently. Telegram only on threshold crossing or errors.",
+  "enabled": true,
+  "createdAtMs": 1792723163039,
+  "schedule": {
+    "kind": "cron",
+    "expr": "10 10,20 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "TELEGRAM HYGIENE (William, 2026-11-08): Send at most ONE message per run, and only for a finished result, a failure, or a decision William must make. Never send progress, status or 'in progress / retrying / working on it / digest follows' messages, and do not use the message tool mid-run for progress. If nothing is new or actionable, reply NO_REPLY. Non-urgent routine numbers belong in the 8:15 AM digest, not a separate message. When a decision is needed, name the specific clip or item and offer 2-3 clear options so he can answer in one word.\n\nRun via exec: python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/sync_results.py . Then run via exec: python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/sync_buffer.py (restored 2026-11-22; the script is trimmed: it skips posts sent more than 72 h ago, stops on the first HTTP 429, never use --all). If it exits with HTTP 429 or a Buffer rate/quota limit, do NOT retry and do NOT message William (he was told once; the digest shows Buffer as stale). Any other sync_buffer.py failure counts as a script error for (2). Lines starting NOTICE (status change, live link, ERROR) go into the one message only if they are a Buffer ERROR; otherwise ignore them. (1) If the output contains 'CROSSED 5,000', send William one short Telegram message per crossed clip: '<clip> just passed 5,000 views (N). It becomes payable once Vyro approves it.' plus the hook. (2) If the script errors, send one short message with the error text. Otherwise reply exactly NO_REPLY. Do not edit any file. Keep messages under 50 words.",
+    "lightContext": true,
+    "toolsAllow": [
+      "*"
+    ],
+    "model": "anthropic/claude-haiku-5-5",
+    "thinking": "off"
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "5390086974"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "account",
+    "ownerSessionKey": "agent:main:main",
+    "ownerAccountId": "default"
+  },
+  "state": {
+    "nextRunAtMs": 1795360200000,
+    "lastRunAtMs": 1795309800089,
+    "lastRunStatus": "ok",
+    "lastStatus": "ok",
+    "lastDurationMs": 6859,
+    "lastDeliveryStatus": "not-delivered",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 0,
+    "consecutiveSkipped": 0,
+    "scheduleActivatedAtMs": 1793811704336,
+    "lastDelivered": false,
+    "deliverySuppressionReason": "silent"
+  },
+  "updatedAtMs": 1795352777208,
+  "configRevision": "sha256:D-ThC91WoWEw1R1PQ959XdovZhb6lxYY0OqLJZSh9O0",
+  "nextRunAtMs": 1795360200000,
+  "lastRunAtMs": 1795309800089,
+  "lastRunStatus": "ok",
+  "lastDelivered": false,
+  "lastDeliveryStatus": "not-delivered",
+  "deliverySuppressionReason": "silent",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}

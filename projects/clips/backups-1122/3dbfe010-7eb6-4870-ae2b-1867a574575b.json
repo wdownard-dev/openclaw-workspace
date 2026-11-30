@@ -1,0 +1,58 @@
+{
+  "id": "3dbfe010-7eb6-4870-ae2b-1867a574575b",
+  "owner": {
+    "agentId": "main",
+    "sessionKey": "agent:main:main",
+    "accountId": "default"
+  },
+  "agentId": "main",
+  "name": "Vyro campaign scout (daily)",
+  "description": "PAUSED by William 2026-11-09 until Buffer quota resets (~Nov 22); re-enabled by the 'Resume Vyro' one-shot. Scout scans Vyro campaigns read-only and reports new, ending-soon or nearly-spent ones",
+  "enabled": false,
+  "createdAtMs": 1792717319260,
+  "schedule": {
+    "kind": "cron",
+    "expr": "30 7 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "TELEGRAM HYGIENE (William, 2026-11-08): Send at most ONE message per run, and only for a finished result, a failure, or a decision William must make. Never send progress, status or 'in progress / retrying / working on it / digest follows' messages, and do not use the message tool mid-run for progress. If nothing is new or actionable, reply NO_REPLY. Non-urgent routine numbers belong in the 8:15 AM digest, not a separate message. When a decision is needed, name the specific clip or item and offer 2-3 clear options so he can answer in one word.\n\nDelegate to the scout agent: call sessions_spawn with agentId='scout', runTimeoutSeconds=2400 and this task: 'Run your Vyro campaign scouting duty (see your AGENTS.md, including the Vyro browser method: one pinned tab, write the report as you go). Read /home/williamdownard/.openclaw/workspace/projects/clips/campaigns/scout-report.md first to know what the last report said, then rescan every campaign (read-only, never click Join/Submit/payout/connect/cash-out, never type into forms; if signed out, report that and stop) and overwrite the report with a new ranked version including a What changed section. Return: the top 3 with one line each, any campaign ending within 3 days or over 80% paid out, any NEW campaign since the last report, and any change to a campaign William has joined (days left, percent paid, rules). Under 120 words.' When Scout's summary comes back: if nothing is new, nothing is ending within 3 days or over 80% paid out, and nothing changed for a joined campaign, reply exactly NO_REPLY. Otherwise send William a short Telegram-friendly message with the new or urgent items and your one-line recommendation. If Scout fails or times out, send William one short message saying so. Never join a campaign yourself.",
+    "lightContext": true,
+    "toolsAllow": [
+      "*"
+    ]
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "5390086974"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "account",
+    "ownerSessionKey": "agent:main:main",
+    "ownerAccountId": "default"
+  },
+  "state": {
+    "lastRunAtMs": 1794227400034,
+    "lastRunStatus": "ok",
+    "lastStatus": "ok",
+    "lastDurationMs": 183757,
+    "lastDelivered": true,
+    "lastDeliveryStatus": "delivered",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 0,
+    "consecutiveSkipped": 0,
+    "scheduleActivatedAtMs": 1794231226172
+  },
+  "updatedAtMs": 1794231226172,
+  "configRevision": "sha256:r2_dxy6lgA3zzy9PWr41_CS0IF2Hy55GG9gr_OMmT3A",
+  "lastRunAtMs": 1794227400034,
+  "lastRunStatus": "ok",
+  "lastDelivered": true,
+  "lastDeliveryStatus": "delivered",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}

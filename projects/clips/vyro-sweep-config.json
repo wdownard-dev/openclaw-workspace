@@ -1,0 +1,51 @@
+{
+ "_note": "Set open=true only after a Vyro read shows the campaign is joined, live (not 'closed'/'locked', payouts not ended) and has a free pending slot. 2026-11-22: the four older joined campaigns are closed; The Drop joined 2026-11-22 (closes 2026-11-23 09:11 ET).",
+ "tiktok_handle": "rvclips6",
+ "max_age_hours": 6,
+ "campaigns": {
+  "mrbeast-gaming-mw4": {
+   "name": "Call of Duty: Modern Warfare 4",
+   "open": false,
+   "key_prefixes": [
+    "mw4-"
+   ],
+   "pending_cap": 3
+  },
+  "the-lowdown-tiktok-edits": {
+   "name": "The Lowdown: TikTok Edits",
+   "open": false,
+   "key_prefixes": [
+    "tl-",
+    "lowdown-"
+   ],
+   "pending_cap": 3
+  },
+  "meet-vyro": {
+   "name": "Meet Vyro",
+   "open": false,
+   "key_prefixes": [
+    "mv-"
+   ],
+   "pending_cap": 3
+  },
+  "codm-livestream": {
+   "name": "CODM LIVESTREAM",
+   "open": false,
+   "key_prefixes": [
+    "codm-"
+   ],
+   "pending_cap": 3
+  },
+  "the-drop-tiktok-edits": {
+   "name": "The Drop: TikTok Edits",
+   "open": true,
+   "closes_at": "2026-11-23T09:11:00-05:00",
+   "key_prefixes": [
+    "drop-"
+   ],
+   "pending_cap": 3,
+   "required_text": "#TheDropPartner",
+   "caption_rules": "caption must include 'Stream All Episodes of The Drop: A Snowfall Saga on Hulu' and #TheDropPartner"
+  }
+ }
+}

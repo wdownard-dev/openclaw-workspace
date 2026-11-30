@@ -1,0 +1,59 @@
+{
+  "id": "768c132c-65ce-4acd-9dec-2b035670c567",
+  "owner": {
+    "agentId": "main",
+    "sessionKey": "agent:main:main",
+    "accountId": "default"
+  },
+  "agentId": "main",
+  "name": "Vyro submit live posts (hourly)",
+  "description": "Submit live Buffer TikTok/Instagram posts to Vyro per William's go (2026-10-23)",
+  "enabled": false,
+  "createdAtMs": 1792804542766,
+  "schedule": {
+    "kind": "cron",
+    "expr": "25 9-23 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "timeoutSeconds": 900,
+    "message": "You are Morpheus running the hourly Vyro submission job. Workspace: /home/williamdownard/.openclaw/workspace/projects/clips. William's standing go (USER.md, 2026-10-23): submit each live TikTok and Instagram post (Buffer route, campaigns he has joined) to its Vyro campaign as soon as it is live.\n\n1. Read buffer-state.json (post key -> status/link; keys like mw4-01-tiktok, tdr-01-instagram). Every key with status 'sent' and a non-empty link that is not in vyro-submissions.json: add it as pending with campaign 'Call of Duty: Modern Warfare 4' for mw4-* keys, 'Total Drama Roblox' for tdr-* keys.\n2. If nothing is pending, reply exactly NO_REPLY.\n3. Browser tool, existing Vyro tab (open https://app.vyro.com/campaigns/add-clips if none; use ONE tab only). Read My campaigns: note Pending/Approved counts per campaign.\n4. For each pending item, one at a time, oldest first: click that campaign's 'Submit post'. If a 'Wait before posting again' dialog appears: click Ok, leave the item pending, STOP the whole run, and reply NO_REPLY if the situation is unchanged from the note already in vyro-submissions.json (update the note with the time). Otherwise in the form: pick the matching connected social account (TikTok or Instagram), choose 'Use a link instead', paste the exact link, submit. Stop and message William (final reply) on ANY unexpected prompt, error, payment/identity/payout/terms screen, or if the account for that platform is not connected. Never click Join, payout, connect, cash out or settings.\n5. After each submit, verify the campaign's My submissions count rose (or the post appears in the list), then mark the item submitted with a timestamp in vyro-submissions.json, append a line to PLAN.md, and add it to results.csv notes only if there is a column for it. Never submit the same link twice; if unsure whether it went through, check My submissions before retrying.\n6. Final reply: a short summary (clip, platform, campaign, submitted or blocked and why) only if something was submitted or something needs William; otherwise NO_REPLY.",
+    "toolsAllow": [
+      "*"
+    ]
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "telegram:5390086974",
+    "bestEffort": true
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "account",
+    "ownerSessionKey": "agent:main:main",
+    "ownerAccountId": "default"
+  },
+  "state": {
+    "lastRunAtMs": 1792805100022,
+    "lastRunStatus": "ok",
+    "lastStatus": "ok",
+    "lastDurationMs": 37298,
+    "lastDelivered": true,
+    "lastDeliveryStatus": "delivered",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 0,
+    "consecutiveSkipped": 0,
+    "scheduleActivatedAtMs": 1792805257603
+  },
+  "updatedAtMs": 1792805257603,
+  "configRevision": "sha256:taGoyThTLOVswd6P1GvbRFMloFuPb026K2wjngC4CBs",
+  "lastRunAtMs": 1792805100022,
+  "lastRunStatus": "ok",
+  "lastDelivered": true,
+  "lastDeliveryStatus": "delivered",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}
