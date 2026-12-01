@@ -58959,6 +58959,121 @@
    ],
    "route": "opus",
    "hold": "channel_question"
+  },
+  "E11Ic5s14-0": {
+   "id": "E11Ic5s14-0",
+   "url": "https://www.youtube.com/watch?v=E11Ic5s14-0",
+   "title": "GTA 6: How to Fish | Fishing Guide, Controls, and Cal\u2019s Fishing Challenges",
+   "channel": "IGN",
+   "cid": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "subs": 20100000.0,
+   "views": 36268,
+   "dur": 230,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2268.027434444285,
+   "history": [
+    {
+     "t": "2026-12-01T07:01:28-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 20,100,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "2yCbWGdjDQA": {
+   "id": "2yCbWGdjDQA",
+   "url": "https://www.youtube.com/watch?v=2yCbWGdjDQA",
+   "title": "Don't Finish Chapter 1 in GTA 6 Until You Do These 16 Things",
+   "channel": "Weeknight Wanted",
+   "cid": "UCUJlHYi7x2enfa0kANZBiWA",
+   "subs": 1110.0,
+   "views": 54954,
+   "dur": 570,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1249.2025120514852,
+   "history": [
+    {
+     "t": "2026-12-01T07:01:29-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-01T07:01:29-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-01T07:01:39-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames) | The video uses GTA V gameplay footage with custom UI overlays to simulate a GTA 6 guide."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The video uses GTA V gameplay footage with custom UI overlays to simulate a GTA 6 guide.",
+    "fail": "other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/2yCbWGdjDQA.source.jpg"
+   }
+  },
+  "dgwLfFV3CbQ": {
+   "id": "dgwLfFV3CbQ",
+   "url": "https://www.youtube.com/watch?v=dgwLfFV3CbQ",
+   "title": "GTA 6 Part 14 Free Roam + Story Live Tamil Gaming",
+   "channel": "Tamil Gaming \u0ba4\u0bae\u0bbf\u0bb4\u0bcd \u0b95\u0bc7\u0bae\u0bbf\u0b99\u0bcd",
+   "cid": "UCCPWi_OwWMR5JTiujn7v-7g",
+   "subs": 585000.0,
+   "views": 4840.0,
+   "dur": null,
+   "type": "walkthrough",
+   "live": true,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2674.540430997114,
+   "history": [
+    {
+     "t": "2026-12-01T07:30:59-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 585,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   }
  },
  "channels": {
@@ -62892,6 +63007,11 @@
    "question_sent": true,
    "question_item": "_pb6ScUAKDI",
    "held_silent": true
+  },
+  "UCUJlHYi7x2enfa0kANZBiWA": {
+   "name": "Weeknight Wanted",
+   "skips": 0,
+   "ignored": false
   }
  }
 }
