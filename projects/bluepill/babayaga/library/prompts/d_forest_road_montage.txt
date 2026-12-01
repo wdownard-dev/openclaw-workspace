@@ -1,0 +1,1 @@
+Edit image 1: keep the same scene, same layout, same geometry, same drawing style and every object in the same place. Change ONLY: three light zones along the road: pale dawn near the camera, gold sun in the middle, dark night far away, ending at a tiny skull gate far down the road. No people.

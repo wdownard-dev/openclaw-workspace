@@ -1,0 +1,240 @@
+[
+ {
+  "id": "baba_yaga_face",
+  "out": "characters/baba_yaga/face.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/baba_yaga_face.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "vasilisa_turn",
+  "out": "characters/vasilisa/turnaround.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/vasilisa_turn.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "vasilisa_face",
+  "out": "characters/vasilisa/face.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/vasilisa_face.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "stepmother_turn",
+  "out": "characters/stepmother/turnaround.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepmother_turn.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "stepmother_face",
+  "out": "characters/stepmother/face.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepmother_face.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "stepsister_a_turn",
+  "out": "characters/stepsister_a/turnaround.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepsister_a_turn.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "stepsister_a_face",
+  "out": "characters/stepsister_a/face.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepsister_a_face.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "vasilisas_mother_card",
+  "out": "characters/vasilisas_mother/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/vasilisas_mother_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "doll_card",
+  "out": "characters/doll/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/doll_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "stepsister_b_card",
+  "out": "characters/stepsister_b/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepsister_b_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "white_rider_card",
+  "out": "characters/white_rider/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/white_rider_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "red_rider_card",
+  "out": "characters/red_rider/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/red_rider_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "black_rider_card",
+  "out": "characters/black_rider/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/black_rider_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "hands_three_pairs_card",
+  "out": "characters/hands_three_pairs/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/hands_three_pairs_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "girl_tale2_card",
+  "out": "characters/girl_tale2/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/girl_tale2_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "stepmother_tale2_card",
+  "out": "characters/stepmother_tale2/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/stepmother_tale2_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "real_aunt_card",
+  "out": "characters/real_aunt/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/real_aunt_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "servant_maid_card",
+  "out": "characters/servant_maid/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/servant_maid_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "cat_card",
+  "out": "characters/cat/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/cat_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "dogs_pair_card",
+  "out": "characters/dogs_pair/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/dogs_pair_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "tale2_gate_card",
+  "out": "characters/tale2_gate/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/tale2_gate_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "birch_card",
+  "out": "characters/birch/front.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/birch_card.txt",
+  "size": "1024x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_house_ext",
+  "out": "places/house_ext/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_house_ext.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_house_room",
+  "out": "places/house_room/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_house_room.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_best_room",
+  "out": "places/best_room/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_best_room.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_forest_road",
+  "out": "places/forest_road/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_forest_road.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_hut_clearing",
+  "out": "places/hut_clearing/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_hut_clearing.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_hut_interior",
+  "out": "places/hut_interior/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_hut_interior.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pl_aunt_yard",
+  "out": "places/aunt_yard/master.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pl_aunt_yard.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pr_skull_lamp",
+  "out": "props/skull_lamp/prop.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pr_skull_lamp.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pr_skull_gate",
+  "out": "props/skull_gate/prop.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pr_skull_gate.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pr_candle",
+  "out": "props/candle/prop.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pr_candle.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pr_mortar_pestle_broom",
+  "out": "props/mortar_pestle_broom/prop.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pr_mortar_pestle_broom.txt",
+  "size": "1536x1024",
+  "refs": []
+ },
+ {
+  "id": "pr_gifts_set",
+  "out": "props/gifts_set/prop.png",
+  "prompt_file": "/home/williamdownard/.openclaw/workspace/projects/bluepill/babayaga/library/prompts/pr_gifts_set.txt",
+  "size": "1536x1024",
+  "refs": []
+ }
+]

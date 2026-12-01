@@ -1,0 +1,51 @@
+NOTE=" Empty scene: no people, no characters, no animals. Wide establishing view, ground visible in the lower half. No text. Palette for this scene: night blue-black, ember orange used only as small light sources, bone cream, dark umber; no red, no pure white clothing or props (this overrides any other palette instruction)."
+M={
+'house_ext':"The stepmother's timber house at a forest edge, NIGHT: a plain wooden house with a door and one step, a low hedge and a gate in the yard, a black wall of forest behind and to the right, one faint ember-orange glow low in one window (a single candle), cold blue night light",
+'house_room':"a low timber room at night: plank floor, a table with an iron candle-holder at the centre holding one lit tallow candle (the only warm ember-orange light), a plain wooden spinning wheel on one side, a big stove in one corner, a window, a door in the back wall, wooden benches; empty",
+'best_room':"the best room of a timber house at night: a finer plank room, one table at the centre with a tall iron candlestick, a human skull set on top of the candlestick with ember-orange glowing eye sockets (the only warm light), a shuttered window; no people",
+'forest_road':"a narrow dirt track through a tall dark forest at night, a faint pale gap of sky above, cold blue-black trunks, empty",
+'hut_clearing':"a hut standing on two huge scaly bird legs inside a ring of bone-and-skull fence in a forest clearing at DUSK, violet sky; the skull gate (two leg-bone posts, arm-bone bolts, a toothed mouth lock) in the fence at the LEFT third facing the camera, SHUT; the hut at the RIGHT; black forest behind; the fence skulls are DARK (unlit, plain bone); about twenty skulls on bone posts",
+'hut_interior':"the inside of a witch's hut at night: one huge brick stove, DARK with its iron door shut, filling a corner; a long table and benches; a shelf; a small window; a low ceiling; lit only by a cold pale blue-white glow from outside through the window; no orange fire anywhere; empty",
+'aunt_yard':"a yard in daylight: a plain log hut with a door and small window, a bath-house hut and a wood pile at the left, a plain wooden fence with a gap for a gate, a birch with a bone-cream trunk at the corner, a dirt path; no bones, no skulls; empty",
+}
+V={ # id: (master, change, extra refs)
+'house_ext_day':('house_ext',"time of day: bright day, the front door standing open, the forest bright green",[]),
+'house_ext_dusk':('house_ext',"time of day: dusk, violet sky, the hedge and the gate in the foreground in front of the house, the window dark",[]),
+'house_ext_morning':('house_ext',"time of day: grey early morning light, the yard bare and empty, the window dark",[]),
+'house_ext_tale2_dusk':('house_ext',"make it dusk, change the roof to thatch, the door ajar, a different poorer cottage but the same layout",[]),
+'house_room_dark':('house_room',"the candle is out: the room is cold blue and dark, only a faint pale window glow, no orange light anywhere",[]),
+'house_room_kitchen_day':('house_room',"time of day: bright daylight through the window, no candle, add pots on the stove and a wicker basket by the door",[]),
+'house_room_deathbed':('house_room',"add a bed with a blanket against the wall, a small window, dim sad light, no candle flame",[]),
+'house_room_tale2_day':('house_room',"time of day: day, the door open, a plain spindle on the table, no candle",[]),
+'house_room_aunt_day':('house_room',"time of day: day, the door shut, a laid table with bowls and bread, warm homely light, no candle",[]),
+'house_room_weaving_day':('house_room',"time of day: day, add a wooden loom with fine thread, a cream linen shirt on a stand and a plain gold crown on a table, no candle",[]),
+'study_desk':('house_room',"time of day: day, a plain desk with two open old books and a quill, a window, no candle, no spinning wheel",[]),
+'best_room_flare':('best_room',"the skull's eye sockets are flaming like two furnaces, deep ember-orange (never red) glare flooding every wall and the floor",[]),
+'best_room_ash_morning':('best_room',"grey morning light, three small mounds of grey ash on the floor, the skull dim with no glow",[]),
+'forest_road_dawn':('forest_road',"time of day: dawn, sky paling to blue, pale rim light on the trunks",[]),
+'forest_road_sunrise':('forest_road',"time of day: sunrise, a low gold sun between the trunks, warm light on the track",[]),
+'forest_road_evening':('forest_road',"time of day: evening, long shadows, violet dusk, the road bends away",[]),
+'forest_road_montage':('forest_road',"three light zones along the road: pale dawn near the camera, gold sun in the middle, dark night far away, ending at a tiny skull gate far down the road",[]),
+'hut_clearing_night_dark':('hut_clearing',"time of night: night, deep blue-black, the skulls dark",[]),
+'hut_clearing_night_lit':('hut_clearing',"time of night: night, ALL the fence skulls glow cold pale blue-white (never orange) from their eye sockets, lighting the clearing as bright as noon, the gate shut",[]),
+'hut_clearing_night_gate_open':('hut_clearing',"time of night: night, ALL the fence skulls glow cold pale blue-white (never orange), the clearing bright as noon, and the skull gate swung wide open",[]),
+'hut_clearing_dawn':('hut_clearing',"time of day: dawn, pale blue sky, the skull glow fading, the gate shut",[]),
+'hut_clearing_dawn_gate_open':('hut_clearing',"time of day: sunrise, gold light, the skull gate swung wide open, the skulls dark",[]),
+'hut_clearing_morning':('hut_clearing',"time of day: bright morning, a freshly swept yard, the gate shut, the skulls dark",[]),
+'hut_interior_storehouse':('hut_interior',"the room is now a storehouse: sacks of grain and a heap of wheat on the floor, light through an open door, the stove still there",[]),
+'hut_interior_loom_day':('hut_interior',"time of day: day light through the window, add a wooden loom with half-woven cloth, no skull glow",[]),
+}
+CR={
+'house_door_step':('house_ext',(0.25,0.4,0.75,1.0)),
+'house_forest_edge':('house_ext',(0.45,0.15,1.0,0.9)),
+'hut_corner':('hut_interior',(0.0,0.2,0.55,1.0)),
+'aunt_yard_bath':('aunt_yard',(0.0,0.3,0.5,1.0)),
+'aunt_yard_approach':('aunt_yard',(0.35,0.35,1.0,1.0)),
+}
+PROPS={
+'skull_lamp':"a prop on a plain cream background: a human skull with two ember-orange glowing eye sockets mounted on top of a plain wooden stick, the stick planted upright, the only warm light",
+'skull_gate':"a prop on a plain cream background: a shut gate seen from the front, two leg-bone posts with foot bones at the base, two arm-bones as cross bolts with open hands, a wide grinning toothed mouth as the lock plate in the middle, bone-cream with dark gaps, no gore",
+'candle':"a prop on a plain cream background: a tallow candle in a small iron holder, small steady ember-orange flame",
+'mortar_pestle_broom':"a prop sheet on a plain cream background: a big iron-grey mortar, a long iron-grey pestle lying beside it, and a twig broom (birch twigs tied to a stick), all three clearly separate, empty, no people",
+'gifts_set':"a prop sheet on a plain cream background: four items in a row: a long TEAL ribbon, a small brown clay oil jar, a round brown loaf, a strip of pink bacon; no people",
+}

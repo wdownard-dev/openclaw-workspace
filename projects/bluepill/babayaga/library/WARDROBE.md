@@ -361,3 +361,5 @@ What William should look at first: (1) the Baba Yaga card (face and stove pose),
 7. **Hut `state:` change:** B-048 shows the gate OPEN at sunrise as she drives out (the script says "gate opens then shuts behind her"). OK to render it as the open state?
 
 ## WILLIAM'S DECISIONS
+
+2026-11-30, William: "Let's do it" (approval to run the image step at the ~$3 estimate, $4 hard cap). All seven open questions are resolved as the RECOMMENDED options above: (1) ONE Vasilisa card, no `vasilisa_child`; (2) hut interior dark stove, cold skull-glow; (3) colour changes accepted (aubergine stepmother, ochre-gold doll, slate blue-grey cat, bone-cream birch, cream shirt); (4) keep hooked nose and one bone leg, iron teeth on the face close-up only; (5) rider cues accepted; (6) stepsister A snuffs the candle; (7) B-048 renders the gate OPEN. Headroom items (`stepsister_b` FULL, `girl_tale2` FULL) NOT approved unless the cap allows after the first pass.

@@ -1,0 +1,1 @@
+Edit image 1: keep the same scene, same layout, same geometry, same drawing style and every object in the same place. Change ONLY: the candle is out: the room is cold blue and dark, only a faint pale window glow, no orange light anywhere. No people.

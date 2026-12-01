@@ -38,7 +38,7 @@ Draft 2, 2026-11-18: draft 1 (`SCRIPT-B-draft1.md`, untouched) with the fact-che
 - trace: A no.104 (ru.wikisource 'Народные русские сказки (Афанасьев)/Василиса Прекрасная'); R p.152 (R's own number: Afanasief iv. No. 44). V
 
 **B-005** The stepmother puts out every fire in the house but this one.
-- shot: medium, night: Stepmother, wide, dark red dress, hair covered, lit from below, pinches out a fire in a stove; the candle burns on the table behind her
+- shot: medium, night: Stepmother, wide, deep aubergine dress, hair covered, lit from below, pinches out a fire in a stove; the candle burns on the table behind her
 - state: Stepmother's house, interior room; night; front door shut; 1 present (Stepmother); candle on table lit; she puts out the last stove fire
 - trace: A 'Погасила огонь во всём доме, оставила одну свечку'; W p.37 'put out all the fires in the house, leaving only a single candle'; R p.152. V
 
@@ -88,7 +88,7 @@ Draft 2, 2026-11-18: draft 1 (`SCRIPT-B-draft1.md`, untouched) with the fact-che
 - trace: A 'Когда мать скончалась, девочке было восемь лет'; R p.150; W p.31. V
 
 **B-015** She left her a blessing and a doll.
-- shot: close, dim: the doll, small, round head, tiny red dress, held in two small hands
+- shot: close, dim: the doll, small, round head, tiny ochre dress, held in two small hands
 - state: Vasilisa's mother's deathbed room; night; door shut; 2 present (Vasilisa's mother, Vasilisa); the doll held out
 - trace: A 'вместе с родительским благословением оставляю тебе вот эту куклу'; R p.150; W p.31. V
 
@@ -466,7 +466,7 @@ Draft 2, 2026-11-18: draft 1 (`SCRIPT-B-draft1.md`, untouched) with the fact-che
 - trace: W p.53 'took the skull into the best room, set it on a candle-stick and called her two daughters to admire it'. V
 
 **B-089** Then the eyes begin to glow like red coals.
-- shot: close, night: the skull's burning orange eyes brightening to a deeper red
+- shot: close, night: the skull's burning orange eyes brightening to a deeper ember orange
 - state: stepmother's house, best room (interior); night; door shut; 3 present (Stepmother, Stepsister A, Stepsister B); the skull on its candlestick; eyes brighten
 - trace: W p.53 'the eyes of the skull suddenly began to glimmer and to glow like red coals'. V
 
@@ -595,7 +595,7 @@ Draft 2, 2026-11-18: draft 1 (`SCRIPT-B-draft1.md`, untouched) with the fact-che
 - trace: (ours; rule 3) R p.139-141 (five gifts, five complaints). V
 
 **B-114** The riders, the hands, the cat and the birch are her household.
-- shot: wide, dusk: the three riders in a line on a ridge, the Hands above them, the Cat, the Birch and the Gate in the foreground, Baba Yaga small in the middle
+- shot: wide, dusk: the three riders in a line at a bend in the road, the Hands above them, the Cat, the Birch and the Gate in the foreground, Baba Yaga small in the middle
 - state: composite plate (not a place); dusk; no doors; present: White Rider, Red Rider, Black Rider, the Hands (three pairs), Cat, Birch, The Gate, Baba Yaga (8 groups); static
 - trace: (ours; framing) Riders and hands: W p.46-51; cat, birch: R p.141. V
 
@@ -657,7 +657,7 @@ Draft 2, 2026-11-18: draft 1 (`SCRIPT-B-draft1.md`, untouched) with the fact-che
 - trace: (ours; framing, same basis as previous beat)
 
 **B-126** Vasilisa goes on to weave linen so fine it passes through a needle's eye, and a king wears it.
-- shot: medium, day: Vasilisa at a loom, a glowing thread through a needle's eye, then a shirt of fine white linen on a stand beside a crown
+- shot: medium, day: Vasilisa at a loom, a glowing thread through a needle's eye, then a shirt of fine cream linen on a stand beside a crown
 - state: an old woman's house in town, then a king's palace room; day; door shut; 1 present (Vasilisa); she weaves
 - trace: W p.54-55 'so fine that it could be passed, like thread, through the eye of a needle'; A; R p.158 (epitome). V || A: the king orders shirts from the linen; W p.55; R p.158 epitome. V
 

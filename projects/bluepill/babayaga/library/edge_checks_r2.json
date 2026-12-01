@@ -1,0 +1,80 @@
+{
+ "baba_yaga_mortar": [
+  -0.001
+ ],
+ "doll_lit": [
+  0.161
+ ],
+ "candle_snuffed": [
+  0.168
+ ],
+ "house_ext_day": [
+  0.658
+ ],
+ "house_ext_dusk": [
+  0.81
+ ],
+ "house_ext_morning": [
+  0.583
+ ],
+ "house_ext_tale2_dusk": [
+  0.641
+ ],
+ "house_room_dark": [
+  0.734
+ ],
+ "house_room_kitchen_day": [
+  0.784
+ ],
+ "house_room_deathbed": [
+  0.751
+ ],
+ "house_room_tale2_day": [
+  0.71
+ ],
+ "house_room_aunt_day": [
+  0.738
+ ],
+ "study_desk": [
+  0.698
+ ],
+ "best_room_flare": [
+  0.784
+ ],
+ "best_room_ash_morning": [
+  0.784
+ ],
+ "forest_road_dawn": [
+  0.758
+ ],
+ "forest_road_sunrise": [
+  0.731
+ ],
+ "forest_road_evening": [
+  0.695
+ ],
+ "hut_clearing_night_dark": [
+  0.731
+ ],
+ "hut_clearing_night_lit": [
+  0.648
+ ],
+ "hut_clearing_night_gate_open": [
+  0.549
+ ],
+ "hut_clearing_dawn": [
+  0.837
+ ],
+ "hut_clearing_dawn_gate_open": [
+  0.685
+ ],
+ "hut_clearing_morning": [
+  0.632
+ ],
+ "hut_interior_storehouse": [
+  0.76
+ ],
+ "hut_interior_loom_day": [
+  0.776
+ ]
+}

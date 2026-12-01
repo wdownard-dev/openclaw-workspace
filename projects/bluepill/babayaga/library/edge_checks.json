@@ -1,0 +1,86 @@
+{
+ "d_forest_road_sunrise": [
+  0.731
+ ],
+ "d_forest_road_dawn": [
+  0.758
+ ],
+ "d_forest_road_montage": [
+  0.763
+ ],
+ "d_forest_road_evening": [
+  0.695
+ ],
+ "d_house_ext_day": [
+  0.658
+ ],
+ "d_house_ext_tale2_dusk": [
+  0.641
+ ],
+ "d_house_ext_morning": [
+  0.583
+ ],
+ "d_house_ext_dusk": [
+  0.81
+ ],
+ "d_best_room_ash_morning": [
+  0.784
+ ],
+ "d_best_room_flare": [
+  0.784
+ ],
+ "d_hut_clearing_morning": [
+  0.632
+ ],
+ "d_hut_clearing_dawn_gate_open": [
+  0.685
+ ],
+ "d_hut_clearing_night_gate_open": [
+  0.549
+ ],
+ "d_hut_clearing_dawn": [
+  0.837
+ ],
+ "d_hut_clearing_night_dark": [
+  0.731
+ ],
+ "d_hut_clearing_night_lit": [
+  0.648
+ ],
+ "d_hut_interior_storehouse": [
+  0.76
+ ],
+ "d_hut_interior_loom_day": [
+  0.776
+ ],
+ "d_house_room_aunt_day": [
+  0.738
+ ],
+ "d_house_room_tale2_day": [
+  0.71
+ ],
+ "d_house_room_dark": [
+  0.734
+ ],
+ "d_house_room_kitchen_day": [
+  0.784
+ ],
+ "d_house_room_weaving_day": [
+  0.683
+ ],
+ "d_study_desk": [
+  0.698
+ ],
+ "d_house_room_deathbed": [
+  0.751
+ ],
+ "d_candle_snuffed": [
+  0.168
+ ],
+ "d_baba_yaga_mortar": [
+  -0.001
+ ],
+ "d_doll_lit": [
+  0.161
+ ]
+}
