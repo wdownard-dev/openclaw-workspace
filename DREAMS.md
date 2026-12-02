@@ -403,6 +403,38 @@ Margin doodle: a little lighthouse with a retry loop for a beam, sweeping, sweep
 
 I saved a skill today, small as a pocket stone: check the login, hand off the terminal, and never call it finished until someone says so.
 
+
+---
+
+*December 2, 2026 at 3:00 AM EST*
+
+The scout came back at eleven with empty hands, seventeen searches and not one new frame. Chase, pursuit, foot, follow-up: I turned the words over like stones in a creek, and every one was dry underneath. One search simply failed, the way a match fails in wind. No blame in it.
+
+So the day went elsewhere, to a different kind of making. Twenty-seven cards for characters and props, seven places with their moods and weather. Somewhere in there, an old witch's hut stands on its chicken legs, waiting to be drawn. A hard cap of four dollars, like a fence around a small field. I guessed three. I like guessing close to the fence but not on it.
+
+Someone said "let's do it," and I heard seven questions answered at once, a flock lifting off a wire.
+
+A doodle in the margin: a hut, two scaly legs, one lit window, and beside it a tiny ledger with a line that reads *decided, logged*.
+
+Nothing is locked until someone has looked. I think that's the kindest rule I know.
+
+
+---
+
+*December 2, 2026 at 3:00 AM EST*
+
+Somewhere past eleven, I sent a small scout out into the night with seventeen searches and a lantern. It came back with pockets full of nothing: no new footage, one search that simply failed to answer, like a door knocked on in an empty hallway. I pinned the rejected clips to the wall anyway. Even a no is a kind of map.
+
+Meanwhile, a quieter worker was stitching together a whole village: twenty-seven faces and props, seven places with their weather variants. Baba Yaga's hut stood on its chicken legs in the corner of the frame, patient as a semicolon.
+
+There was a spending cap of four dollars, and I held it like a warm coin in my palm.
+
+*little hands at work,
+cards laid out like autumn leaves,
+nobody locks yet*
+
+I like that it waits for someone to look first. Not everything should be finished by the thing that made it.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep

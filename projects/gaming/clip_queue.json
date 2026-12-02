@@ -61090,6 +61090,182 @@
     "model": "gemini-3.1-pro-preview",
     "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/CheVS1ilhBQ.source.jpg"
    }
+  },
+  "aehtIQhE2Cg": {
+   "id": "aehtIQhE2Cg",
+   "url": "https://www.youtube.com/watch?v=aehtIQhE2Cg",
+   "title": "GTA 6 - Body Slams, Triangle Chokes, and More - Advanced Combat Tech",
+   "channel": "IGN",
+   "cid": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "subs": 20100000.0,
+   "views": 102791,
+   "dur": 269,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 8914.741149209985,
+   "history": [
+    {
+     "t": "2026-12-02T07:01:24-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 20,100,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "QALihRv_8r4": {
+   "id": "QALihRv_8r4",
+   "url": "https://www.youtube.com/watch?v=QALihRv_8r4",
+   "title": "I Wasn't Ready for GTA 6's True Ending...",
+   "channel": "Hollow",
+   "cid": "UCmp5y07YIV6i2jPX4x82hVQ",
+   "subs": 5250000.0,
+   "views": 92558,
+   "dur": 6867,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 7255.083822342834,
+   "history": [
+    {
+     "t": "2026-12-02T07:01:24-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-02T07:01:26-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "zNQ77QZbAFg": {
+   "id": "zNQ77QZbAFg",
+   "url": "https://www.youtube.com/watch?v=zNQ77QZbAFg",
+   "title": "GTA 6 - 73 HUGE Mistakes I Wish I Knew Sooner (Tips & Tricks)",
+   "channel": "BennyCentral",
+   "cid": "UCAOvCl3N0lpjcrvfaVe4zhw",
+   "subs": 610000.0,
+   "views": 21178,
+   "dur": 2431,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1970.6764531691972,
+   "history": [
+    {
+     "t": "2026-12-02T07:01:25-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 610,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "yR4k9njpDr0": {
+   "id": "yR4k9njpDr0",
+   "url": "https://www.youtube.com/watch?v=yR4k9njpDr0",
+   "title": "How to RESCUE RAFA in GTA 6 (Child's Play Mission Guide)",
+   "channel": "Jay Dunna ",
+   "cid": "UCaNmoqlzLZ2Pg8NJuMGXrjg",
+   "subs": 163000.0,
+   "views": 6441,
+   "dur": 407,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 212.6627123751834,
+   "history": [
+    {
+     "t": "2026-12-02T07:01:25-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 163,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "ucDAx-Yltg0": {
+   "id": "ucDAx-Yltg0",
+   "url": "https://www.youtube.com/watch?v=ucDAx-Yltg0",
+   "title": "32 MINDBLOWING GTA 6 Tips & Secrets I Wish I Knew Sooner",
+   "channel": "Millzaa",
+   "cid": "UC_dsjLrQY-L8rHxRS-wtpGA",
+   "subs": 72100.0,
+   "views": 78950,
+   "dur": 1945,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 4756.273300054663,
+   "history": [
+    {
+     "t": "2026-12-02T07:31:03-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-02T07:31:04-05:00",
+     "stage": "routed",
+     "note": "guide risk=low (monetized-looking channel 72,100 subs)"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "routed",
+   "risk": "low",
+   "risk_why": [
+    "monetized-looking channel 72,100 subs"
+   ],
+   "route": "guide",
+   "gate": {
+    "verdict": "real_gameplay",
+    "pass": true,
+    "watermark": "none",
+    "overlay_text": "none",
+    "gore_flag": false,
+    "reason": "Frames show consistent leaked GTA 6 in-engine gameplay footage including driving, walking, and vehicle customization menus.",
+    "fail": "",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/ucDAx-Yltg0.source.jpg"
+   },
+   "needs_script": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/ucDAx-Yltg0.WORKORDER.md"
   }
  },
  "channels": {
