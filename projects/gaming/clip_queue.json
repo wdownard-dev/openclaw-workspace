@@ -63184,6 +63184,102 @@
    "made_by": null,
    "forced_route": null,
    "stage": "skipped"
+  },
+  "XEwWmbgITco": {
+   "id": "XEwWmbgITco",
+   "url": "https://www.youtube.com/watch?v=XEwWmbgITco",
+   "title": "I STOLE MY DREAM CAR | GTA 6 GAMEPLAY #8",
+   "channel": "Techno Gamerz",
+   "cid": "UCX8pnu3DYUnx8qy8V_c6oHg",
+   "subs": 54100000.0,
+   "views": 1876352,
+   "dur": 6633,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 220936.35647327942,
+   "history": [
+    {
+     "t": "2026-12-03T07:01:10-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 54,100,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "AnFhMcvBcFY": {
+   "id": "AnFhMcvBcFY",
+   "url": "https://www.youtube.com/watch?v=AnFhMcvBcFY",
+   "title": "20+ GTA 6 Secret Tricks The Game Doesn't Tell You About... (Grand Theft Auto 6 Tips And Tricks)",
+   "channel": "JorRaptor",
+   "cid": "UCzF5oxzeidHOZzy4KK5nxCQ",
+   "subs": 1070000.0,
+   "views": 107162,
+   "dur": 639,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 9000.045890041447,
+   "history": [
+    {
+     "t": "2026-12-03T07:31:07-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 1,070,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "NclCeadT2KA": {
+   "id": "NclCeadT2KA",
+   "url": "https://www.youtube.com/watch?v=NclCeadT2KA",
+   "title": "GTA 6 FAILS - #12 (GTA 6 Funny Moments)",
+   "channel": "Red Arcade",
+   "cid": "UCHZZo1h1cI1vg4I9g2RqOUQ",
+   "subs": 5040000.0,
+   "views": 211083,
+   "dur": 1213,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 13681.61979412446,
+   "history": [
+    {
+     "t": "2026-12-03T07:31:08-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 5,040,000 subs"
+   ],
+   "route": "opus",
+   "hold": "channel_question"
   }
  },
  "channels": {
