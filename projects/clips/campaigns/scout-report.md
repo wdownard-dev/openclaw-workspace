@@ -1,60 +1,60 @@
 # Vyro campaign scout report
 
-Run: 2026-12-03, ~7:30 AM ET, by Scout (subagent run for Morpheus). Source: signed-in app.vyro.com session (default `openclaw` profile), one dedicated tab (targetId F39BA2582FCB1C657AD3C1F1D2817C58). Read-only: the open list has four cards and no Load more control, every campaign dialog was read with the text action on `[role=dialog]`, the My campaigns page was read. Nothing joined, submitted, acknowledged, typed, or changed.
+Run: 2026-12-04, ~7:30 AM ET, by Scout (subagent run for Morpheus). Source: signed-in app.vyro.com session (default `openclaw` profile), one dedicated tab (targetId 00C8262F8C4BCB508F030AB15732CA9D). Read-only: five open-list cards, each card opened and its dialog text read (innerText of `[role=dialog]`), My campaigns page read. Nothing joined, submitted, acknowledged, typed, or changed. Each dialog was closed by navigating back to /campaigns.
 
 ## Ranked: open campaigns
 
-Only one campaign is open for submissions. The other three open-list cards are locked for new posts.
+Two campaigns are open for submissions. The other three are locked for new posts.
 
-| # | Campaign | Ends (dialog) | Paid | Rate/1M | Min len | Joined | Collab | Footage | Verdict |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | Marco Penge x APN (APN, golf creator story) | **2d (warning)** | 5% | $1.05 | not shown in dialog (unverified) | no | allowed | Two YouTube videos as source assets (f.io/1SMaRs-b, not opened) | Only joinable campaign. Clean rights, weak niche fit (golf/supplement). YouTube $350 of $350 available, Instagram $646 of $700 available. Shorts and Reels only, no carousels or stories. 5,000 views per post to be eligible, $1,000 per-post cap. Caption must mention Marco Penge and APN, no unsupported product claims. |
-| 2 | Guess the Mystery Man 3 | 1d | 100% | $1.75 | 10 s (from the Mystery Man 4 rules; this campaign's own length not confirmed) | no | allowed | Supplied content folders only | Locked. Captain X clickbait, "Don't name the figure" rule, no AI, no outside footage. |
-| 3 | Guess the Mystery Man 4 | 2d | 100% | $1.75 | 10 s | no | allowed | Supplied content folders only (f.io/ENMNJj2q) | Locked. Same rules as Mystery Man 3. Requires #epicpartner. |
-| 4 | Drive Around Earth In Lamborghini, Keep It! (MrBeast) | 9d | 100% | $1.00 | 15 s | no | **not allowed** | Frame.io link (f.io/LkM3sRUs) | Locked. Requires #mrbeast and #mrbeastpartner. Collabs and stories banned, no paid boosting, no engagement farming. |
+| # | Campaign | Ends | Paid | Rate/1M | Min len | Platforms | Collab | Footage | Joined | Verdict |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Beast Games Season 3** (MrBeast, Trailer - US) | 7d | 13% | $0.70 | 10 s (Reels only) | TikTok videos, YouTube Shorts, Instagram Reels and feed | Not allowed; stories not allowed | Frame.io click-through, "BG3 Trailer.mp4" (f.io/39kiIVo1, not opened) | no | **NEW this run.** Live and joinable, most runway and budget left. Rate is below the $1.00/1k standing-authorization floor. Requires #BeastGamesSeason3 and FTC #mrbeastpartner. Mandatory caption: "Beast Games: World Champions—launches on December 16, 2026, on Prime Video". Entertainment niche, not gaming. No exclusivity, clawback, or fee clause found. |
+| 2 | **Marco Penge x APN** (APN, golf creator story) | **1d (warning)** | 0% (was 5%) | $1.05 | not shown in dialog (unverified) | YouTube Shorts, Instagram Reels only | Allowed; stories not allowed | Two YouTube source videos (f.io/1SMaRs-b, not opened) | no | Live and joinable, but ends in 1 day. Weak niche fit (golf and supplement). YouTube $350 of $350 available; Instagram $700 of $700 available. Caption must mention Marco Penge and APN. No unsupported product claims. |
+| 3 | none | | | | | | | | | No third joinable campaign. |
 
-## Avoid / not joinable right now
+## Avoid / locked
 
-- **Guess the Mystery Man 3, Guess the Mystery Man 4, Drive Around Earth In Lamborghini**: all locked for new posts and 100% paid out. Nothing to join.
-- Mystery Man campaigns use Captain X clickbait with a required "Don't name the figure" rule and an on-screen question. Footage must come from the supplied content folders, with no AI and no outside footage.
+- **Guess the Mystery Man 3**: 1h left, 100% paid, $1.75/1k, 10 s min, Reels and TikTok, #epicpartner. Locked. Captain X clickbait, "Don't name the figure" rule, supplied footage only (f.io/C3NX4-4Q).
+- **Guess the Mystery Man 4**: 1d left, 100% paid, $1.75/1k, 10 s min, #epicpartner. Locked. Same rules (f.io/ENMNJj2q).
+- **Drive Around Earth In Lamborghini, Keep It!** (MrBeast): 8d left, 100% paid, $1.00/1k, 15 s min, collab not allowed, requires #mrbeast and #mrbeastpartner. Locked (f.io/LkM3sRUs).
+- Mystery Man campaigns: no outside footage, no AI, and the clickbait rules require stating a guess without claiming to know who it is.
 
 ## Joined campaigns (My campaigns page, read this run)
-- **The Drop: TikTok Edits**: submissions closed, 0m left, 4% paid, $0 earned, 0 submissions. Unchanged from 12-02 (4%).
-- **The Lowdown: TikTok Edits (FX)**: submissions closed, 0m left, 3% paid, $0 earned, 1 submission, 0 pending, 0 approved. Unchanged (3%). FX licensed footage (licensed-movie rule conflict, flagged earlier).
-- **Meet Vyro**: submissions closed, 0m left, 1% paid, $0 earned. Unchanged (1%).
+- **The Drop: TikTok Edits**: submissions closed, 0m left, 4% paid, $0 earned. Unchanged.
+- **The Lowdown: TikTok Edits (FX)**: submissions closed, 0m left, 3% paid, $0 earned, 1 submission. Unchanged. FX licensed footage still conflicts with the no-licensed-footage rule.
+- **Meet Vyro**: submissions closed, 0m left, 1% paid, $0 earned. Unchanged.
 - **CODM LIVESTREAM**: submissions closed, 0m left, 100% paid, $0 earned. Unchanged.
-- **Family Guy - Halloween Special**, completed, 2 posts, 622 views, $0 earned.
-- **Total Drama Roblox: Sinjin**, completed, 1 post, 12 views, $0 earned.
-- **Call of Duty: Modern Warfare 4 (MrBeast DMZ)**, completed, 3 posts, 81 views, $0 earned.
+- Completed: Family Guy - Halloween Special, Total Drama Roblox: Sinjin, Call of Duty: Modern Warfare 4 (MrBeast DMZ). Not re-read in detail this run.
 
 ## Vyro-wide notice (needs William)
 - Banner: Creator Terms & Conditions updated, effective **November 23, 2026**. Still not acknowledged. Not clicked. The updated terms were not read this run.
 
 ## Flags for Morpheus (decisions for William, not decided here)
-1. **Marco Penge x APN ends in 2d** and is at 5% paid. It is the only joinable campaign. Joining needs William's explicit written Accept per JOIN-PROCEDURE.md.
-2. **Creator Terms** update (effective 11/23) needs William's review and Acknowledge.
-3. **The Lowdown** is closed at 3% paid. Its FX licensed footage still conflicts with the no-licensed-footage rule.
-4. **Automation wording (unchanged):** Vyro's rules ban "automated posting" but do not name scheduling tools. See PLAN.md.
+1. **Marco Penge x APN ends in 1d.** Joinable. Meets the numeric standing-authorization checks (under 30% paid, footage supplied, $1.05/1k). Joining is Morpheus's decision per JOIN-PROCEDURE.md.
+2. **Beast Games Season 3** is new. Its $0.70/1k rate fails the $1.00/1k standing-authorization floor, so it needs William's Accept under the older flow.
+3. **Creator Terms** update (effective 11/23) needs William's review and Acknowledge.
+4. **The Lowdown** is closed at 3% paid. Its FX licensed footage still conflicts with the no-licensed-footage rule.
+5. **Automation wording (unchanged):** Vyro's rules ban "automated posting" but do not name scheduling tools. See PLAN.md.
 
 ## Ending within 3 days or over 80% paid
-- Ends within 3 days (open and joinable): **Marco Penge x APN (2d)**.
-- Ends within 3 days (locked): Guess the Mystery Man 3 (1d), Guess the Mystery Man 4 (2d).
-- Over 80% paid: Guess the Mystery Man 3, Guess the Mystery Man 4, Drive Around Earth In Lamborghini (all 100%). All locked. None joinable.
+- Ends within 3 days (open and joinable): **Marco Penge x APN (1d)**.
+- Ends within 3 days (locked): Guess the Mystery Man 3 (1h), Guess the Mystery Man 4 (1d).
+- Over 80% paid: Guess the Mystery Man 3, Guess the Mystery Man 4, Drive Around Earth In Lamborghini (all 100%). All locked.
 - Joined and ending within 3 days: none. Every joined campaign is closed.
 
-## What changed since the last report (2026-12-02)
-- **Marco Penge x APN**: ends 3d → 2d, paid 4% → 5%, Instagram budget $660 → $646 of $700 available. YouTube unchanged at $350 of $350 available. Now inside the 3-day warning.
-- **Guess the Mystery Man 4**: ends 3d → 2d. Still 100%, still locked.
-- **Guess the Mystery Man 3**: ends 2d → 1d. Still 100%, still locked.
-- **Drive Around Earth In Lamborghini, Keep It!**: ends 10d → 9d. Still 100%, still locked.
+## What changed since the last report (2026-12-03)
+- **NEW: Beast Games Season 3** (MrBeast trailer, $0.70/1k, 7d left, 13% paid, live). Posted about 19h before this run.
+- **Marco Penge x APN**: ends 2d → 1d, paid 5% → 0%, Instagram $646 → $700 of $700 available (YouTube unchanged at $350 of $350). The paid-percent drop is unexplained and unverified.
+- **Guess the Mystery Man 4**: ends 2d → 1d. Still 100%, still locked.
+- **Guess the Mystery Man 3**: ends 1d → 1h. Still 100%, still locked.
+- **Drive Around Earth In Lamborghini, Keep It!**: ends 9d → 8d. Still 100%, still locked.
 - **Joined**: no changes. All four live entries are closed and percentages are unchanged.
 - **Terms banner**: still Nov 23 and unacknowledged.
-- **No new campaigns.** Four open-list cards in total, the same four as last run.
 
 ## Method and scan limits
-- One dedicated tab (targetId F39BA2582FCB1C657AD3C1F1D2817C58). The open list shows four cards, with no duplicate copy this run.
-- Dialogs were read with the text action on `[role=dialog]`, matching each dialog's title. Each campaign was opened by clicking its card and closed by navigating back to /campaigns. The dialog's own close control and Escape were not used because Escape is not available through this browser action.
-- Marco Penge minimum video length is not in the dialog (unverified). The Mystery Man 3 length of 10 s is taken from the Mystery Man 4 rules; the Mystery Man 3 dialog was truncated before its "Minimum video length" line, so it is unverified.
-- Footage links (f.io) not opened, so durations and content are unverified.
+- One dedicated tab (targetId 00C8262F8C4BCB508F030AB15732CA9D). The accessibility snapshot was empty, so cards were located through page evaluate (innerText of the card button, abort if it contains "Join") and clicked by their card button. Dialog text came from `[role=dialog]` innerText after expanding "Show more".
+- The browser URL lagged behind the open dialog on one read (the URL showed Mystery Man 3 while the dialog showed Mystery Man 4). Each reading was matched by the campaign title inside the dialog.
+- Marco Penge minimum video length is not in the dialog (unverified).
+- Footage links (f.io) were not opened, so durations and content are unverified.
 - Vyro clipper-terms page and the updated Creator Terms were not read.
 - Percentages and time-left values move between runs. Re-check before relying on any of them.
