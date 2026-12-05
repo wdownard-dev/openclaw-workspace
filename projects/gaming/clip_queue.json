@@ -67240,6 +67240,191 @@
    ],
    "route": "own_cut",
    "hold": "channel_question"
+  },
+  "iKZiOYKvCOg": {
+   "id": "iKZiOYKvCOg",
+   "url": "https://www.youtube.com/watch?v=iKZiOYKvCOg",
+   "title": "FINALLY Customizing My Favorite GTA Online Car IN GTA 6...",
+   "channel": "BlackPanthaa",
+   "cid": "UCeePGrzBN3B2GurSkd_bwPQ",
+   "subs": 1750000.0,
+   "views": 78179,
+   "dur": 1572,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 4614.7980435252375,
+   "history": [
+    {
+     "t": "2026-12-05T07:02:19-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 1,750,000 subs"
+   ],
+   "route": "opus",
+   "hold": "channel_question"
+  },
+  "8ZbBraf_FQs": {
+   "id": "8ZbBraf_FQs",
+   "url": "https://www.youtube.com/watch?v=8ZbBraf_FQs",
+   "title": "GTA 6 Is on PC Now... But It's NOT a Real Port",
+   "channel": "Pixel Bench",
+   "cid": "UC5ylHao23cc7J0yzt84vITQ",
+   "subs": 760.0,
+   "views": 53833,
+   "dur": 324,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2243.135885650959,
+   "history": [
+    {
+     "t": "2026-12-05T07:02:19-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-05T07:02:21-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-05T07:02:33-05:00",
+     "stage": "skipped",
+     "note": "source gate: explainer_or_graphics, heavy overlay text, mixed footage (non-GTA6 or promo frames) | Video features infographics, timelines, and heavy text overlays explaining a topic, mixed with background gameplay."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "explainer_or_graphics",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "Video features infographics, timelines, and heavy text overlays explaining a topic, mixed with background gameplay.",
+    "fail": "explainer_or_graphics, heavy overlay text, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/8ZbBraf_FQs.source.jpg"
+   }
+  },
+  "vKRPAfojbqc": {
+   "id": "vKRPAfojbqc",
+   "url": "https://www.youtube.com/watch?v=vKRPAfojbqc",
+   "title": "GTA 6 on PC! INSANE GRAPHICS! DARNER PC PORT NEW VERSION",
+   "channel": "PC Benchmarks & Gaming",
+   "cid": "UC_RtV_Xb-rNbvx5teH3OFYA",
+   "subs": 4140.0,
+   "views": 7843,
+   "dur": 1102,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 916.7032459968488,
+   "history": [
+    {
+     "t": "2026-12-05T07:02:21-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-05T07:02:21-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-05T07:02:55-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, prominent watermark, heavy overlay text | The footage shows modded GTA V gameplay, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "prominent",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The footage shows modded GTA V gameplay, not GTA 6.",
+    "fail": "other_game, prominent watermark, heavy overlay text",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/vKRPAfojbqc.source.jpg"
+   }
+  },
+  "JsZdNpPv7tg": {
+   "id": "JsZdNpPv7tg",
+   "url": "https://www.youtube.com/watch?v=JsZdNpPv7tg",
+   "title": "GTA 6 on PC! Best so far! Darner PC PORT",
+   "channel": "PC Benchmarks & Gaming",
+   "cid": "UC_RtV_Xb-rNbvx5teH3OFYA",
+   "subs": 4140.0,
+   "views": 64667,
+   "dur": 714,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1793.6984519516468,
+   "history": [
+    {
+     "t": "2026-12-05T07:02:21-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-05T07:02:21-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-05T07:02:43-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, heavy overlay text | The footage shows modded GTA V gameplay, identifiable by the minimap and game assets, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "small",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The footage shows modded GTA V gameplay, identifiable by the minimap and game assets, not GTA 6.",
+    "fail": "other_game, heavy overlay text",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/JsZdNpPv7tg.source.jpg"
+   }
   }
  },
  "channels": {
@@ -71414,6 +71599,11 @@
    "question_sent": true,
    "question_item": "M_dYn66-AI4",
    "held_silent": true
+  },
+  "UC_RtV_Xb-rNbvx5teH3OFYA": {
+   "name": "PC Benchmarks & Gaming",
+   "skips": 0,
+   "ignored": false
   }
  }
 }
