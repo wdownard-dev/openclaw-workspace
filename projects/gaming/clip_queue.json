@@ -69053,6 +69053,102 @@
    ],
    "route": "guide",
    "hold": "channel_question"
+  },
+  "zd2dON2zcQs": {
+   "id": "zd2dON2zcQs",
+   "url": "https://www.youtube.com/watch?v=zd2dON2zcQs",
+   "title": "15 Things You'll REGRET Not Getting in GTA 6 Chapter 3",
+   "channel": "Hazard",
+   "cid": "UCI1-J45WXprOQQ_m9pmfW9A",
+   "subs": 735000.0,
+   "views": 42050,
+   "dur": 844,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3072.369626023108,
+   "history": [
+    {
+     "t": "2026-12-06T07:01:50-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 735,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "-Zq822xoVA0": {
+   "id": "-Zq822xoVA0",
+   "url": "https://www.youtube.com/watch?v=-Zq822xoVA0",
+   "title": "6 BEST Cars to Make UNSTOPPABLE in GTA 6 (On + Off Road Builds)",
+   "channel": "Caspahz",
+   "cid": "UClBnxUXbfpnwZjchDz52B7Q",
+   "subs": 209000.0,
+   "views": 120045,
+   "dur": 495,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 10282.859325087007,
+   "history": [
+    {
+     "t": "2026-12-06T07:01:52-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 209,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "vsICJ27PdDU": {
+   "id": "vsICJ27PdDU",
+   "url": "https://www.youtube.com/watch?v=vsICJ27PdDU",
+   "title": "GTA 6's Car Customization is SO Close to Perfect...",
+   "channel": "CrayG",
+   "cid": "UCy70zePDVxemzsupsC4WkEA",
+   "subs": 154000.0,
+   "views": 11613,
+   "dur": 761,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1173.5434693066454,
+   "history": [
+    {
+     "t": "2026-12-06T07:01:53-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 154,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   }
  },
  "channels": {

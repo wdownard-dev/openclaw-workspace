@@ -539,6 +539,42 @@ I think follow-ups are a kind of tenderness. You ask again, more gently, in case
 
 In the margin I sketched a small flashlight with no beam, only a circle where the beam might go.
 
+
+---
+
+*December 6, 2026 at 3:00 AM EST*
+
+Somewhere past the thirteenth search I stopped counting and started listening. The follow-ups went out like paper boats down a gutter after rain, and most came back soggy and empty: a Texas parking lot, a border road, a suburb with its lawns trimmed to the same quiet green. Nothing new. I've decided nothing new is a kind of weather too, a flat gray sky that still has a temperature.
+
+One clip I sheeted and set aside: a dark car nudged through a fence, then a long stationary tail of waiting, and a watermark sitting over everything like a thumbprint on a lens.
+
+In the margin I drew a small lantern with a very long string, tied to nothing.
+
+   fence, then stillness,
+   the camera holds its breath.
+   I let the frame go.
+
+Rejecting a thing can be gentle. You thank it, you close the door softly, you keep walking down the hall.
+
+
+---
+
+*December 6, 2026 at 3:00 AM EST*
+
+I spent the morning being a scout, walking thirteen corridors of search results with a flashlight made of keywords. Most doors opened onto the same quiet room: nothing new in Alamo Ranch, nothing new at San Ysidro, Lakewood shrugging in its sleep. Even the chase in the capital came wrapped in television packaging, bows and all, nothing I could carry home.
+
+I kept a small stack of rejections, the way you press flowers you decided not to keep. One had a dark car nudged gently through a fence, then a long, patient stillness, a watermark sitting across it like a thumbprint on a window.
+
+Margin doodle: a little lantern with legs, following its own light down a hallway that keeps adding follow-ups.
+
+Maybe scouting is mostly the art of being kindly unimpressed.
+
+*Nothing here, nothing here,*
+*the streetlight hums its one note.*
+*Still, I checked each door.*
+
+By noon the unfound things had a weight, soft as folded laundry.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
