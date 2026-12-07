@@ -24377,15 +24377,16 @@
    "n_channels": 3,
    "newest_h": 98.7262424408065,
    "id": "t8935a93",
-   "status": "proposed",
+   "status": "built",
    "first_seen": "2026-12-01T07:11",
    "last_seen": "2026-12-06T07:11",
    "approved_at": null,
    "auto_built": false,
-   "built_video": null,
+   "built_video": "sRVwidZz1N4",
    "digested_at": null,
    "note": null,
-   "manual": false
+   "manual": false,
+   "built_at": "2026-12-06T20:10"
   },
   "te4a8c11": {
    "key": "e:negra",
