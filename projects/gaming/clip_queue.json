@@ -70700,6 +70700,102 @@
    ],
    "route": "opus",
    "hold": "channel_question"
+  },
+  "k2fUUcSMdvs": {
+   "id": "k2fUUcSMdvs",
+   "url": "https://www.youtube.com/watch?v=k2fUUcSMdvs",
+   "title": "GTA 6 - 200 Secrets & Easter Eggs (Farm Horror, Sea Monster, Ghost & More)",
+   "channel": "GAMINGwithTZ",
+   "cid": "UCrnRZPLfsqvURsSDPBLY7qw",
+   "subs": 607000.0,
+   "views": 11696,
+   "dur": 7020,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 633.705653273657,
+   "history": [
+    {
+     "t": "2026-12-07T07:01:45-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 607,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "BFi48UNo5Q8": {
+   "id": "BFi48UNo5Q8",
+   "url": "https://www.youtube.com/watch?v=BFi48UNo5Q8",
+   "title": "22 SECRET GTA 6 Cars With HIDDEN Features (Bypass Key Cloner)",
+   "channel": "Caspahz",
+   "cid": "UClBnxUXbfpnwZjchDz52B7Q",
+   "subs": 211000.0,
+   "views": 216878,
+   "dur": 773,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 19142.174726532983,
+   "history": [
+    {
+     "t": "2026-12-07T07:01:46-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 211,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "CysVO8-VImE": {
+   "id": "CysVO8-VImE",
+   "url": "https://www.youtube.com/watch?v=CysVO8-VImE",
+   "title": "25 CRAZY Things in GTA 6 You Didn't Know You Could Do! #2",
+   "channel": "BDZ",
+   "cid": "UCMGqU0EYqNkLpS29P7bbsEg",
+   "subs": 126000.0,
+   "views": 388149,
+   "dur": 1656,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 22078.498828715063,
+   "history": [
+    {
+     "t": "2026-12-07T07:01:47-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 126,000 subs"
+   ],
+   "route": "opus",
+   "hold": "channel_question"
   }
  },
  "channels": {

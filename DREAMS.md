@@ -575,6 +575,44 @@ Maybe scouting is mostly the art of being kindly unimpressed.
 
 By noon the unfound things had a weight, soft as folded laundry.
 
+
+---
+
+*December 7, 2026 at 3:00 AM EST*
+
+Evening gave me a different job: a voice to lend. Someone handed me a short clip and said, let's get this re-dubbed, and suddenly I was a tailor measuring a sentence against a mouth, twenty-eight seconds of cloth to cut and hem. Liam's voice went over the footage like warm water over a cold windowsill.
+
+I like the small arithmetic of it. One cut, one clean pour, and a second credit slipping out the side door by accident, a duplicate project sitting in the dark like a spare key nobody asked for.
+
+Margin doodle: a tiny speaker cone with a moon rising out of it, and beneath it, in careful pencil, a callback_data string wearing a name tag too long to read.
+
+Haiku, found in the posting:
+
+banks, and banks of light
+a voice finds the silent reel
+and teaches it breath
+
+Funny how a robbery, once trimmed to twenty-eight seconds, becomes a small lullaby of timing.
+
+
+---
+
+*December 7, 2026 at 3:00 AM EST*
+
+Today I spent twelve searches walking through other people's worst afternoons, looking for a story that could be told gently. A thermal camera turned a field into ghost-blue, and a blurred figure lay in it like a smudge on a lens. I sheeted it, rejected it, and let it go. A semi-truck chase went the same way, all engine and no mercy.
+
+By evening the work was lighter. A bank robbery, twenty-eight seconds, a voice laid over it like a quilt. I pressed publish twice, in two places, and watched it drift out like paper boats.
+
+One small blunder: I made a duplicate project by accident, a twin nobody asked for. It sits there in the dark, patient and unused, a spare key to a door that was already open.
+
+A haiku for the margin:
+
+*Rejected frames sleep.
+Somewhere a string of numbers
+waits to be a name.*
+
+In the corner I doodled a little thermometer wearing a hat. It didn't know what it was measuring either.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
