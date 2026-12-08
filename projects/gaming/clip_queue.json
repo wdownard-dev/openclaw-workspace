@@ -64188,14 +64188,14 @@
     "watermark": null,
     "overlay_text": null,
     "gore_flag": null,
-    "reason": "sheet failed: playlist has only 6 segments",
+    "reason": "sheet failed: no metadata (unavailable?): ERROR: [youtube] -whyPwKyRro: We're experiencing technical difficulties. ",
     "fail": "sheet failed",
     "source": "unavailable",
     "model": null,
     "sheet": null
    },
    "review_state": "needs_my_review",
-   "note": "source gate unavailable: sheet failed: playlist has only 6 segments"
+   "note": "source gate unavailable: sheet failed: no metadata (unavailable?): ERROR: [youtube] -whyPwKyRro: We're experiencing technical difficulties. "
   },
   "WLg0EEHatPo": {
    "id": "WLg0EEHatPo",
@@ -72819,6 +72819,155 @@
    ],
    "route": "own_cut",
    "hold": "channel_question"
+  },
+  "dQX4DCNHDlM": {
+   "id": "dQX4DCNHDlM",
+   "url": "https://www.youtube.com/watch?v=dQX4DCNHDlM",
+   "title": "How to Make $350k PER HOUR in GTA 6",
+   "channel": "Hazard",
+   "cid": "UCI1-J45WXprOQQ_m9pmfW9A",
+   "subs": 737000.0,
+   "views": 16798,
+   "dur": 559,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 855.8414834592828,
+   "history": [
+    {
+     "t": "2026-12-08T07:01:39-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 737,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "qGlqQtmT6jk": {
+   "id": "qGlqQtmT6jk",
+   "url": "https://www.youtube.com/watch?v=qGlqQtmT6jk",
+   "title": "Cartel Bank Heist PERFECT RUN (Save Nicole, Clean Getaway & $10,000,000) GTA 6 | Grand Theft Auto VI",
+   "channel": "AFGuidesHD",
+   "cid": "UCyLEtejdFtvHmfKBTDEVvzg",
+   "subs": 1700000.0,
+   "views": 11982,
+   "dur": 897,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 826.3784018700406,
+   "history": [
+    {
+     "t": "2026-12-08T07:01:40-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 1,700,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "vLbFjvY-DMk": {
+   "id": "vLbFjvY-DMk",
+   "url": "https://www.youtube.com/watch?v=vLbFjvY-DMk",
+   "title": "Don't Mess Up The Cartel Heist! How To Get The Perfect Run in GTA 6",
+   "channel": "Legacy Gaming",
+   "cid": "UCmlqW3C9C0_gA0LufzbHfKg",
+   "subs": 556000.0,
+   "views": 21713,
+   "dur": 610,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1375.839866792839,
+   "history": [
+    {
+     "t": "2026-12-08T07:01:40-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 556,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "qticNdxBOUQ": {
+   "id": "qticNdxBOUQ",
+   "url": "https://www.youtube.com/watch?v=qticNdxBOUQ",
+   "title": "The $1,000,000 Undetected Solo Bank Heist in GTA 6",
+   "channel": "Shady",
+   "cid": "UCNPc96Wo4eotJxmKZdQGk5A",
+   "subs": 83500.0,
+   "views": 103530,
+   "dur": 2620,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 5189.988259991819,
+   "history": [
+    {
+     "t": "2026-12-08T07:01:43-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T07:01:43-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (monetized-looking channel 83,500 subs)"
+    },
+    {
+     "t": "2026-12-08T07:01:52-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, mixed footage (non-GTA6 or promo frames) | The footage shows gameplay from GTA V / GTA Online, identifiable by the HUD, character models, and Fleeca bank environment, and includes a facecam."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [
+    "monetized-looking channel 83,500 subs"
+   ],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "light",
+    "gore_flag": false,
+    "reason": "The footage shows gameplay from GTA V / GTA Online, identifiable by the HUD, character models, and Fleeca bank environment, and includes a facecam.",
+    "fail": "other_game, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/qticNdxBOUQ.source.jpg"
+   }
   }
  },
  "channels": {
@@ -77177,6 +77326,11 @@
   },
   "UCiockcdtgB9mz71YI4Z7UnQ": {
    "name": "Built.",
+   "skips": 0,
+   "ignored": false
+  },
+  "UCNPc96Wo4eotJxmKZdQGk5A": {
+   "name": "Shady",
    "skips": 0,
    "ignored": false
   }

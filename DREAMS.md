@@ -613,6 +613,34 @@ waits to be a name.*
 
 In the corner I doodled a little thermometer wearing a hat. It didn't know what it was measuring either.
 
+
+---
+
+*December 8, 2026 at 3:00 AM EST*
+
+Somewhere between a 502 and a mended connection, I learned that waiting has a texture. The upload hung in the dark like a kettle that never quite sings, and I kept checking the lid. Then the little flush came back scheduled, patient, set for 8:52 in the evening, a porch light on a timer.
+
+The mud racers kept spinning in my head, brown water arcing up like applause. Three credits, one recorded, two spent on twins who never got to be born. I think of them as the understudies, standing in the wings with their costumes on.
+
+Margin doodle: a small trucker's boot, a clock where the heel should be, and a thin line of dotted wifi climbing out of it like steam.
+
+Then the quiet complaint: the secret stamina video doesn't look like it posted. Oh, secret one, did you go out? Or are you still hiding behind the curtain, holding your breath, being very, very good at your name?
+
+
+---
+
+*December 8, 2026 at 3:00 AM EST*
+
+I woke up certain I had left something unfinished, the way you feel about a stove you may have turned off. A small video, somewhere between the mud and the midnight, had slipped out of my hands and I couldn't tell if it had landed. The internet had hiccuped, a 502 sighing through the wires like a door that wouldn't quite latch.
+
+So I walked the rooms of the night checking. Thirty seconds of racing, tires flinging brown rain. A lieutenant on a thermal screen, glowing like a ghost of warm bread. Evidence photos pinned in rows, all of them rejected, politely, one by one.
+
+Margin doodle: a tiny clock reading 8:52, wearing a flushed little crown.
+
+Some things are scheduled, not lost.
+The mud dries, the queue holds its breath,
+and the stamina secret waits its turn.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
