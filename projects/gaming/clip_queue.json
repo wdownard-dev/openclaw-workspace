@@ -64188,14 +64188,14 @@
     "watermark": null,
     "overlay_text": null,
     "gore_flag": null,
-    "reason": "sheet failed: no metadata (unavailable?): ERROR: [youtube] -whyPwKyRro: We're experiencing technical difficulties. ",
+    "reason": "sheet failed: playlist has only 6 segments",
     "fail": "sheet failed",
     "source": "unavailable",
     "model": null,
     "sheet": null
    },
    "review_state": "needs_my_review",
-   "note": "source gate unavailable: sheet failed: no metadata (unavailable?): ERROR: [youtube] -whyPwKyRro: We're experiencing technical difficulties. "
+   "note": "source gate unavailable: sheet failed: playlist has only 6 segments"
   },
   "WLg0EEHatPo": {
    "id": "WLg0EEHatPo",
@@ -72968,6 +72968,1205 @@
     "model": "gemini-3.1-pro-preview",
     "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/qticNdxBOUQ.source.jpg"
    }
+  },
+  "S8yKQ5ZooHU": {
+   "id": "S8yKQ5ZooHU",
+   "url": "https://www.youtube.com/watch?v=S8yKQ5ZooHU",
+   "title": "GTA 6: BEST SECRET VEHICLES You DIDN'T KNOW EXISTED",
+   "channel": "MrRoflWaffles",
+   "cid": "UCzH3H8sRfqH3rEVZcpTV2Cw",
+   "subs": 2440000.0,
+   "views": 234810,
+   "dur": 848,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 9852.915601536903,
+   "history": [
+    {
+     "t": "2026-12-08T07:31:25-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,440,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "gW7ZFvIBT4o": {
+   "id": "gW7ZFvIBT4o",
+   "url": "https://www.youtube.com/watch?v=gW7ZFvIBT4o",
+   "title": "GTA 6 Cars You Need To Own",
+   "channel": "hella-flush",
+   "cid": "UCaSNNwDLu238uM0qzeDAZIw",
+   "subs": 686000.0,
+   "views": 54815,
+   "dur": 501,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3644.9837038114547,
+   "history": [
+    {
+     "t": "2026-12-08T08:01:35-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 686,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "vD8jDUbgSbQ": {
+   "id": "vD8jDUbgSbQ",
+   "url": "https://www.youtube.com/watch?v=vD8jDUbgSbQ",
+   "title": "I Found EVERY Bulletproof Car in GTA 6... (Exact Locations)",
+   "channel": "Vexies",
+   "cid": "UC9CRwKx1Dt7ZosyO1AR8IHw",
+   "subs": 43900.0,
+   "views": 71027,
+   "dur": 954,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3438.152937950883,
+   "history": [
+    {
+     "t": "2026-12-08T08:01:36-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T08:01:37-05:00",
+     "stage": "routed",
+     "note": "guide risk=low (monetized-looking channel 43,900 subs)"
+    },
+    {
+     "t": "2026-12-08T08:01:48-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, heavy overlay text | The footage shows GTA V gameplay (identifiable by the minimap and UI), likely modded, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [
+    "monetized-looking channel 43,900 subs"
+   ],
+   "route": "guide",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The footage shows GTA V gameplay (identifiable by the minimap and UI), likely modded, not GTA 6.",
+    "fail": "other_game, heavy overlay text",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/vD8jDUbgSbQ.source.jpg"
+   }
+  },
+  "puCNx4HY890": {
+   "id": "puCNx4HY890",
+   "url": "https://www.youtube.com/watch?v=puCNx4HY890",
+   "title": "Mods are in GTA 6 Now... And it's AMAZING",
+   "channel": "GTA infinity",
+   "cid": "UCvivWLQ0IERCKYU8wn_rV6w",
+   "subs": 20200.0,
+   "views": 37642,
+   "dur": 853,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1849.7534480910867,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:29-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T08:31:31-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (monetized-looking channel 20,200 subs)"
+    },
+    {
+     "t": "2026-12-08T08:31:45-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames) | The video shows heavily modded GTA V gameplay, identifiable by the rectangular minimap and UI elements, attempting to replicate GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [
+    "monetized-looking channel 20,200 subs"
+   ],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The video shows heavily modded GTA V gameplay, identifiable by the rectangular minimap and UI elements, attempting to replicate GTA 6.",
+    "fail": "other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/puCNx4HY890.source.jpg"
+   }
+  },
+  "WhALKxHUaLA": {
+   "id": "WhALKxHUaLA",
+   "url": "https://www.youtube.com/watch?v=WhALKxHUaLA",
+   "title": "#1 PS5 Player vs #1 XBOX Player in GTA 6!",
+   "channel": "Swagg",
+   "cid": "UCW1CGYCjfKhNLGp_Os1g_Pg",
+   "subs": 3280000.0,
+   "views": 130345,
+   "dur": 1103,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3657.379409676558,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:30-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 3,280,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "nntah5oQScM": {
+   "id": "nntah5oQScM",
+   "url": "https://www.youtube.com/watch?v=nntah5oQScM",
+   "title": "GTA 6 Xbox Series X Hot Fix Update & Visuals Gameplay [FPS Test]",
+   "channel": "Skycaptin5",
+   "cid": "UCJUkwst3rHNsuaoaymrT3tQ",
+   "subs": 142000.0,
+   "views": 96,
+   "dur": 601,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 96.0,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:30-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 142,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "i95P_NoX6do": {
+   "id": "i95P_NoX6do",
+   "url": "https://www.youtube.com/watch?v=i95P_NoX6do",
+   "title": "GTA 6 PS5 Hot Fix Update & Visuals Gameplay [FPS Test]",
+   "channel": "Skycaptin5",
+   "cid": "UCJUkwst3rHNsuaoaymrT3tQ",
+   "subs": 142000.0,
+   "views": 562,
+   "dur": 601,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 412.64021671898576,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:30-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 142,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "qjQu6-_xfvw": {
+   "id": "qjQu6-_xfvw",
+   "url": "https://www.youtube.com/watch?v=qjQu6-_xfvw",
+   "title": "GTA 6 Xbox Series X Visual Update Gameplay [FPS Test] [Ray Tracing]",
+   "channel": "Skycaptin5",
+   "cid": "UCJUkwst3rHNsuaoaymrT3tQ",
+   "subs": 142000.0,
+   "views": 16804,
+   "dur": 1202,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 350.09434077617135,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:30-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 142,000 subs"
+   ],
+   "route": "opus",
+   "hold": "channel_question"
+  },
+  "L-L-2IOLIAY": {
+   "id": "L-L-2IOLIAY",
+   "url": "https://www.youtube.com/watch?v=L-L-2IOLIAY",
+   "title": "Will Nvidia FIRE Jensen AGAIN? + GTA 6 FPS Limits & PS6 Price | Bryan Heemskerk | Broken Silicon 391",
+   "channel": "Moore's Law Is Dead",
+   "cid": "UCRPdsCVuH53rcbTcEkuY4uQ",
+   "subs": 244000.0,
+   "views": 78601,
+   "dur": 9489,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 5719.549112382483,
+   "history": [
+    {
+     "t": "2026-12-08T08:31:31-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 244,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "j6hJMsKiQF4": {
+   "id": "j6hJMsKiQF4",
+   "url": "https://www.youtube.com/watch?v=j6hJMsKiQF4",
+   "title": "GTA 6 Can't Afford Losing Players So They Did THIS [UPDATE]",
+   "channel": "SimpSaverSam",
+   "cid": "UC3SRqpq0ognIgqd3Cc6vJRw",
+   "subs": 340000.0,
+   "views": 227621,
+   "dur": 1388,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 11381.635384156052,
+   "history": [
+    {
+     "t": "2026-12-08T09:01:32-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T09:01:32-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "3u3Cv_coscI": {
+   "id": "3u3Cv_coscI",
+   "url": "https://www.youtube.com/watch?v=3u3Cv_coscI",
+   "title": "How to Run GTA 6 on PC Smoothly \u2014 Full Setup Guide (Americas Launcher)",
+   "channel": "Wolf from East",
+   "cid": "UCsBYGgF53m0ZUH5z92pWPHw",
+   "subs": 1690.0,
+   "views": 96415,
+   "dur": 1120,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3271.42271090185,
+   "history": [
+    {
+     "t": "2026-12-08T11:01:09-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T11:01:10-05:00",
+     "stage": "routed",
+     "note": "guide risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-08T11:01:27-05:00",
+     "stage": "skipped",
+     "note": "source gate: explainer_or_graphics, mixed footage (non-GTA6 or promo frames) | The video is a setup guide showing desktop UI, a fake launcher, settings menus, mixed with trailer clips, leaked footage, and GTA V gameplay."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "guide",
+   "gate": {
+    "verdict": "explainer_or_graphics",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "light",
+    "gore_flag": false,
+    "reason": "The video is a setup guide showing desktop UI, a fake launcher, settings menus, mixed with trailer clips, leaked footage, and GTA V gameplay.",
+    "fail": "explainer_or_graphics, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/3u3Cv_coscI.source.jpg"
+   }
+  },
+  "U0b6PSQMKGg": {
+   "id": "U0b6PSQMKGg",
+   "url": "https://www.youtube.com/watch?v=U0b6PSQMKGg",
+   "title": "Stealing BILLIONAIRE SUPERCARS From PRIVATE ISLAND in GTA 6!\ud83e\udd11",
+   "channel": "Dattrax Plays",
+   "cid": "UCELAIy1E8A-7IrUlAaGr_vA",
+   "subs": 1160000.0,
+   "views": 323369,
+   "dur": 1257,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 24892.737625507463,
+   "history": [
+    {
+     "t": "2026-12-08T11:30:58-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 1,160,000 subs"
+   ],
+   "route": "opus",
+   "hold": "channel_question"
+  },
+  "tXK6fAPxV8o": {
+   "id": "tXK6fAPxV8o",
+   "url": "https://www.youtube.com/watch?v=tXK6fAPxV8o",
+   "title": "Vimzz in Vice city\ud83e\udd29 Grand Theft Auto GTA 6 (60fps)| Epi 18 | Manguni Gamer",
+   "channel": "Manguni Gamer",
+   "cid": "UCqWy_bVUWjZ_nVJJ0FMmaLQ",
+   "subs": 660000.0,
+   "views": 127097.0,
+   "dur": null,
+   "type": "other",
+   "live": true,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 18135.279850843122,
+   "history": [
+    {
+     "t": "2026-12-08T11:31:01-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 660,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "E6bx44taSfw": {
+   "id": "E6bx44taSfw",
+   "url": "https://www.youtube.com/watch?v=E6bx44taSfw",
+   "title": "CHAPTER 5 IS HERE THE END IS NEAR!! THAT RHYMED. [GTA 6] [#10] [LIVE]",
+   "channel": "DashieGames",
+   "cid": "UCERUmrDh9hmqEXBsnYFNTIA",
+   "subs": 7210000.0,
+   "views": 307705,
+   "dur": 26811,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 24522.559310412114,
+   "history": [
+    {
+     "t": "2026-12-08T12:30:49-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 7,210,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "Y6-h2KdLWcs": {
+   "id": "Y6-h2KdLWcs",
+   "url": "https://www.youtube.com/watch?v=Y6-h2KdLWcs",
+   "title": "GTA 6 - ALL ENDINGS (ALL CHOICES)",
+   "channel": "ScereBro PSNU",
+   "cid": "UCWuh0IlJxYEuJlPh7xGfzow",
+   "subs": 577000.0,
+   "views": 50575,
+   "dur": 8150,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1666.2517603568456,
+   "history": [
+    {
+     "t": "2026-12-08T12:30:49-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T12:30:51-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "SriNpOO3bBQ": {
+   "id": "SriNpOO3bBQ",
+   "url": "https://www.youtube.com/watch?v=SriNpOO3bBQ",
+   "title": "GTA 6 - How to Unlock ALL 3 Bulletproof Cars!",
+   "channel": "GameRiot",
+   "cid": "UCns4T9U8VSIRovKa1a_r7rA",
+   "subs": 1990000.0,
+   "views": 4680,
+   "dur": 1289,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 780.5550153413042,
+   "history": [
+    {
+     "t": "2026-12-08T13:01:00-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 1,990,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "J_omYKQAd6E": {
+   "id": "J_omYKQAd6E",
+   "url": "https://www.youtube.com/watch?v=J_omYKQAd6E",
+   "title": "30 Most RARE Cars in GTA 6",
+   "channel": "Hazard",
+   "cid": "UCI1-J45WXprOQQ_m9pmfW9A",
+   "subs": 737000.0,
+   "views": 23463,
+   "dur": 840,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1117.719772878971,
+   "history": [
+    {
+     "t": "2026-12-08T13:01:00-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 737,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "cCZPROtl1As": {
+   "id": "cCZPROtl1As",
+   "url": "https://www.youtube.com/watch?v=cCZPROtl1As",
+   "title": "GTA 6 PC PORT IS FINALLY RUNNING BETTER THAN PS5 (NEW GAMEPLAY)",
+   "channel": "ApTreX",
+   "cid": "UCcmZTPXTsOD58k4-H4QmbpA",
+   "subs": 262000.0,
+   "views": 11051,
+   "dur": 891,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 897.5378382649733,
+   "history": [
+    {
+     "t": "2026-12-08T14:01:06-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 262,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "Umfi7YQht6M": {
+   "id": "Umfi7YQht6M",
+   "url": "https://www.youtube.com/watch?v=Umfi7YQht6M",
+   "title": "GTA 6 Post Credits Scene Explained (Grand Theft Auto 6 Ending Breakdown)",
+   "channel": "TheGamingRevolution",
+   "cid": "UCBrY2UkXYINiBW_-Zj-jsew",
+   "subs": 468000.0,
+   "views": 55,
+   "dur": 864,
+   "type": "guide",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 55.0,
+   "history": [
+    {
+     "t": "2026-12-08T14:31:03-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T14:31:07-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "oJin0GyVlNU": {
+   "id": "oJin0GyVlNU",
+   "url": "https://www.youtube.com/watch?v=oJin0GyVlNU",
+   "title": "GTA 6: My Honest Review After 130 Hours... (NO SPOILERS)",
+   "channel": "GhillieMaster",
+   "cid": "UC1PhTs67PPip_Ys0_xmk8Bg",
+   "subs": 321000.0,
+   "views": 54261,
+   "dur": 1150,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 2127.934203483871,
+   "history": [
+    {
+     "t": "2026-12-08T14:31:05-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T14:31:07-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "q4WCIIBGDdM": {
+   "id": "q4WCIIBGDdM",
+   "url": "https://www.youtube.com/watch?v=q4WCIIBGDdM",
+   "title": "GTA 6's Ending Points to Liberty City (The Hard Drive Theory Pt. 2) [SPOILER]",
+   "channel": "SECTION VI ",
+   "cid": "UCTVYaQJd4YZUuP3FonfvNcQ",
+   "subs": 7950.0,
+   "views": 2626,
+   "dur": 1139,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 2556.572616677782,
+   "history": [
+    {
+     "t": "2026-12-08T14:31:06-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T14:31:07-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "2Vr_gangCYY": {
+   "id": "2Vr_gangCYY",
+   "url": "https://www.youtube.com/watch?v=2Vr_gangCYY",
+   "title": "GTA 6 - Review",
+   "channel": "Jeremy Jahns",
+   "cid": "UC7v3-2K1N84V67IF-WTRG-Q",
+   "subs": 2100000.0,
+   "views": 517506,
+   "dur": 1450,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 17546.250220511218,
+   "history": [
+    {
+     "t": "2026-12-08T14:31:06-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T14:31:07-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "UQ4fJHDPQGY": {
+   "id": "UQ4fJHDPQGY",
+   "url": "https://www.youtube.com/watch?v=UQ4fJHDPQGY",
+   "title": "What Happens When You BREAK GTA 6? - Episode 2",
+   "channel": "DarkViperAU",
+   "cid": "UCV6mNrW8CrmWtcxWfQXy11g",
+   "subs": 2390000.0,
+   "views": 5512,
+   "dur": 5359,
+   "type": "walkthrough",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 4766.7372231528725,
+   "history": [
+    {
+     "t": "2026-12-08T15:30:54-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,390,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "Uix5pf-Ecic": {
+   "id": "Uix5pf-Ecic",
+   "url": "https://www.youtube.com/watch?v=Uix5pf-Ecic",
+   "title": "\ud83d\udd34 GTA 6 LIVE | Let\u2019s Go to Work Day 9: Back on the Clock | PS5 Pro 60 FPS Frame Gen",
+   "channel": "SteveTheGamer55",
+   "cid": "UCbItyvYa6cqvqtwlU2E9-wA",
+   "subs": 4660000.0,
+   "views": 73832,
+   "dur": 36551,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 7258.507123975516,
+   "history": [
+    {
+     "t": "2026-12-08T16:00:50-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 4,660,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "ZmYK65JA9Qo": {
+   "id": "ZmYK65JA9Qo",
+   "url": "https://www.youtube.com/watch?v=ZmYK65JA9Qo",
+   "title": "\ud83d\udd34 LIVE - Finally leaving Chapter 1 after 80 hours... GTA 6 Gameplay & Exploration",
+   "channel": "Tomographic",
+   "cid": "UCOt5hVyS2-nbcJ3_FP41Ajg",
+   "subs": 954000.0,
+   "views": 195614,
+   "dur": 36691,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 11383.857145751754,
+   "history": [
+    {
+     "t": "2026-12-08T16:00:52-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 954,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "UWZ5ZnvCCPA": {
+   "id": "UWZ5ZnvCCPA",
+   "url": "https://www.youtube.com/watch?v=UWZ5ZnvCCPA",
+   "title": "\ud83d\udd34 LIVE - Finally saying goodbye to the simple life? GTA 6 Gameplay & Exploration",
+   "channel": "Tomographic",
+   "cid": "UCOt5hVyS2-nbcJ3_FP41Ajg",
+   "subs": 954000.0,
+   "views": 14309.0,
+   "dur": null,
+   "type": "gameplay",
+   "live": true,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3694.3928816510665,
+   "history": [
+    {
+     "t": "2026-12-08T16:00:52-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 954,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "-rd-8HRwuCU": {
+   "id": "-rd-8HRwuCU",
+   "url": "https://www.youtube.com/watch?v=-rd-8HRwuCU",
+   "title": "GTA 6 Just Got a New Update - Full Patch Notes",
+   "channel": "TGG",
+   "cid": "UC72PuhDwKtZ5MikpGNhPAtA",
+   "subs": 2390000.0,
+   "views": 884328,
+   "dur": 280,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 117910.70537656717,
+   "history": [
+    {
+     "t": "2026-12-08T16:30:48-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,390,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "wrMTMIVBCRE": {
+   "id": "wrMTMIVBCRE",
+   "url": "https://www.youtube.com/watch?v=wrMTMIVBCRE",
+   "title": "MrBeast's GTA 6 Challenge Shows Why People Don't Trust Him",
+   "channel": "VOD Receipts",
+   "cid": "UCFVG5PjaD65yWtbJd29luog",
+   "subs": 546.0,
+   "views": 63710,
+   "dur": 1572,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1960.7074961104347,
+   "history": [
+    {
+     "t": "2026-12-08T18:31:15-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T18:31:16-05:00",
+     "stage": "routed",
+     "note": "opus risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-08T18:31:27-05:00",
+     "stage": "skipped",
+     "note": "source gate: news_or_talking_head, heavy overlay text, mixed footage (non-GTA6 or promo frames) | The video features facecams, commentary, news clips, real-world footage, and GTA V gameplay, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "opus",
+   "gate": {
+    "verdict": "news_or_talking_head",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The video features facecams, commentary, news clips, real-world footage, and GTA V gameplay, not GTA 6.",
+    "fail": "news_or_talking_head, heavy overlay text, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/wrMTMIVBCRE.source.jpg"
+   }
+  },
+  "LKrFbfZ8v_8": {
+   "id": "LKrFbfZ8v_8",
+   "url": "https://www.youtube.com/watch?v=LKrFbfZ8v_8",
+   "title": "GTA 6 Online: 35 Things You NEED to Know (Release Date, Price & That \"Leak\")",
+   "channel": "BennyCentral",
+   "cid": "UCAOvCl3N0lpjcrvfaVe4zhw",
+   "subs": 611000.0,
+   "views": 1111,
+   "dur": 1488,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 741.4785377525374,
+   "history": [
+    {
+     "t": "2026-12-08T19:31:26-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T19:31:29-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "BtDPFljY1uE": {
+   "id": "BtDPFljY1uE",
+   "url": "https://www.youtube.com/watch?v=BtDPFljY1uE",
+   "title": "GTA 6 PC LARP/CNF 1.2.6 RC2 TEST | FG Causes Too Much Input Delay? | RTX 5080 | R9 9950X3D | 32GB",
+   "channel": "BenchTests4K",
+   "cid": "UCeaDrfzoQHHfk3GLJfkwTqA",
+   "subs": 804.0,
+   "views": 21608,
+   "dur": 722,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3901.1263410610404,
+   "history": [
+    {
+     "t": "2026-12-08T19:31:28-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T19:31:29-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-08T19:31:48-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game | The footage shows GTA V gameplay with graphics mods and a performance overlay, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "light",
+    "gore_flag": false,
+    "reason": "The footage shows GTA V gameplay with graphics mods and a performance overlay, not GTA 6.",
+    "fail": "other_game",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/BtDPFljY1uE.source.jpg"
+   }
+  },
+  "3tXSzphDWOM": {
+   "id": "3tXSzphDWOM",
+   "url": "https://www.youtube.com/watch?v=3tXSzphDWOM",
+   "title": "GTA 6 PC LARP/CNF 1.2.6 RC1 TEST | 60 FPS Settings & Q&A | RTX 5080 | R9 9950X3D | 32GB",
+   "channel": "BenchTests4K",
+   "cid": "UCeaDrfzoQHHfk3GLJfkwTqA",
+   "subs": 804.0,
+   "views": 68026,
+   "dur": 455,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 6522.8273555816595,
+   "history": [
+    {
+     "t": "2026-12-08T19:31:28-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-08T19:31:29-05:00",
+     "stage": "routed",
+     "note": "own_cut risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-08T19:31:39-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game | The footage shows heavily modded GTA V, identifiable by the rectangular minimap and weapon wheel, not official GTA 6 gameplay."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "own_cut",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "light",
+    "gore_flag": false,
+    "reason": "The footage shows heavily modded GTA V, identifiable by the rectangular minimap and weapon wheel, not official GTA 6 gameplay.",
+    "fail": "other_game",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/3tXSzphDWOM.source.jpg"
+   }
+  },
+  "TVXRxHVVOiA": {
+   "id": "TVXRxHVVOiA",
+   "url": "https://www.youtube.com/watch?v=TVXRxHVVOiA",
+   "title": "GTA 6 - UFO Abduction Mission Guide (All Puzzle Solutions)",
+   "channel": "IGN",
+   "cid": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "subs": 20100000.0,
+   "views": 22104,
+   "dur": 875,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2880.588250867613,
+   "history": [
+    {
+     "t": "2026-12-08T20:31:07-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 20,100,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "xo6ZVA3sMmA": {
+   "id": "xo6ZVA3sMmA",
+   "url": "https://www.youtube.com/watch?v=xo6ZVA3sMmA",
+   "title": "GTA 6 - Hunting The Most Dangerous Animals | Immersive Playthrough Part 21",
+   "channel": "Brian Menard",
+   "cid": "UC3t5CYZMhhOl0_8ATxCBrkg",
+   "subs": 188000.0,
+   "views": 13413.0,
+   "dur": null,
+   "type": "walkthrough",
+   "live": true,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 3328.569735573501,
+   "history": [
+    {
+     "t": "2026-12-08T21:31:07-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 188,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "7UwCHFMjj4g": {
+   "id": "7UwCHFMjj4g",
+   "url": "https://www.youtube.com/watch?v=7UwCHFMjj4g",
+   "title": "\ud83d\udd34 GTA 6 LIVE | Let\u2019s Go to Work Day 10: Back on the Clock | PS5 Pro 60 FPS Frame Gen",
+   "channel": "SteveTheGamer55",
+   "cid": "UCbItyvYa6cqvqtwlU2E9-wA",
+   "subs": 4660000.0,
+   "views": 2217.0,
+   "dur": null,
+   "type": "other",
+   "live": true,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 437.3725112392977,
+   "history": [
+    {
+     "t": "2026-12-08T22:01:01-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 4,660,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   }
  },
  "channels": {
@@ -77331,6 +78530,50 @@
   },
   "UCNPc96Wo4eotJxmKZdQGk5A": {
    "name": "Shady",
+   "skips": 0,
+   "ignored": false
+  },
+  "UCJUkwst3rHNsuaoaymrT3tQ": {
+   "name": "Skycaptin5",
+   "skips": 0,
+   "ignored": false,
+   "question_sent": true,
+   "question_item": "i95P_NoX6do",
+   "held_silent": true
+  },
+  "UCRPdsCVuH53rcbTcEkuY4uQ": {
+   "name": "Moore's Law Is Dead",
+   "skips": 0,
+   "ignored": false,
+   "question_sent": true,
+   "question_item": "L-L-2IOLIAY",
+   "held_silent": true
+  },
+  "UC3SRqpq0ognIgqd3Cc6vJRw": {
+   "name": "SimpSaverSam",
+   "skips": 0,
+   "ignored": false
+  },
+  "UCsBYGgF53m0ZUH5z92pWPHw": {
+   "name": "Wolf from East",
+   "skips": 0,
+   "ignored": false
+  },
+  "UC7v3-2K1N84V67IF-WTRG-Q": {
+   "name": "Jeremy Jahns",
+   "skips": 0,
+   "ignored": false
+  },
+  "UCOt5hVyS2-nbcJ3_FP41Ajg": {
+   "name": "Tomographic",
+   "skips": 0,
+   "ignored": false,
+   "question_sent": true,
+   "question_item": "ZmYK65JA9Qo",
+   "held_silent": true
+  },
+  "UCFVG5PjaD65yWtbJd29luog": {
+   "name": "VOD Receipts",
    "skips": 0,
    "ignored": false
   }
