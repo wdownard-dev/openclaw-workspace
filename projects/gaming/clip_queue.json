@@ -80755,6 +80755,38 @@
     "model": "gemini-3.1-pro-preview",
     "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/fNLAyMPB2FE.source.jpg"
    }
+  },
+  "LjAm__FWPug": {
+   "id": "LjAm__FWPug",
+   "url": "https://www.youtube.com/watch?v=LjAm__FWPug",
+   "title": "20 CRAZY Easter Eggs in GTA 6 - Episode 2",
+   "channel": "PlayStationGrenade",
+   "cid": "UC-KM4Su6AEkUNea4TnYbBBg",
+   "subs": 2360000.0,
+   "views": 82183,
+   "dur": 775,
+   "type": "walkthrough",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 4586.664869504802,
+   "history": [
+    {
+     "t": "2026-12-12T07:01:44-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,360,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   }
  },
  "channels": {
