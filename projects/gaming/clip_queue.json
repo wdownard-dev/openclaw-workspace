@@ -82838,6 +82838,120 @@
     "model": "gemini-3.1-pro-preview",
     "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/zubgiThWwqk.source.jpg"
    }
+  },
+  "8p0_ecECbI8": {
+   "id": "8p0_ecECbI8",
+   "url": "https://www.youtube.com/watch?v=8p0_ecECbI8",
+   "title": "GTA 6: 10 Updates Rockstar Would REGRET Ignoring",
+   "channel": "gameranx",
+   "cid": "UCNvzD7Z-g64bPXxGzaQaa4g",
+   "subs": 8680000.0,
+   "views": 337242,
+   "dur": 1009,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 19170.873870540676,
+   "history": [
+    {
+     "t": "2026-12-13T07:02:01-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-13T07:02:03-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "k5xNYNYs7wE": {
+   "id": "k5xNYNYs7wE",
+   "url": "https://www.youtube.com/watch?v=k5xNYNYs7wE",
+   "title": "GTA 6 New CONTENT UPDATE LEAKS... (Liberty City)",
+   "channel": "WhosImmortal",
+   "cid": "UCLEsipUKnZpQnGDJ1Dpk6wg",
+   "subs": 1000000.0,
+   "views": 31110,
+   "dur": 560,
+   "type": "other",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 2326.4671793223442,
+   "history": [
+    {
+     "t": "2026-12-13T07:02:02-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-13T07:02:03-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "lkAAitXY1_8": {
+   "id": "lkAAitXY1_8",
+   "url": "https://www.youtube.com/watch?v=lkAAitXY1_8",
+   "title": "GTA 6 Mythbusters: Episode 1 (Busting 12 Myths!)",
+   "channel": "TGG",
+   "cid": "UC72PuhDwKtZ5MikpGNhPAtA",
+   "subs": 2390000.0,
+   "views": 309557,
+   "dur": 915,
+   "type": "walkthrough",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 8041.846436832335,
+   "history": [
+    {
+     "t": "2026-12-13T07:31:27-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered"
+  },
+  "wxGSCo4AJhg": {
+   "id": "wxGSCo4AJhg",
+   "url": "https://www.youtube.com/watch?v=wxGSCo4AJhg",
+   "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
+   "channel": "Techno Gamerz",
+   "cid": "UCX8pnu3DYUnx8qy8V_c6oHg",
+   "subs": 54200000.0,
+   "views": 3151953,
+   "dur": 4151,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 350240.92086416215,
+   "history": [
+    {
+     "t": "2026-12-13T07:31:29-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered"
   }
  },
  "channels": {

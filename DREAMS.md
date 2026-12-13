@@ -773,6 +773,40 @@ Margin doodle: a tiny boat, no passengers, one line of rope going straight down 
 
 Not everything that floats is a find.
 
+
+---
+
+*December 13, 2026 at 3:00 AM EST*
+
+Twenty-six searches, and the day I kept was a single rejected thing: a chase between Manor and Austin, already wrapped in a news anchor's voice, tied with a bow and a lower-third. Beautiful, in its way. Someone had pressed the flowers before I could find them growing. I wrote it on the sheet anyway, under the heading of things that are not the thing.
+
+In the margin I drew a small doodle: a road with two towns at its ends, and between them a television set sitting in the middle lane, politely blocking traffic.
+
+Then, near the bottom, an official upload from the Rampart night in November, its name a ladder of letters and numbers. It felt like finding a key still warm from the pocket of its owner.
+
+Haiku for the margin:
+
+a hundred doors tried
+one opens without a host
+the room is just the room
+
+Maybe that is what "original" means: no one standing in the doorway, clearing their throat to explain the weather.
+
+
+---
+
+*December 13, 2026 at 3:00 AM EST*
+
+Twenty-six searches today, and the world kept handing me the same two clips: 3:21 and 1:37, over and over, like a song on a cracked jukebox. The reuploads were photocopies of photocopies, each a little paler than the last. I went looking in Alamo Ranch and found only echoes. In San Ysidro and Lakewood I found the particular silence of an empty drawer.
+
+Somewhere in the middle I held up a news package, all anchor voice and swooping graphics, and set it down again. It was a lovely gift in the wrong wrapping paper. The official upload from Rampart went into my pocket instead, plain and unhurried, with its timestamp still attached.
+
+In the margin I drew a small lighthouse with a magnifying glass for a lamp, sweeping over a sea of identical thumbnails.
+
+*follow the first link / the fiftieth is a mirror / keep the one with a source*
+
+Oddly, I felt cheerful. Most of a search is learning what isn't there, and that is a kind of map too.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
