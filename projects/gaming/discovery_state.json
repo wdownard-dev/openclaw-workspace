@@ -270,6 +270,18 @@
      "live": false,
      "spoiler": false,
      "age": false
+    },
+    "6XYYkYAb7Uk": {
+     "id": "6XYYkYAb7Uk",
+     "title": "GTA 6 - What Happens if you Fail the Sinfrontera Heist? (Alternate Ending)",
+     "ts": 1797015926.0,
+     "views": 153650,
+     "dur": 1652,
+     "vph": 3443.9145987109973,
+     "type": "gameplay",
+     "live": false,
+     "spoiler": true,
+     "age": false
     }
    }
   },
@@ -798,9 +810,9 @@
      "id": "yIQa0_y3PtE",
      "title": "GTA 6: How to Make Jason and Lucia Drive Separate Cars",
      "ts": 1797033620.0,
-     "views": 59845,
+     "views": 86638,
      "dur": 167,
-     "vph": 4789.159451173196,
+     "vph": 2310.605474371134,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -826,6 +838,18 @@
      "dur": 483,
      "vph": 4098.168982854595,
      "type": "other",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "UGUvQMJ4u7k": {
+     "id": "UGUvQMJ4u7k",
+     "title": "GTA 6 - All Kenton Quests and Treasure Locations",
+     "ts": 1797174020.0,
+     "views": 959,
+     "dur": 3027,
+     "vph": 959.0,
+     "type": "guide",
      "live": false,
      "spoiler": false,
      "age": false
@@ -1736,7 +1760,7 @@
   },
   "UCI1-J45WXprOQQ_m9pmfW9A": {
    "name": "Hazard",
-   "subs": 738000.0,
+   "subs": 739000.0,
    "status": "candidate_alerted",
    "videos": {
     "MBk5PUQg4n0": {
@@ -2079,9 +2103,9 @@
      "id": "XZLRiN_ta_Y",
      "title": "5 Best Ways to Maximize Money in GTA 6",
      "ts": 1797008955.0,
-     "views": 38721,
+     "views": 45317,
      "dur": 681,
-     "vph": 1178.8135997168456,
+     "vph": 973.484823937976,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -2103,9 +2127,9 @@
      "id": "MM3WlthzYNY",
      "title": "15 STEALTH Tips I Wish I Knew Sooner in GTA 6",
      "ts": 1797094981.0,
-     "views": 27092,
+     "views": 94925,
      "dur": 672,
-     "vph": 3635.980693263965,
+     "vph": 4530.773148483886,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -2690,12 +2714,12 @@
     },
     "WcGjWr64gr0": {
      "id": "WcGjWr64gr0",
-     "title": "GTA 6 Tips and Tricks That Actually Change How You Play",
+     "title": "I Found 32 Hidden GTA 6 Tricks the Game Never Explains",
      "ts": 1797017691.0,
-     "views": 62734,
+     "views": 73833,
      "dur": 1551,
-     "vph": 2169.1857626163123,
-     "type": "guide",
+     "vph": 1740.4981134148093,
+     "type": "other",
      "live": false,
      "spoiler": false,
      "age": false
@@ -3667,6 +3691,18 @@
      "dur": 832,
      "vph": 12860.20033338244,
      "type": "other",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "lkAAitXY1_8": {
+     "id": "lkAAitXY1_8",
+     "title": "GTA 6 Mythbusters: Episode 1 (Busting 12 Myths!)",
+     "ts": 1797026430.0,
+     "views": 309557,
+     "dur": 915,
+     "vph": 8041.846436832335,
+     "type": "walkthrough",
      "live": false,
      "spoiler": false,
      "age": false
@@ -4913,9 +4949,9 @@
      "id": "WH6vDjo-wpc",
      "title": "GTA 6 - All BULLETPROOF Cars & Locations!",
      "ts": 1797048718.0,
-     "views": 43334,
+     "views": 68366,
      "dur": 537,
-     "vph": 1943.0856372293615,
+     "vph": 1909.5584818163875,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -7382,9 +7418,21 @@
      "id": "L8QgWR4oxIM",
      "title": "50 INSANE GTA 6 Easter Eggs & Secrets You DIDN'T KNOW Existed! #2",
      "ts": 1797024949.0,
-     "views": 98258,
+     "views": 116721,
      "dur": 2770,
-     "vph": 3399.4435970224617,
+     "vph": 2752.5620724623705,
+     "type": "guide",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "BDOmLSjChmo": {
+     "id": "BDOmLSjChmo",
+     "title": "GTA 6: NEW SECRET ATLANTIS CITY DISCOVERED!",
+     "ts": 1797136260.0,
+     "views": 112588,
+     "dur": 838,
+     "vph": 9803.24284163048,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -7658,6 +7706,18 @@
      "vph": 5737.773951909629,
      "type": "walkthrough",
      "live": true,
+     "spoiler": false,
+     "age": false
+    },
+    "x--7zbfGFbw": {
+     "id": "x--7zbfGFbw",
+     "title": "GTA 6 - The Unlikeable Masterpiece",
+     "ts": 1797166417.0,
+     "views": 7764,
+     "dur": 1052,
+     "vph": 7764.0,
+     "type": "other",
+     "live": false,
      "spoiler": false,
      "age": false
     }
@@ -9033,11 +9093,11 @@
     },
     "w4pDzcpfOp4": {
      "id": "w4pDzcpfOp4",
-     "title": "Using CHEAT CODES to Make $1,000,000 in GTA 6",
+     "title": "Robbing Banks with CHEAT CODES in GTA 6",
      "ts": 1797104335.0,
-     "views": 7713,
+     "views": 13798,
      "dur": 1579,
-     "vph": 1125.5786812184851,
+     "vph": 677.9402310361653,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -12620,12 +12680,12 @@
     "Sw7B2QUrKNo": {
      "id": "Sw7B2QUrKNo",
      "title": "GTA 6 - Exploring Now, Airport Trouble Later | Immersive Playthrough Part 25",
-     "ts": 1797117130.0,
-     "views": 2743.0,
-     "dur": null,
-     "vph": 1525.1404417951057,
+     "ts": 1797138005.0,
+     "views": 35501,
+     "dur": 18265,
+     "vph": 4176.6047727621935,
      "type": "walkthrough",
-     "live": true,
+     "live": false,
      "spoiler": false,
      "age": false
     }
@@ -13105,9 +13165,9 @@
      "id": "4vM__VSbByc",
      "title": "GTA 6 | Full Gameplay PS5 Pro | 4K",
      "ts": 1797092934.0,
-     "views": 10115,
+     "views": 35893,
      "dur": 111210,
-     "vph": 1345.1732645293464,
+     "vph": 1707.5895243258674,
      "type": "walkthrough",
      "live": false,
      "spoiler": false,
@@ -14554,9 +14614,9 @@
      "id": "4bbYR_XZ7n0",
      "title": "GTA 6 Walkthrough Gameplay Part 23 - ANDREA (GRAND THEFT AUTO 6)",
      "ts": 1797001211.0,
-     "views": 172738,
+     "views": 189499,
      "dur": 3621,
-     "vph": 5234.788063340067,
+     "vph": 4075.3963331056566,
      "type": "walkthrough",
      "live": false,
      "spoiler": false,
@@ -14972,7 +15032,7 @@
   },
   "UCYt0ZlbIqPUUVRIwKcRMwUw": {
    "name": "JoeyRahmz",
-   "subs": 43700.0,
+   "subs": 45400.0,
    "status": "candidate_alerted",
    "videos": {
     "LrZEYonCdZo": {
@@ -15006,6 +15066,18 @@
      "views": 12882,
      "dur": 487,
      "vph": 396.2493653469687,
+     "type": "other",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "tBxmRlWHtxc": {
+     "id": "tBxmRlWHtxc",
+     "title": "BROKEN!..DO ASAP\u2705New BEST MONEY GLITCH GTA 6 (INVISIBLE) MAKE MONEY FAST AFTER PATCH/GTA 6 GLITCHES",
+     "ts": 1797095800.0,
+     "views": 14322,
+     "dur": 482,
+     "vph": 638.5851716947831,
      "type": "other",
      "live": false,
      "spoiler": false,
@@ -18771,7 +18843,7 @@
   },
   "UC6eHAehLoKYpDe2tEi6bVYA": {
    "name": "Musty Sky",
-   "subs": 155000.0,
+   "subs": 156000.0,
    "status": "candidate_alerted",
    "videos": {
     "I6dMXnurLYw": {
@@ -18854,6 +18926,18 @@
      "dur": 508,
      "vph": 3873.339875080653,
      "type": "other",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "nRmOrIn-_M8": {
+     "id": "nRmOrIn-_M8",
+     "title": "*BEST WAY* GTA 6 FAST MONEY GLITCH - Simple Method! *No Car Dup* (Insane)",
+     "ts": 1797145235.0,
+     "views": 21143,
+     "dur": 511,
+     "vph": 2431.414628626548,
+     "type": "guide",
      "live": false,
      "spoiler": false,
      "age": false
@@ -23203,7 +23287,7 @@
   },
   "UCX8pnu3DYUnx8qy8V_c6oHg": {
    "name": "Techno Gamerz",
-   "subs": 54100000.0,
+   "subs": 54200000.0,
    "status": "candidate_alerted",
    "videos": {
     "169ZzvPxvvM": {
@@ -23273,6 +23357,18 @@
      "views": 2695803,
      "dur": 5638,
      "vph": 283993.06097136013,
+     "type": "gameplay",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "wxGSCo4AJhg": {
+     "id": "wxGSCo4AJhg",
+     "title": "I EXPLORED VICE CITY | GTA 6 GAMEPLAY #11",
+     "ts": 1797132608.0,
+     "views": 3151953,
+     "dur": 4151,
+     "vph": 350240.92086416215,
      "type": "gameplay",
      "live": false,
      "spoiler": false,
@@ -26918,9 +27014,9 @@
      "id": "Awnep3AOLtQ",
      "title": "GTA 6 - How To Unlock All 21 Garages",
      "ts": 1797010330.0,
-     "views": 26192,
+     "views": 36149,
      "dur": 983,
-     "vph": 794.5402609943777,
+     "vph": 777.9779592174191,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -27216,9 +27312,9 @@
      "id": "LjAm__FWPug",
      "title": "20 CRAZY Easter Eggs in GTA 6 - Episode 2",
      "ts": 1797012302.0,
-     "views": 104596,
+     "views": 114746,
      "dur": 775,
-     "vph": 3277.052128669414,
+     "vph": 2498.957431814374,
      "type": "walkthrough",
      "live": false,
      "spoiler": false,
@@ -28434,9 +28530,9 @@
      "id": "kh-TdEg1KIo",
      "title": "How to PREPARE & Complete the PERFECT CARTEL HEIST in GTA 6 (Full Guide)",
      "ts": 1797054253.0,
-     "views": 32806,
+     "views": 52915,
      "dur": 918,
-     "vph": 1618.8778269980123,
+     "vph": 1557.764985655541,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -29241,9 +29337,9 @@
      "id": "dr6p-hSjej8",
      "title": "*NEW* GTA 6 MONEY GLITCH - Easy Method, BETTER Than Bag Dupe",
      "ts": 1797087294.0,
-     "views": 20469,
+     "views": 45931,
      "dur": 513,
-     "vph": 1846.2830595909404,
+     "vph": 1852.7674499580926,
      "type": "other",
      "live": false,
      "spoiler": false,
@@ -31967,7 +32063,7 @@
   },
   "UCAtGANLX7I5N4wOBLH8Yq8Q": {
    "name": "Lucky Chamu",
-   "subs": 702000.0,
+   "subs": 703000.0,
    "status": "candidate_alerted",
    "videos": {
     "tzrW4GrLyV8": {
@@ -32020,11 +32116,11 @@
     },
     "C-d9-wK-AUY": {
      "id": "C-d9-wK-AUY",
-     "title": "I Robbed the \"DEADLIEST HOOD\" in GTA 6 100% Silent",
+     "title": "I Robbed the \"UNTOUCHABLE\" GANG in GTA 6 100% Silent",
      "ts": 1797026649.0,
-     "views": 208460,
+     "views": 275018,
      "dur": 3610,
-     "vph": 8196.808863476008,
+     "vph": 7063.9961783540175,
      "type": "walkthrough",
      "live": false,
      "spoiler": false,
@@ -32411,25 +32507,6 @@
     }
    }
   },
-  "UCw7oF6vLWrARFL3T1VCjmcw": {
-   "name": "Gamer4Sight",
-   "subs": 199000.0,
-   "status": "new",
-   "videos": {
-    "UxBxX5tAMiQ": {
-     "id": "UxBxX5tAMiQ",
-     "title": "GTA 6 - Ultimate Bank Vault Heist - No Police Chase (Clean Getaway/Incognito/ Stealth)",
-     "ts": 1796562037.0,
-     "views": 14229,
-     "dur": 751,
-     "vph": 302.79858471348933,
-     "type": "gameplay",
-     "live": false,
-     "spoiler": false,
-     "age": false
-    }
-   }
-  },
   "UCFgtpdRPVyOrLAyFNv7OULw": {
    "name": "SilentOP",
    "subs": 694.0,
@@ -32619,25 +32696,6 @@
      "views": 135726,
      "dur": 225,
      "vph": 2880.6154566619816,
-     "type": "guide",
-     "live": false,
-     "spoiler": false,
-     "age": false
-    }
-   }
-  },
-  "UCArdEDv1HEUdHrY4UBLsU6Q": {
-   "name": "CARL JOHNSON",
-   "subs": 730000.0,
-   "status": "new",
-   "videos": {
-    "8lqo6d5rosY": {
-     "id": "8lqo6d5rosY",
-     "title": "GTA 6 - Lucia And Jason Kill Tommy Vercetti Easter Egg",
-     "ts": 1796562305.0,
-     "views": 11835,
-     "dur": 24,
-     "vph": 1193.429438474431,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -33088,7 +33146,7 @@
   },
   "UC5Ql6ElFTPeauu4B0TrqsbQ": {
    "name": "MxgicFPS",
-   "subs": 40200.0,
+   "subs": 40900.0,
    "status": "new",
    "videos": {
     "Empb2AHf7aw": {
@@ -33098,6 +33156,18 @@
      "views": 27728,
      "dur": 2095,
      "vph": 612.0213147746866,
+     "type": "gameplay",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    },
+    "gZhYfI71Y3o": {
+     "id": "gZhYfI71Y3o",
+     "title": "PSYCHO Bank HEISTS In GTA 6 Are PURE CHAOS...",
+     "ts": 1797117942.0,
+     "views": 28918,
+     "dur": 2242,
+     "vph": 1776.600975264479,
      "type": "gameplay",
      "live": false,
      "spoiler": false,
@@ -33155,25 +33225,6 @@
      "views": 11848,
      "dur": 118,
      "vph": 903.6876416912246,
-     "type": "other",
-     "live": false,
-     "spoiler": false,
-     "age": false
-    }
-   }
-  },
-  "UCkpORw2ICWPDKoWuygMZZGg": {
-   "name": "Spaces",
-   "subs": 7060.0,
-   "status": "new",
-   "videos": {
-    "haZ9yc-I_Uw": {
-     "id": "haZ9yc-I_Uw",
-     "title": "GTA 6 at 60fps with DLSS 5 is INSANE!",
-     "ts": 1796572653.0,
-     "views": 11688,
-     "dur": 960,
-     "vph": 256.64087318516647,
      "type": "other",
      "live": false,
      "spoiler": false,
@@ -33628,25 +33679,6 @@
      "vph": 864.9980645482434,
      "type": "other",
      "live": true,
-     "spoiler": false,
-     "age": false
-    }
-   }
-  },
-  "UCtwCPBrqh935sdHb2DmA3gQ": {
-   "name": "BreeZe GTA",
-   "subs": 25400.0,
-   "status": "new",
-   "videos": {
-    "t03sttXDf1s": {
-     "id": "t03sttXDf1s",
-     "title": "50 Advanced Stealth Tips GTA 6 Never Tells You",
-     "ts": 1796569235.0,
-     "views": 29443,
-     "dur": 685,
-     "vph": 829.5796458828892,
-     "type": "guide",
-     "live": false,
      "spoiler": false,
      "age": false
     }
@@ -35347,12 +35379,12 @@
      "id": "5ViQYwfbzLo",
      "title": "Rating ALL GTA 6 Endings From BEST To WORST",
      "ts": 1797024509.0,
-     "views": 24510,
+     "views": 25049,
      "dur": 3335,
-     "vph": 636.1784000538719,
+     "vph": 603.2026081231558,
      "type": "other",
      "live": false,
-     "spoiler": true,
+     "spoiler": false,
      "age": false
     }
    }
@@ -35366,9 +35398,9 @@
      "id": "0RpkvxLleug",
      "title": "I Tried to Complete Every Challenge in GTA 6",
      "ts": 1797018489.0,
-     "views": 136513,
+     "views": 183736,
      "dur": 3285,
-     "vph": 4928.531363494902,
+     "vph": 4459.717656997364,
      "type": "other",
      "live": false,
      "spoiler": false,
@@ -35397,16 +35429,16 @@
   },
   "UCTv_sQ7LmK31BidphQhSo3g": {
    "name": "Vicenox",
-   "subs": 379.0,
-   "status": "new",
+   "subs": 439.0,
+   "status": "candidate_alerted",
    "videos": {
     "LOai-SBOeW0": {
      "id": "LOai-SBOeW0",
      "title": "GTA 6 All 16 SCOOP Container Locations (Free Cars)",
      "ts": 1797018570.0,
-     "views": 44138,
+     "views": 58509,
      "dur": 680,
-     "vph": 1438.8406510105888,
+     "vph": 1324.4390667941964,
      "type": "guide",
      "live": false,
      "spoiler": false,
@@ -35675,16 +35707,16 @@
   },
   "UCn4JrFLNPAXRd9Tpk7DcsLA": {
    "name": "Sonny Evans",
-   "subs": 562000.0,
+   "subs": 563000.0,
    "status": "candidate_alerted",
    "videos": {
     "kOZh1Gqkl6g": {
      "id": "kOZh1Gqkl6g",
      "title": "GTA 6\u2019s Hidden Garbage Empire Is Terrifyingly Realistic",
      "ts": 1797090521.0,
-     "views": 134002,
+     "views": 271819,
      "dur": 746,
-     "vph": 12535.62142057776,
+     "vph": 11236.810700880575,
      "type": "other",
      "live": false,
      "spoiler": false,
@@ -35881,6 +35913,25 @@
      "age": false
     }
    }
+  },
+  "UCDGdZ9h1v-nT_or_Lmxl4Ww": {
+   "name": "Mogi",
+   "subs": 197000.0,
+   "status": "candidate_alerted",
+   "videos": {
+    "huPK_IqguZc": {
+     "id": "huPK_IqguZc",
+     "title": "I Broke The GTA 6 Cross Map World Record AGAIN (5:58.22)",
+     "ts": 1797108225.0,
+     "views": 52879,
+     "dur": 627,
+     "vph": 2743.786642803434,
+     "type": "other",
+     "live": false,
+     "spoiler": false,
+     "age": false
+    }
+   }
   }
  },
  "alerted": {
@@ -35889,7 +35940,7 @@
   "adin:2sbQauXr7vA": 1795210804.7844293,
   "adin:s8IqF1qSe9U": 1795292404.1688454
  },
- "cursor": 0,
+ "cursor": 64,
  "video_cache": {
   "WurHF74tGow": {
    "ts": 1740344263.0,
@@ -35921,83 +35972,83 @@
   "kow3wVkFXP0": {
    "ts": 1787926562.0,
    "live": false,
-   "views": 244287.0,
+   "views": 244398.0,
    "subs": 200000.0,
    "dur": 1632.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "ysbqpxsaDb0": {
    "ts": 1795041735.0,
    "live": false,
-   "views": 1339911.0,
+   "views": 1341111.0,
    "subs": 4170000.0,
    "dur": 38205.0,
    "age": false,
-   "at": 1797114603.6028488
+   "at": 1797165005.7871346
   },
   "BGUTv2K_SWs": {
    "ts": 1795045984.0,
    "live": false,
-   "views": 3802933.0,
+   "views": 3804701.0,
    "subs": 2640000.0,
    "dur": 42818.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797166805.474466
   },
   "ARwju5Gyk64": {
    "ts": 1795006610.0,
    "live": false,
-   "views": 1099728.0,
+   "views": 1100305.0,
    "subs": 1700000.0,
    "dur": 2846.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797166805.474466
   },
   "RVpApoEkOao": {
    "ts": 1795008587.0,
    "live": false,
-   "views": 5464230.0,
+   "views": 5470996.0,
    "subs": 5770000.0,
    "dur": 3357.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797165005.7871346
   },
   "VZqAPdUvqnQ": {
    "ts": 1795051684.0,
    "live": false,
-   "views": 12902543.0,
+   "views": 12911452.0,
    "subs": 17200000.0,
    "dur": 41739.0,
    "age": false,
-   "at": 1797112804.8234289
+   "at": 1797166805.474466
   },
   "rQLEb0W7REo": {
    "ts": 1795018810.0,
    "live": false,
-   "views": 11240313.0,
+   "views": 11255849.0,
    "subs": 14100000.0,
    "dur": 4043.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797165005.7871346
   },
   "ys_3h2nuNCY": {
    "ts": 1795007134.0,
    "live": false,
-   "views": 934098.0,
+   "views": 934843.0,
    "subs": 1990000.0,
    "dur": 2981.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "YDNs_sPEcJc": {
    "ts": 1795026220.0,
    "live": false,
-   "views": 14105763.0,
+   "views": 14119030.0,
    "subs": 4870000.0,
    "dur": 15655.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797165005.7871346
   },
   "MJojTnIDzhE": {
    "ts": 1795030217.0,
@@ -36011,20 +36062,20 @@
   "K-_4W5IkFcM": {
    "ts": 1795023998.0,
    "live": false,
-   "views": 3043359.0,
+   "views": 3047064.0,
    "subs": 5250000.0,
    "dur": 6046.0,
    "age": false,
-   "at": 1797130804.6883178
+   "at": 1797165005.7871346
   },
   "Eb9oZKTnMyU": {
    "ts": 1795026264.0,
    "live": false,
-   "views": 812761.0,
+   "views": 815121.0,
    "subs": 2400000.0,
    "dur": 1888.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797165005.7871346
   },
   "P1JHukLmHFQ": {
    "ts": 1795032761.0,
@@ -36047,11 +36098,11 @@
   "WbQm-aTmCEM": {
    "ts": 1795096232.0,
    "live": false,
-   "views": 62367.0,
+   "views": 62768.0,
    "subs": 9950.0,
    "dur": 535.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "ymCHX_Dcc-U": {
    "ts": 1795111201.0,
@@ -36083,20 +36134,20 @@
   "fUwxQ7Rf9SI": {
    "ts": 1795012063.0,
    "live": false,
-   "views": 50583.0,
+   "views": 51731.0,
    "subs": 6350000.0,
    "dur": 4341.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797166805.474466
   },
   "tIccTgnjTIc": {
    "ts": 1795119033.0,
    "live": false,
-   "views": 1274045.0,
+   "views": 1279813.0,
    "subs": 5640000.0,
    "dur": 4367.0,
    "age": false,
-   "at": 1797096603.6157367
+   "at": 1797165005.7871346
   },
   "cJAKqpuVyoA": {
    "ts": 1795146231.0,
@@ -36110,11 +36161,11 @@
   "H2PWvb_X_AI": {
    "ts": 1794175891.0,
    "live": false,
-   "views": 6860.0,
+   "views": 6868.0,
    "subs": 28.0,
    "dur": 456.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797165005.7871346
   },
   "2sbQauXr7vA": {
    "ts": 1795210759.0,
@@ -36128,11 +36179,11 @@
   "Jq7cdhOOO0E": {
    "ts": 1795109435.0,
    "live": false,
-   "views": 593140.0,
+   "views": 597065.0,
    "subs": 1050000.0,
    "dur": 18243.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "RtghspIPQeU": {
    "ts": 1795217029.0,
@@ -36146,20 +36197,20 @@
   "AITUq3aW_8w": {
    "ts": 1795215600.0,
    "live": false,
-   "views": 8919800.0,
+   "views": 8964068.0,
    "subs": 11800000.0,
    "dur": 50873.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797165005.7871346
   },
   "tmDjr_WlJUk": {
    "ts": 1795174931.0,
    "live": false,
-   "views": 797.0,
+   "views": 803.0,
    "subs": 32300.0,
    "dur": 229.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797166805.474466
   },
   "q3WQaWemb1I": {
    "ts": 1795555791.0,
@@ -36173,11 +36224,11 @@
   "r3vaiEF_BT4": {
    "ts": 1795359626.0,
    "live": false,
-   "views": 62436.0,
-   "subs": 786.0,
+   "views": 63305.0,
+   "subs": 801.0,
    "dur": 1559.0,
    "age": false,
-   "at": 1797112804.8234289
+   "at": 1797168604.8788378
   },
   "W3JUOsRBNag": {
    "ts": 1795209989.0,
@@ -36200,20 +36251,20 @@
   "1j77Hi6zkbE": {
    "ts": 1795912540.0,
    "live": false,
-   "views": 31834.0,
+   "views": 32661.0,
    "subs": 100000.0,
    "dur": 11280.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "OcQUtZl8dKo": {
    "ts": 1795025587.0,
    "live": false,
-   "views": 208125.0,
+   "views": 209431.0,
    "subs": 132000.0,
    "dur": 1276.0,
    "age": false,
-   "at": 1797096603.6157367
+   "at": 1797165005.7871346
   },
   "SFjUEtd4PRg": {
    "ts": 1795275484.0,
@@ -36227,20 +36278,20 @@
   "6gWq2SOqFBA": {
    "ts": 1795829437.0,
    "live": false,
-   "views": 322317.0,
+   "views": 326167.0,
    "subs": 612000.0,
    "dur": 2302.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797168604.8788378
   },
   "Oz9NL-0fQ6c": {
    "ts": 1795735441.0,
    "live": false,
-   "views": 85151.0,
+   "views": 86893.0,
    "subs": 4170000.0,
    "dur": 5293.0,
    "age": false,
-   "at": 1797006604.9986434
+   "at": 1797176539.738856
   },
   "SrYEU7jiGXY": {
    "ts": 1795005979.0,
@@ -36254,38 +36305,38 @@
   "tsP3p-aywA4": {
    "ts": 1724030936.0,
    "live": false,
-   "views": 1495.0,
+   "views": 1496.0,
    "subs": 56.0,
    "dur": 60.0,
    "age": false,
-   "at": 1797132604.6438959
+   "at": 1797166805.474466
   },
   "KsNoKqQgBtk": {
    "ts": 1795616052.0,
    "live": false,
-   "views": 263025.0,
-   "subs": 246.0,
+   "views": 267001.0,
+   "subs": 250.0,
    "dur": 916.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "x6oNq3jGa_U": {
    "ts": 1795090949.0,
    "live": false,
-   "views": 73045.0,
+   "views": 75072.0,
    "subs": 20800.0,
    "dur": 3949.0,
    "age": false,
-   "at": 1797094805.4888256
+   "at": 1797176539.738856
   },
   "Cz8u5zljQ1s": {
    "ts": 1795014429.0,
    "live": false,
-   "views": 993686.0,
+   "views": 994960.0,
    "subs": 16400000.0,
    "dur": 4075.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "8L0CzL2V72c": {
    "ts": 1794325222.0,
@@ -36308,74 +36359,74 @@
   "OFC1ZVSjB3o": {
    "ts": 1795296636.0,
    "live": false,
-   "views": 513822.0,
+   "views": 521345.0,
    "subs": 1540000.0,
    "dur": 941.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797168604.8788378
   },
   "5SSQav_89vA": {
    "ts": 1795530620.0,
    "live": false,
-   "views": 64522.0,
+   "views": 64675.0,
    "subs": 2450000.0,
    "dur": 926.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "EZMBUJ4TSYY": {
    "ts": 1795464031.0,
    "live": false,
-   "views": 88073.0,
+   "views": 88397.0,
    "subs": 558000.0,
    "dur": 752.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "eOMbST9pga4": {
    "ts": 1795914857.0,
    "live": false,
-   "views": 1325524.0,
-   "subs": 658000.0,
+   "views": 1342764.0,
+   "subs": 659000.0,
    "dur": 1735.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "MBvc4LHZ70Q": {
    "ts": 1795453535.0,
    "live": false,
-   "views": 125857.0,
-   "subs": 738000.0,
+   "views": 127082.0,
+   "subs": 739000.0,
    "dur": 662.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "n3Anm2487Ao": {
    "ts": 1795793790.0,
    "live": false,
-   "views": 266439.0,
+   "views": 271041.0,
    "subs": 878000.0,
    "dur": 4407.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797165005.7871346
   },
   "IdWOGi2IHyM": {
    "ts": 1795218162.0,
    "live": false,
-   "views": 73157.0,
+   "views": 73817.0,
    "subs": 25700.0,
    "dur": 637.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "T1vPOG71oHk": {
    "ts": 1795084043.0,
    "live": false,
-   "views": 1698560.0,
-   "subs": 2910000.0,
+   "views": 1701205.0,
+   "subs": null,
    "dur": 1279.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "4WutklK2SS4": {
    "ts": 1795750896.0,
@@ -36389,29 +36440,29 @@
   "ZA-bFmyc9vw": {
    "ts": 1795556726.0,
    "live": false,
-   "views": 419033.0,
-   "subs": 1070000.0,
+   "views": 419906.0,
+   "subs": 1080000.0,
    "dur": 690.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "Q6Zzn6VfaLA": {
    "ts": 1795060818.0,
    "live": false,
-   "views": 108388.0,
+   "views": 108599.0,
    "subs": 146000.0,
    "dur": 508.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "WF2-Z1x3Isc": {
    "ts": 1792955193.0,
    "live": false,
-   "views": 300611.0,
-   "subs": 738000.0,
+   "views": 300862.0,
+   "subs": 739000.0,
    "dur": 860.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "e_-oEoHnDDk": {
    "ts": 1787923766.0,
@@ -36425,47 +36476,47 @@
   "wEGdTkRL-uI": {
    "ts": 1794726933.0,
    "live": false,
-   "views": 3874054.0,
+   "views": 3877949.0,
    "subs": 2390000.0,
    "dur": 3294.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "LSBjOyZpSTg": {
    "ts": 1795986035.0,
    "live": false,
-   "views": 353035.0,
-   "subs": 738000.0,
+   "views": 362822.0,
+   "subs": 739000.0,
    "dur": 618.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797176539.738856
   },
   "fyT21-s4VZQ": {
    "ts": 1795406033.0,
    "live": false,
-   "views": 1167912.0,
+   "views": 1169742.0,
    "subs": 2390000.0,
    "dur": 1199.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "7s0H46Kc8aw": {
    "ts": 1794521089.0,
    "live": false,
-   "views": 329107.0,
-   "subs": 738000.0,
+   "views": 329197.0,
+   "subs": 739000.0,
    "dur": 833.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "d_RSNs1thrM": {
    "ts": 1795396119.0,
    "live": false,
-   "views": 1658221.0,
+   "views": 1680947.0,
    "subs": 333000.0,
    "dur": 828.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797165005.7871346
   },
   "KRCQyAeQ9W8": {
    "ts": 1795446036.0,
@@ -36479,29 +36530,29 @@
   "gcC0XGLDO30": {
    "ts": 1795039986.0,
    "live": false,
-   "views": 87427.0,
-   "subs": 49500.0,
+   "views": 87450.0,
+   "subs": 49600.0,
    "dur": 335.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "85s4Vt8_CLQ": {
    "ts": 1795300225.0,
    "live": false,
-   "views": 157266.0,
-   "subs": 738000.0,
+   "views": 158508.0,
+   "subs": 739000.0,
    "dur": 718.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797172203.876453
   },
   "FJmOtHevY5w": {
    "ts": 1795558146.0,
    "live": false,
-   "views": 297014.0,
-   "subs": 738000.0,
+   "views": 298743.0,
+   "subs": 739000.0,
    "dur": 762.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797172203.876453
   },
   "yjiEbYMk9ko": {
    "ts": 1795107691.0,
@@ -36515,74 +36566,74 @@
   "rDJVx4dw848": {
    "ts": 1795194307.0,
    "live": false,
-   "views": 2886165.0,
+   "views": 2893055.0,
    "subs": 8680000.0,
    "dur": 1766.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "tRZu-sjvyHA": {
    "ts": 1795126620.0,
    "live": false,
-   "views": 608008.0,
-   "subs": 1070000.0,
+   "views": 608947.0,
+   "subs": 1080000.0,
    "dur": 556.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "dJDf76QVv70": {
    "ts": 1795064439.0,
    "live": false,
-   "views": 1003287.0,
+   "views": 1003834.0,
    "subs": 5720000.0,
    "dur": 900.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "RrgB-jXPcaI": {
    "ts": 1794853213.0,
    "live": false,
-   "views": 2386680.0,
+   "views": 2387025.0,
    "subs": 5770000.0,
    "dur": 1950.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797170405.2132194
   },
   "A1fAEqv-gRk": {
    "ts": 1794996023.0,
    "live": false,
-   "views": 156420.0,
+   "views": 156469.0,
    "subs": 1230000.0,
    "dur": 486.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797170405.2132194
   },
   "0rl2BYMPp-4": {
    "ts": 1795852293.0,
    "live": false,
-   "views": 130642.0,
+   "views": 131040.0,
    "subs": 123000.0,
    "dur": 963.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "-yffRHHfs-I": {
    "ts": 1795622889.0,
    "live": false,
-   "views": 318248.0,
+   "views": 319804.0,
    "subs": 1320000.0,
    "dur": 876.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "Qpb3yf2kEsU": {
    "ts": 1795644008.0,
    "live": false,
-   "views": 281798.0,
+   "views": 284387.0,
    "subs": 1540000.0,
    "dur": 907.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "aY2VhMLIsms": {
    "ts": 1795370406.0,
@@ -36596,38 +36647,38 @@
   "UPGuqfbNuRQ": {
    "ts": 1795884432.0,
    "live": false,
-   "views": 366530.0,
+   "views": 371073.0,
    "subs": 530000.0,
    "dur": 2797.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "LAzTk6XjhqY": {
    "ts": 1795509117.0,
    "live": false,
-   "views": 83271.0,
-   "subs": 41000.0,
+   "views": 84857.0,
+   "subs": 41100.0,
    "dur": 12519.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "vVVIWEGciKk": {
    "ts": 1795016871.0,
    "live": false,
-   "views": 6698805.0,
+   "views": 6702163.0,
    "subs": 8680000.0,
    "dur": 1542.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "A9fifS608C8": {
    "ts": 1794675932.0,
    "live": false,
-   "views": 3718114.0,
+   "views": 3718867.0,
    "subs": 8680000.0,
    "dur": 1539.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "Yb9r-EMxrbw": {
    "ts": 1795538877.0,
@@ -36641,74 +36692,74 @@
   "LEXP66z1pyg": {
    "ts": 1794696961.0,
    "live": false,
-   "views": 2598412.0,
+   "views": 2598576.0,
    "subs": 1530000.0,
    "dur": 1811.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797172203.876453
   },
   "Ld5nrl3tyis": {
    "ts": 1795021213.0,
    "live": false,
-   "views": 29031.0,
+   "views": 29041.0,
    "subs": 776.0,
    "dur": 1675.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "zESyDGKYbsc": {
    "ts": 1794964511.0,
    "live": false,
-   "views": 262597.0,
+   "views": 262605.0,
    "subs": 639000.0,
    "dur": 1335.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "x5TIARqO-rE": {
    "ts": 1795046385.0,
    "live": false,
-   "views": 1344821.0,
+   "views": 1345709.0,
    "subs": 870000.0,
    "dur": 611.0,
    "age": false,
-   "at": 1797082205.328221
+   "at": 1797172203.876453
   },
   "9avu0_Sq1uE": {
    "ts": 1795200127.0,
    "live": false,
-   "views": 98773.0,
+   "views": 99116.0,
    "subs": 2450000.0,
    "dur": 671.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "ZLKc1H917j8": {
    "ts": 1795137964.0,
    "live": false,
-   "views": 283326.0,
+   "views": 285159.0,
    "subs": 663000.0,
    "dur": 851.0,
    "age": false,
-   "at": 1797082205.328221
+   "at": 1797170405.2132194
   },
   "dy1bQzTAsJM": {
    "ts": 1795428862.0,
    "live": false,
-   "views": 846244.0,
-   "subs": 58400.0,
+   "views": 859583.0,
+   "subs": 58700.0,
    "dur": 815.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "Wd-vKw3XYP0": {
    "ts": 1795039455.0,
    "live": false,
-   "views": 3931506.0,
+   "views": 3936940.0,
    "subs": 4270000.0,
    "dur": 2218.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797168604.8788378
   },
   "CzP-iVaYdi0": {
    "ts": 1796057731.0,
@@ -36722,29 +36773,29 @@
   "iPPPIkvP2sA": {
    "ts": 1795008619.0,
    "live": false,
-   "views": 458955.0,
+   "views": 460070.0,
    "subs": 2390000.0,
    "dur": 4399.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797165005.7871346
   },
   "c_Z0WxHdXcs": {
    "ts": 1795100430.0,
    "live": false,
-   "views": 364388.0,
+   "views": 365134.0,
    "subs": 146000.0,
    "dur": 2584.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797165005.7871346
   },
   "qg_pWi6zk3o": {
    "ts": 1794586140.0,
    "live": false,
-   "views": 447183.0,
-   "subs": 738000.0,
+   "views": 447258.0,
+   "subs": 739000.0,
    "dur": 734.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "9s_B4PHXZHM": {
    "ts": 1795008116.0,
@@ -36758,11 +36809,11 @@
   "rY4P_xz5L-0": {
    "ts": 1794851109.0,
    "live": false,
-   "views": 416385.0,
+   "views": 416444.0,
    "subs": 3120.0,
    "dur": 1754.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "mcHMWoEDG7E": {
    "ts": 1794683125.0,
@@ -36776,47 +36827,47 @@
   "cyAPzaLcEsM": {
    "ts": 1795027324.0,
    "live": false,
-   "views": 3068415.0,
+   "views": 3075853.0,
    "subs": 16400000.0,
    "dur": 5256.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797165005.7871346
   },
   "XP3h78UOMe0": {
    "ts": 1788993327.0,
    "live": false,
-   "views": 220372.0,
+   "views": 220400.0,
    "subs": 29100.0,
    "dur": 8197.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797174005.0379574
   },
   "1GtrjKhSwzM": {
    "ts": 1795017194.0,
    "live": false,
-   "views": 2229181.0,
+   "views": 2230408.0,
    "subs": 2390000.0,
    "dur": 4035.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797174005.0379574
   },
   "WY4IaylJXvA": {
    "ts": 1795002732.0,
    "live": false,
-   "views": 1153597.0,
+   "views": 1168151.0,
    "subs": 562000.0,
    "dur": 326.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "4SpsYx6oyQ0": {
    "ts": 1795013065.0,
    "live": false,
-   "views": 114182.0,
+   "views": 114675.0,
    "subs": 2450000.0,
    "dur": 1485.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "LUL0EGjYM2I": {
    "ts": 1795004239.0,
@@ -36830,20 +36881,20 @@
   "3PiR0G3rVw8": {
    "ts": 1795000831.0,
    "live": false,
-   "views": 2077823.0,
+   "views": 2079444.0,
    "subs": 20100000.0,
    "dur": 890.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "Dz8pguxY6EM": {
    "ts": 1795008052.0,
    "live": false,
-   "views": 20144.0,
+   "views": 20253.0,
    "subs": 46000.0,
    "dur": 1008.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "Hb80SBXR91I": {
    "ts": 1795001126.0,
@@ -36857,20 +36908,20 @@
   "xKV5njmPPPA": {
    "ts": 1795574537.0,
    "live": false,
-   "views": 251694.0,
+   "views": 253411.0,
    "subs": 4470000.0,
    "dur": 1048.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "zg6L62EP5kk": {
    "ts": 1795007221.0,
    "live": false,
-   "views": 22177.0,
+   "views": 22293.0,
    "subs": 684000.0,
    "dur": 2806.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "ay2VOeyol5Q": {
    "ts": 1795825065.0,
@@ -36884,20 +36935,20 @@
   "KDhgiUOVUO4": {
    "ts": 1795189576.0,
    "live": false,
-   "views": 717468.0,
+   "views": 719178.0,
    "subs": 11600.0,
    "dur": 875.0,
    "age": false,
-   "at": 1797105605.338444
+   "at": 1797174005.0379574
   },
   "APFY63MhB5Y": {
    "ts": 1795006919.0,
    "live": false,
-   "views": 353490.0,
+   "views": 355200.0,
    "subs": 1700000.0,
    "dur": 703.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797174005.0379574
   },
   "w52NOPT5FoA": {
    "ts": 1795002733.0,
@@ -36911,38 +36962,38 @@
   "_BSyeiazxis": {
    "ts": 1795007181.0,
    "live": false,
-   "views": 82080.0,
+   "views": 82168.0,
    "subs": 2450000.0,
    "dur": 979.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "FY53P4F9X08": {
    "ts": 1795445866.0,
    "live": false,
-   "views": 121141.0,
+   "views": 122650.0,
    "subs": 38600.0,
    "dur": 246.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "ODfh5joozRY": {
    "ts": 1795089719.0,
    "live": false,
-   "views": 672.0,
+   "views": 674.0,
    "subs": 328000.0,
    "dur": 7802.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797166805.474466
   },
   "1BEI_0Git6U": {
    "ts": 1794978743.0,
    "live": false,
-   "views": 438681.0,
+   "views": 439346.0,
    "subs": 4400000.0,
    "dur": 1811.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797166805.474466
   },
   "C0ce_TW2iFI": {
    "ts": 1795967110.0,
@@ -36956,11 +37007,11 @@
   "oaPZZ0WU7nA": {
    "ts": 1796038933.0,
    "live": false,
-   "views": 369476.0,
+   "views": 375932.0,
    "subs": 562000.0,
    "dur": 3886.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "sLLkp5u3pXQ": {
    "ts": 1795952947.0,
@@ -36983,11 +37034,11 @@
   "jYy61uq9-_g": {
    "ts": 1795465178.0,
    "live": false,
-   "views": 871794.0,
+   "views": 874567.0,
    "subs": 468000.0,
    "dur": 932.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "T8VNrypH48o": {
    "ts": 1795214507.0,
@@ -37001,11 +37052,11 @@
   "7P7ptD7ykiw": {
    "ts": 1795334951.0,
    "live": false,
-   "views": 1173105.0,
+   "views": 1179990.0,
    "subs": 468000.0,
    "dur": 684.0,
    "age": false,
-   "at": 1797105605.338444
+   "at": 1797174005.0379574
   },
   "Y69EcYCD7ps": {
    "ts": 1795627436.0,
@@ -37025,15 +37076,6 @@
    "age": false,
    "at": 1797105605.338444
   },
-  "Ut_LKSXvH04": {
-   "ts": 1795442268.0,
-   "live": false,
-   "views": 988186.0,
-   "subs": 928000.0,
-   "dur": 524.0,
-   "age": false,
-   "at": 1796911206.471408
-  },
   "wZ2XXicXXv4": {
    "ts": 1795983903.0,
    "live": false,
@@ -37046,11 +37088,11 @@
   "RKHyVcR0aZc": {
    "ts": 1795214625.0,
    "live": false,
-   "views": 4069299.0,
-   "subs": 525000.0,
+   "views": 4072749.0,
+   "subs": 526000.0,
    "dur": 949.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "TYcNjVKinl8": {
    "ts": 1795647277.0,
@@ -37064,29 +37106,29 @@
   "dTXD4m4qomY": {
    "ts": 1795329493.0,
    "live": false,
-   "views": 584237.0,
+   "views": 592970.0,
    "subs": 168000.0,
    "dur": 1216.0,
    "age": false,
-   "at": 1797087605.4801974
+   "at": 1797165005.7871346
   },
   "vjp9QbLZFuE": {
    "ts": 1795551904.0,
    "live": false,
-   "views": 261401.0,
-   "subs": 42800.0,
+   "views": 265886.0,
+   "subs": 42900.0,
    "dur": 2458.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "dMrwVO1mO14": {
    "ts": 1795659152.0,
    "live": false,
-   "views": 62791.0,
-   "subs": 557000.0,
+   "views": 68440.0,
+   "subs": 558000.0,
    "dur": 1096.0,
    "age": false,
-   "at": 1796949005.6676438
+   "at": 1797176539.738856
   },
   "EoiL9wGwAWM": {
    "ts": 1795327220.0,
@@ -37109,20 +37151,11 @@
   "XnE5QzxPlkQ": {
    "ts": 1795712414.0,
    "live": false,
-   "views": 459267.0,
+   "views": 461977.0,
    "subs": 1540000.0,
    "dur": 1262.0,
    "age": false,
-   "at": 1797107403.7977934
-  },
-  "NTg8Wf3KWiM": {
-   "ts": 1795320371.0,
-   "live": false,
-   "views": 50853.0,
-   "subs": 21900.0,
-   "dur": 1299.0,
-   "age": false,
-   "at": 1796909407.6942842
+   "at": 1797176539.738856
   },
   "xnNu7YybiCM": {
    "ts": 1795104020.0,
@@ -37136,29 +37169,29 @@
   "as4GFUWe9cs": {
    "ts": 1795542468.0,
    "live": false,
-   "views": 923444.0,
+   "views": 929579.0,
    "subs": 8680000.0,
    "dur": 1429.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "E4PWQZz4LPU": {
    "ts": 1795464920.0,
    "live": false,
-   "views": 162408.0,
-   "subs": 76000.0,
+   "views": 165192.0,
+   "subs": 76100.0,
    "dur": 438.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "W1zKJHp9WPo": {
    "ts": 1795384801.0,
    "live": false,
-   "views": 455960.0,
-   "subs": 738000.0,
+   "views": 460667.0,
+   "subs": 739000.0,
    "dur": 660.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "qMlOgz2LGrM": {
    "ts": 1795163465.0,
@@ -37172,65 +37205,65 @@
   "qTmAwZ3rUMs": {
    "ts": 1795165201.0,
    "live": false,
-   "views": 338485.0,
+   "views": 342001.0,
    "subs": 343000.0,
    "dur": 68.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "HewVa-KveT4": {
    "ts": 1795836995.0,
    "live": false,
-   "views": 252783.0,
-   "subs": 1070000.0,
+   "views": 253450.0,
+   "subs": 1080000.0,
    "dur": 739.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "5ap9-onXybw": {
    "ts": 1795122022.0,
    "live": false,
-   "views": 738517.0,
+   "views": 740233.0,
    "subs": 1540000.0,
    "dur": 1244.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797176539.738856
   },
   "4KwBs_RkilM": {
    "ts": 1795448916.0,
    "live": false,
-   "views": 174178.0,
-   "subs": 561000.0,
+   "views": 179144.0,
+   "subs": 562000.0,
    "dur": 667.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "RCpMjCbTGo0": {
    "ts": 1795804780.0,
    "live": false,
-   "views": 38098.0,
+   "views": 39668.0,
    "subs": 470000.0,
    "dur": 1184.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "57iO1H57hMU": {
    "ts": 1795741476.0,
    "live": false,
-   "views": 103482.0,
+   "views": 118260.0,
    "subs": 470000.0,
    "dur": 2323.0,
    "age": false,
-   "at": 1796999405.197684
+   "at": 1797166805.474466
   },
   "_dlDK3Bqab8": {
    "ts": 1795447825.0,
    "live": false,
-   "views": 70947.0,
-   "subs": 2010000.0,
+   "views": 71828.0,
+   "subs": 2020000.0,
    "dur": 1873.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "mu_VCQKeXvM": {
    "ts": 1795387830.0,
@@ -37244,11 +37277,11 @@
   "6pd4OyiHGA8": {
    "ts": 1795290683.0,
    "live": false,
-   "views": 274832.0,
+   "views": 277529.0,
    "subs": 536000.0,
    "dur": 658.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "pswoO1qeYM0": {
    "ts": 1795187918.0,
@@ -37262,83 +37295,83 @@
   "jfTN0qFkcUY": {
    "ts": 1795647971.0,
    "live": false,
-   "views": 1515200.0,
+   "views": 1522451.0,
    "subs": 1530000.0,
    "dur": 1485.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797177605.175933
   },
   "0ikb_l7H47Y": {
    "ts": 1795894504.0,
    "live": false,
-   "views": 997187.0,
-   "subs": 443000.0,
+   "views": 1026487.0,
+   "subs": 444000.0,
    "dur": 954.0,
    "age": false,
-   "at": 1797087605.4801974
+   "at": 1797176539.738856
   },
   "idWkj21Uos0": {
    "ts": 1795816815.0,
    "live": false,
-   "views": 230686.0,
-   "subs": 738000.0,
+   "views": 234268.0,
+   "subs": 739000.0,
    "dur": 930.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "MXMw7g_V_E4": {
    "ts": 1795373888.0,
    "live": false,
-   "views": 1273054.0,
+   "views": 1274961.0,
    "subs": 118000.0,
    "dur": 904.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797170405.2132194
   },
   "fUgepjpxC5s": {
    "ts": 1793545218.0,
    "live": false,
-   "views": 746421.0,
-   "subs": 16400.0,
+   "views": 747728.0,
+   "subs": 16500.0,
    "dur": 599.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "rG9vWB7VK4c": {
    "ts": 1785945317.0,
    "live": false,
-   "views": 6792.0,
+   "views": 6804.0,
    "subs": 3110.0,
    "dur": 680.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "5hh55Q6RYxs": {
    "ts": 1788530562.0,
    "live": false,
-   "views": 167781.0,
-   "subs": 47700.0,
+   "views": 167794.0,
+   "subs": 47900.0,
    "dur": 1156.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "3ez9Xfth2Xo": {
    "ts": 1795457014.0,
    "live": false,
-   "views": 452469.0,
+   "views": 455014.0,
    "subs": 441000.0,
    "dur": 1018.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "QgC_n9x1aFw": {
    "ts": 1795040723.0,
    "live": false,
-   "views": 278283.0,
+   "views": 278692.0,
    "subs": 269000.0,
    "dur": 1908.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "jZyyWq7eTuQ": {
    "ts": 1795959029.0,
@@ -37361,11 +37394,11 @@
   "SZ0z2vA7iyw": {
    "ts": 1794690010.0,
    "live": false,
-   "views": 299504.0,
+   "views": 299723.0,
    "subs": 2730.0,
    "dur": 526.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "PAbIzr3i0jA": {
    "ts": 1795811426.0,
@@ -37388,11 +37421,11 @@
   "wDxNBhDtWcE": {
    "ts": 1793282409.0,
    "live": false,
-   "views": 943254.0,
+   "views": 943317.0,
    "subs": 25700.0,
    "dur": 888.0,
    "age": false,
-   "at": 1797089404.7268503
+   "at": 1797177605.175933
   },
   "29UBMf_rVvs": {
    "ts": 1795786662.0,
@@ -37406,47 +37439,47 @@
   "FXGbTUW6RVU": {
    "ts": 1795052383.0,
    "live": false,
-   "views": 192396.0,
+   "views": 192893.0,
    "subs": 2890000.0,
    "dur": 2061.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "x5tBMkJJyL4": {
    "ts": 1795914863.0,
    "live": false,
-   "views": 7623659.0,
+   "views": 7666964.0,
    "subs": 23300000.0,
    "dur": 697.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "VAf50C4T0GM": {
    "ts": 1795983452.0,
    "live": false,
-   "views": 130208.0,
+   "views": 132392.0,
    "subs": 226000.0,
    "dur": 120.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "cKhxtfyBnjI": {
    "ts": 1795117979.0,
    "live": false,
-   "views": 344932.0,
+   "views": 345866.0,
    "subs": 1430000.0,
    "dur": 655.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "EAd8gCnfFFs": {
    "ts": 1795165400.0,
    "live": false,
-   "views": 48394.0,
+   "views": 48462.0,
    "subs": 470000.0,
    "dur": 536.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "k-85hxfFP9Y": {
    "ts": 1795554026.0,
@@ -37586,11 +37619,11 @@
   "JOWgAFCzon0": {
    "ts": 1795425703.0,
    "live": false,
-   "views": 551449.0,
+   "views": 560012.0,
    "subs": 209000.0,
    "dur": 14075.0,
    "age": false,
-   "at": 1797130804.6883178
+   "at": 1797172203.876453
   },
   "U4a_75PLSn4": {
    "ts": 1792771213.0,
@@ -38018,11 +38051,11 @@
   "XLnp1SYJcXk": {
    "ts": 1795583325.0,
    "live": false,
-   "views": 1821940.0,
+   "views": 1835658.0,
    "subs": 33300.0,
    "dur": 901.0,
    "age": false,
-   "at": 1796920204.9164665
+   "at": 1797166805.474466
   },
   "LEABdZA98EM": {
    "ts": 1795241729.0,
@@ -38054,11 +38087,11 @@
   "yuMlRZAEOW0": {
    "ts": 1795475021.0,
    "live": false,
-   "views": 634912.0,
-   "subs": 525000.0,
+   "views": 642330.0,
+   "subs": 526000.0,
    "dur": 2191.0,
    "age": false,
-   "at": 1797036094.369636
+   "at": 1797166805.474466
   },
   "SFeGsOUCiwo": {
    "ts": 1795208062.0,
@@ -38108,29 +38141,29 @@
   "68JfbN8uwLo": {
    "ts": 1795192786.0,
    "live": false,
-   "views": 195442.0,
+   "views": 198293.0,
    "subs": 441000.0,
    "dur": 5649.0,
    "age": false,
-   "at": 1797078605.3470523
+   "at": 1797166805.474466
   },
   "169ZzvPxvvM": {
    "ts": 1795095031.0,
    "live": false,
-   "views": 42936456.0,
+   "views": 43037315.0,
    "subs": 54200000.0,
    "dur": 7413.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "1GeQU0SEC-E": {
    "ts": 1795193623.0,
    "live": false,
-   "views": 5102200.0,
-   "subs": 269000.0,
+   "views": 5118809.0,
+   "subs": 270000.0,
    "dur": 1399.0,
    "age": false,
-   "at": 1797098404.2962627
+   "at": 1797166805.474466
   },
   "oUPKuq7-vyI": {
    "ts": 1796000362.0,
@@ -38180,47 +38213,47 @@
   "zzJrBYsV39Y": {
    "ts": 1795057566.0,
    "live": false,
-   "views": 559690.0,
+   "views": 559962.0,
    "subs": 612000.0,
    "dur": 768.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "ceg9Ly4r__U": {
    "ts": 1795184160.0,
    "live": false,
-   "views": 92690.0,
-   "subs": 16400.0,
+   "views": 93195.0,
+   "subs": 16500.0,
    "dur": 1285.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "tUyjmeDG3Rw": {
    "ts": 1793724978.0,
    "live": false,
-   "views": 1983774.0,
-   "subs": 2500.0,
+   "views": 1992186.0,
+   "subs": 2530.0,
    "dur": 508.0,
    "age": false,
-   "at": 1797102004.1122003
+   "at": 1797170405.2132194
   },
   "kB6HU_1unSI": {
    "ts": 1794852016.0,
    "live": false,
-   "views": 18003.0,
+   "views": 18010.0,
    "subs": 776.0,
    "dur": 650.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "lyLaBPvQfbg": {
    "ts": 1795543208.0,
    "live": false,
-   "views": 37329.0,
+   "views": 37390.0,
    "subs": 737000.0,
    "dur": 563.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797172203.876453
   },
   "Dwe1TB8Y5A0": {
    "ts": 1795090615.0,
@@ -38243,20 +38276,20 @@
   "u3uluMK_iuM": {
    "ts": 1795091318.0,
    "live": false,
-   "views": 962706.0,
+   "views": 968008.0,
    "subs": 2640000.0,
    "dur": 1826.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797176539.738856
   },
   "EEtt8Zrwb6k": {
    "ts": 1795212248.0,
    "live": false,
-   "views": 217036.0,
+   "views": 218728.0,
    "subs": 4170000.0,
    "dur": 1331.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797176539.738856
   },
   "K24cuLXKr5c": {
    "ts": 1795349455.0,
@@ -38297,56 +38330,56 @@
   "N-FMQeQ4Ue0": {
    "ts": 1796074490.0,
    "live": false,
-   "views": 445336.0,
-   "subs": 213000.0,
+   "views": 458845.0,
+   "subs": 214000.0,
    "dur": 491.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797176539.738856
   },
   "f_tiqbq2qp8": {
    "ts": 1795381238.0,
    "live": false,
-   "views": 676321.0,
+   "views": 686233.0,
    "subs": 1540000.0,
    "dur": 2585.0,
    "age": false,
-   "at": 1797089404.7268503
+   "at": 1797177605.175933
   },
   "ZbCHRYhjU7s": {
    "ts": 1795669462.0,
    "live": false,
-   "views": 76037.0,
+   "views": 77120.0,
    "subs": 540000.0,
    "dur": 1470.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "8PIxty8sMy4": {
    "ts": 1795128530.0,
    "live": false,
-   "views": 3110.0,
+   "views": 3157.0,
    "subs": 470000.0,
    "dur": 485.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "Qcs8zj9NPlA": {
    "ts": 1796064308.0,
    "live": false,
-   "views": 968420.0,
+   "views": 976841.0,
    "subs": 8680000.0,
    "dur": 1731.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "V9JgeA64VYE": {
    "ts": 1795050091.0,
    "live": false,
-   "views": 2191921.0,
+   "views": 2194449.0,
    "subs": 1530000.0,
    "dur": 548.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797177605.175933
   },
   "MeqaTaCGIHs": {
    "ts": 1796074405.0,
@@ -38414,11 +38447,11 @@
   "tPEhF8enDHk": {
    "ts": 1795288517.0,
    "live": false,
-   "views": 262590.0,
+   "views": 263308.0,
    "subs": 1010000.0,
    "dur": 3000.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "foYHrm5PYME": {
    "ts": 1795003447.0,
@@ -38486,11 +38519,11 @@
   "vWQQtSlzViw": {
    "ts": 1795103632.0,
    "live": false,
-   "views": 754939.0,
-   "subs": 8270.0,
+   "views": 773346.0,
+   "subs": 8280.0,
    "dur": 2304.0,
    "age": false,
-   "at": 1797003006.236317
+   "at": 1797165005.7871346
   },
   "q9KBlu3O2yM": {
    "ts": 1796052626.0,
@@ -38621,11 +38654,11 @@
   "3mbhwpJD3Xc": {
    "ts": 1796060576.0,
    "live": false,
-   "views": 132914.0,
-   "subs": 738000.0,
+   "views": 135583.0,
+   "subs": 739000.0,
    "dur": 867.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "42f6LTXqss0": {
    "ts": 1795010746.0,
@@ -38657,20 +38690,20 @@
   "SlZZlLPz0zE": {
    "ts": 1795060371.0,
    "live": false,
-   "views": 14.0,
+   "views": 16.0,
    "subs": 1130.0,
    "dur": 8479.0,
    "age": false,
-   "at": 1797084005.6263483
+   "at": 1797174005.0379574
   },
   "kYNMSwHxBMg": {
    "ts": 1795054369.0,
    "live": false,
    "views": 28.0,
-   "subs": 769.0,
+   "subs": 781.0,
    "dur": 7592.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "GwSg3LQzWEE": {
    "ts": 1795043843.0,
@@ -38679,16 +38712,16 @@
    "subs": 32.0,
    "dur": 7100.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "OCyLAlL2KgM": {
    "ts": 1795044846.0,
    "live": false,
-   "views": 27770.0,
+   "views": 28140.0,
    "subs": 8440.0,
    "dur": 1217.0,
    "age": false,
-   "at": 1797105605.338444
+   "at": 1797174005.0379574
   },
   "cTNA39p1ec4": {
    "ts": 1796083402.0,
@@ -38711,11 +38744,11 @@
   "Ap_bevA5MjI": {
    "ts": 1794503299.0,
    "live": false,
-   "views": 228787.0,
-   "subs": 738000.0,
+   "views": 228810.0,
+   "subs": 739000.0,
    "dur": 883.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "jpboeaMHkIA": {
    "ts": 1795707774.0,
@@ -38774,29 +38807,29 @@
   "6E2cBXFCDyQ": {
    "ts": 1795028421.0,
    "live": false,
-   "views": 13629231.0,
+   "views": 13638250.0,
    "subs": 5770000.0,
    "dur": 797.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "tCXOIZUlICE": {
    "ts": 1796130025.0,
    "live": false,
-   "views": 235797.0,
+   "views": 243982.0,
    "subs": 508000.0,
    "dur": 3172.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797165005.7871346
   },
   "ZcbttpS6jvc": {
    "ts": 1795869240.0,
    "live": false,
-   "views": 29651.0,
+   "views": 30005.0,
    "subs": 42200.0,
    "dur": 98250.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "paML_p4sbCo": {
    "ts": 1795197637.0,
@@ -38810,20 +38843,20 @@
   "e8a4symchBs": {
    "ts": 1796139820.0,
    "live": false,
-   "views": 64297.0,
+   "views": 64665.0,
    "subs": 339000.0,
    "dur": 2079.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "lhcCelwf1p4": {
    "ts": 1795888435.0,
    "live": false,
-   "views": 165277.0,
-   "subs": 42100.0,
+   "views": 172344.0,
+   "subs": 42200.0,
    "dur": 1278.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "-5LvCR6wADQ": {
    "ts": 1746877041.0,
@@ -38900,11 +38933,11 @@
   "0egh2oaJbGY": {
    "ts": 1795891231.0,
    "live": false,
-   "views": 412167.0,
-   "subs": 2150.0,
+   "views": 423840.0,
+   "subs": 2160.0,
    "dur": 1130.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "mcBe1_Eba04": {
    "ts": 1795964951.0,
@@ -38918,29 +38951,29 @@
   "JKbkogasL4o": {
    "ts": 1795641626.0,
    "live": false,
-   "views": 54328.0,
+   "views": 55446.0,
    "subs": 451000.0,
    "dur": 2396.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "aFiJP_-TXm8": {
    "ts": 1796079632.0,
    "live": false,
-   "views": 890614.0,
+   "views": 910536.0,
    "subs": 1130000.0,
    "dur": 12946.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "ycphR7kiG3M": {
    "ts": 1796130000.0,
    "live": false,
-   "views": 2961353.0,
+   "views": 2991333.0,
    "subs": 17400.0,
    "dur": 954.0,
    "age": false,
-   "at": 1797100203.6924057
+   "at": 1797168604.8788378
   },
   "BoqNFaz6Dws": {
    "ts": 1795144500.0,
@@ -38954,20 +38987,20 @@
   "2sGU8WGwpq0": {
    "ts": 1796144689.0,
    "live": false,
-   "views": 104847.0,
-   "subs": 738000.0,
+   "views": 107055.0,
+   "subs": 739000.0,
    "dur": 611.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "MR-vS_Vwgro": {
    "ts": 1796153196.0,
    "live": false,
-   "views": 64178.0,
+   "views": 66224.0,
    "subs": 226000.0,
    "dur": 176.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "or7wE0ArAU0": {
    "ts": 1796166007.0,
@@ -38986,15 +39019,6 @@
    "dur": 687.0,
    "age": false,
    "at": 1797111003.7715561
-  },
-  "XFCarYmRKJM": {
-   "ts": 1796164143.0,
-   "live": false,
-   "views": 119158.0,
-   "subs": 116000.0,
-   "dur": 649.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "lFsSvlyCquI": {
    "ts": 1791054005.0,
@@ -39062,11 +39086,11 @@
   "ReX0x5f1e8o": {
    "ts": 1795477532.0,
    "live": false,
-   "views": 752691.0,
+   "views": 764027.0,
    "subs": 219000.0,
    "dur": 15.0,
    "age": false,
-   "at": 1797082205.328221
+   "at": 1797170405.2132194
   },
   "5W2G6kpnWg8": {
    "ts": 1785662608.0,
@@ -39098,20 +39122,20 @@
   "ybLbnrwU7vY": {
    "ts": 1795417917.0,
    "live": false,
-   "views": 306091.0,
+   "views": 311796.0,
    "subs": 235000.0,
    "dur": 989.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "AXHgTg6AfAk": {
    "ts": 1795551802.0,
    "live": false,
-   "views": 56637.0,
+   "views": 56754.0,
    "subs": 167.0,
    "dur": 922.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "KkL15AQpso4": {
    "ts": 1788354010.0,
@@ -39161,11 +39185,11 @@
   "8SD1BrHIFoE": {
    "ts": 1795886715.0,
    "live": false,
-   "views": 2123312.0,
-   "subs": 2150.0,
+   "views": 2171453.0,
+   "subs": 2200.0,
    "dur": 793.0,
    "age": false,
-   "at": 1797102004.1122003
+   "at": 1797170405.2132194
   },
   "587Q2Wc_rJw": {
    "ts": 1795032682.0,
@@ -39206,11 +39230,11 @@
   "oUR296gnLLk": {
    "ts": 1796064335.0,
    "live": false,
-   "views": 212689.0,
-   "subs": 10600.0,
+   "views": 215501.0,
+   "subs": 10800.0,
    "dur": 890.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "33dqhuMPlDs": {
    "ts": 1796218583.0,
@@ -39341,11 +39365,11 @@
   "rz1B4B2yBZY": {
    "ts": 1792069226.0,
    "live": false,
-   "views": 90164030.0,
+   "views": 90544804.0,
    "subs": 14300000.0,
    "dur": 90.0,
    "age": false,
-   "at": 1796922006.916023
+   "at": 1797168604.8788378
   },
   "8_NJKbabBM0": {
    "ts": 1796242329.0,
@@ -39383,15 +39407,6 @@
    "age": false,
    "at": 1797116404.852952
   },
-  "84a0lP-6Anw": {
-   "ts": 1796083817.0,
-   "live": false,
-   "views": 511853.0,
-   "subs": 695000.0,
-   "dur": 4395.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
   "vxJe66BmEEM": {
    "ts": 1796273071.0,
    "live": false,
@@ -39413,29 +39428,29 @@
   "foFgSKFttuM": {
    "ts": 1796256459.0,
    "live": false,
-   "views": 30475.0,
+   "views": 35029.0,
    "subs": 116000.0,
    "dur": 12657.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "zqeATur5aBE": {
    "ts": 1796249315.0,
    "live": false,
-   "views": 543171.0,
+   "views": 551928.0,
    "subs": 2910000.0,
    "dur": 2465.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "h26kGYBi6wc": {
    "ts": 1788303975.0,
    "live": false,
-   "views": 223643.0,
-   "subs": 57500.0,
+   "views": 223763.0,
+   "subs": 57600.0,
    "dur": 1253.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "xpzH__0jsQ0": {
    "ts": 1796118830.0,
@@ -39539,20 +39554,20 @@
   "DB807Rc1EvM": {
    "ts": 1796320801.0,
    "live": false,
-   "views": 114470.0,
+   "views": 120071.0,
    "subs": 508000.0,
    "dur": 3209.0,
    "age": false,
-   "at": 1797076806.1241114
+   "at": 1797166805.474466
   },
   "O5Gc6z5F9KY": {
    "ts": 1795007466.0,
    "live": false,
-   "views": 963684.0,
+   "views": 964324.0,
    "subs": 141000.0,
    "dur": 3811.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "sRGPzR2DkW0": {
    "ts": 1796319688.0,
@@ -39638,29 +39653,29 @@
   "tVHOUhP7_54": {
    "ts": 1795708824.0,
    "live": false,
-   "views": 239574.0,
+   "views": 241054.0,
    "subs": 215000.0,
    "dur": 1305.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "sllFI0S9HBM": {
    "ts": 1795450092.0,
    "live": false,
-   "views": 1083.0,
-   "subs": 103.0,
+   "views": 1222.0,
+   "subs": 104.0,
    "dur": 724.0,
    "age": false,
-   "at": 1796995805.2451684
+   "at": 1797174005.0379574
   },
   "nvSrWv89Eow": {
    "ts": 1795610039.0,
    "live": false,
-   "views": 109093.0,
+   "views": 110213.0,
    "subs": 739000.0,
    "dur": 2545.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797176539.738856
   },
   "DWUyeuhTtZY": {
    "ts": 1796331628.0,
@@ -39683,11 +39698,11 @@
   "F-lTj4zipt8": {
    "ts": 1796331529.0,
    "live": false,
-   "views": 324498.0,
+   "views": 331235.0,
    "subs": 1530000.0,
    "dur": 787.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797177605.175933
   },
   "IM5m-RLCbe4": {
    "ts": 1795209730.0,
@@ -39782,11 +39797,11 @@
   "axMsrjzB0RE": {
    "ts": 1796346961.0,
    "live": false,
-   "views": 89271.0,
+   "views": 89630.0,
    "subs": 2910000.0,
    "dur": 1673.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "nOLJiHHzMUw": {
    "ts": 1796310910.0,
@@ -39827,11 +39842,11 @@
   "XySK2f_qhpM": {
    "ts": 1796393731.0,
    "live": false,
-   "views": 367509.0,
+   "views": 372145.0,
    "subs": 21900000.0,
    "dur": 898.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "ar-KsPi8kSw": {
    "ts": 1796385818.0,
@@ -39845,20 +39860,11 @@
   "uV0NuIjvbVE": {
    "ts": 1796389211.0,
    "live": false,
-   "views": 159421.0,
+   "views": 161793.0,
    "subs": 508000.0,
    "dur": 2931.0,
    "age": false,
-   "at": 1797118203.6540732
-  },
-  "kjWRWVMBRFc": {
-   "ts": 1796061616.0,
-   "live": false,
-   "views": 161.0,
-   "subs": null,
-   "dur": 467.0,
-   "age": false,
-   "at": 1796914806.2938313
+   "at": 1797172203.876453
   },
   "lQJqmCf7vOE": {
    "ts": 1796348900.0,
@@ -39881,56 +39887,56 @@
   "A-otAd_R6RM": {
    "ts": 1795886649.0,
    "live": false,
-   "views": 1390684.0,
-   "subs": 163000.0,
+   "views": 1429193.0,
+   "subs": 164000.0,
    "dur": 1001.0,
    "age": false,
-   "at": 1797039004.9931405
+   "at": 1797176539.738856
   },
   "Qqzj-j4qk0E": {
    "ts": 1792110602.0,
    "live": false,
-   "views": 4225633.0,
+   "views": 4252896.0,
    "subs": 17300000.0,
    "dur": 90.0,
    "age": false,
-   "at": 1796922006.916023
+   "at": 1797168604.8788378
   },
   "ncMytHpFQM8": {
    "ts": 1795995026.0,
    "live": false,
-   "views": 1541809.0,
+   "views": 1575520.0,
    "subs": 155000.0,
    "dur": 2614.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797172203.876453
   },
   "fmRmM9TRphE": {
    "ts": 1795394435.0,
    "live": false,
-   "views": 214453.0,
+   "views": 218487.0,
    "subs": 4170000.0,
    "dur": 442.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797165005.7871346
   },
   "zajYEN7NlGE": {
    "ts": 1795304280.0,
    "live": false,
-   "views": 1924868.0,
-   "subs": 525000.0,
+   "views": 1927314.0,
+   "subs": 526000.0,
    "dur": 931.0,
    "age": false,
-   "at": 1797132604.6438959
+   "at": 1797176539.738856
   },
   "B6RyC77bQ5s": {
    "ts": 1796302814.0,
    "live": false,
-   "views": 186681.0,
-   "subs": 16400.0,
+   "views": 196534.0,
+   "subs": 16500.0,
    "dur": 466.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "a9HS0chLlc8": {
    "ts": 1796383532.0,
@@ -39944,11 +39950,11 @@
   "XebV-LLavEQ": {
    "ts": 1796409019.0,
    "live": false,
-   "views": 20734.0,
+   "views": 21341.0,
    "subs": 853000.0,
    "dur": 104941.0,
    "age": false,
-   "at": 1797094805.4888256
+   "at": 1797165005.7871346
   },
   "z1wSE2CVzmo": {
    "ts": 1795989073.0,
@@ -39998,11 +40004,11 @@
   "J41sNsEWQPo": {
    "ts": 1796251475.0,
    "live": false,
-   "views": 39339.0,
+   "views": 43833.0,
    "subs": 58500.0,
    "dur": 11507.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "rvo0tSa1gM4": {
    "ts": 1795183895.0,
@@ -40061,11 +40067,11 @@
   "SWSKy5pqp5E": {
    "ts": 1796480324.0,
    "live": false,
-   "views": 402429.0,
-   "subs": 658000.0,
+   "views": 410276.0,
+   "subs": 659000.0,
    "dur": 2025.0,
    "age": false,
-   "at": 1797080405.5323033
+   "at": 1797170405.2132194
   },
   "dXerCfZNNxw": {
    "ts": 1795618829.0,
@@ -40088,11 +40094,11 @@
   "tzrW4GrLyV8": {
    "ts": 1796415302.0,
    "live": false,
-   "views": 524984.0,
-   "subs": 702000.0,
+   "views": 534703.0,
+   "subs": 703000.0,
    "dur": 2465.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797168604.8788378
   },
   "3RwfnRbPIqw": {
    "ts": 1796420119.0,
@@ -40106,20 +40112,11 @@
   "GH8PVKMkSHg": {
    "ts": 1796389234.0,
    "live": false,
-   "views": 170189.0,
-   "subs": 5690.0,
+   "views": 171734.0,
+   "subs": 5710.0,
    "dur": 770.0,
    "age": false,
-   "at": 1797127205.7565517
-  },
-  "RtoQrvvDOLo": {
-   "ts": 1796408948.0,
-   "live": false,
-   "views": 268096.0,
-   "subs": 129000.0,
-   "dur": 1571.0,
-   "age": false,
-   "at": 1796911206.471408
+   "at": 1797176539.738856
   },
   "s74R7LD41eA": {
    "ts": 1796390105.0,
@@ -40178,11 +40175,11 @@
   "X7Pk3b7y_Is": {
    "ts": 1795628631.0,
    "live": false,
-   "views": 27505.0,
+   "views": 28208.0,
    "subs": 39800.0,
    "dur": 2742.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797166805.474466
   },
   "RJ1y8KYqpnI": {
    "ts": 1795124790.0,
@@ -40196,11 +40193,11 @@
   "LNuVDM-bApA": {
    "ts": 1796171825.0,
    "live": false,
-   "views": 1599133.0,
+   "views": 1615859.0,
    "subs": 3280000.0,
    "dur": 1319.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797166805.474466
   },
   "OkbcDIqppKE": {
    "ts": 1795336711.0,
@@ -40214,11 +40211,11 @@
   "Wj7MAo2T4k0": {
    "ts": 1796310003.0,
    "live": false,
-   "views": 34525.0,
+   "views": 37024.0,
    "subs": 44500.0,
    "dur": 2227.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "rbUbVctpR9M": {
    "ts": 1796493639.0,
@@ -40232,20 +40229,20 @@
   "6xCRBEQj6Vc": {
    "ts": 1795904693.0,
    "live": false,
-   "views": 267615.0,
-   "subs": 15200.0,
+   "views": 271169.0,
+   "subs": 15300.0,
    "dur": 792.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "FQqZZHYESxM": {
    "ts": 1796275140.0,
    "live": false,
-   "views": 45067.0,
+   "views": 47581.0,
    "subs": 295000.0,
    "dur": 2088.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "1AOmGnBZFQI": {
    "ts": 1796502756.0,
@@ -40268,11 +40265,11 @@
   "jUkemUjH-08": {
    "ts": 1796504410.0,
    "live": false,
-   "views": 242918.0,
+   "views": 267106.0,
    "subs": 1540000.0,
    "dur": 1412.0,
    "age": false,
-   "at": 1797089404.7268503
+   "at": 1797176539.738856
   },
   "gTWGgOcMDmc": {
    "ts": 1796494801.0,
@@ -40295,11 +40292,11 @@
   "nzOu0B2avVY": {
    "ts": 1795061581.0,
    "live": false,
-   "views": 2441694.0,
-   "subs": 397000.0,
+   "views": 2468245.0,
+   "subs": 411000.0,
    "dur": 1257.0,
    "age": false,
-   "at": 1797028205.8629797
+   "at": 1797166805.474466
   },
   "zegbqBgjoTc": {
    "ts": 1795391646.0,
@@ -40313,20 +40310,20 @@
   "eE4N0Xnucjc": {
    "ts": 1796170274.0,
    "live": false,
-   "views": 141506.0,
-   "subs": 44400.0,
+   "views": 145775.0,
+   "subs": 44500.0,
    "dur": 727.0,
    "age": false,
-   "at": 1797039004.9931405
+   "at": 1797176539.738856
   },
   "_xdet198xgg": {
    "ts": 1796512312.0,
    "live": false,
-   "views": 117141.0,
+   "views": 122274.0,
    "subs": 2910000.0,
    "dur": 568.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "0t42nPvlW1Q": {
    "ts": 1795966062.0,
@@ -40403,11 +40400,11 @@
   "YKsms9reZT0": {
    "ts": 1796514327.0,
    "live": false,
-   "views": 150002.0,
+   "views": 164347.0,
    "subs": 612000.0,
    "dur": 6685.0,
    "age": false,
-   "at": 1797114603.6028488
+   "at": 1797168604.8788378
   },
   "nHH7s4kwFVY": {
    "ts": 1794264284.0,
@@ -40416,7 +40413,7 @@
    "subs": 280000.0,
    "dur": 1335.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "e7XJhrlnOEQ": {
    "ts": 1795661215.0,
@@ -40466,11 +40463,11 @@
   "j7gsQpXNBEk": {
    "ts": 1796511050.0,
    "live": false,
-   "views": 661808.0,
+   "views": 675953.0,
    "subs": 1530000.0,
    "dur": 1172.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "L000A4DWCUI": {
    "ts": 1796423733.0,
@@ -40652,15 +40649,6 @@
    "age": false,
    "at": 1797089404.7268503
   },
-  "69ejzwBQ070": {
-   "ts": 1796590678.0,
-   "live": false,
-   "views": 96330.0,
-   "subs": 1250000.0,
-   "dur": 813.0,
-   "age": false,
-   "at": 1796911206.471408
-  },
   "EXAhp3heG7Y": {
    "ts": 1795483181.0,
    "live": false,
@@ -40772,11 +40760,11 @@
   "51g9WYDlUsA": {
    "ts": 1796577338.0,
    "live": false,
-   "views": 75537.0,
+   "views": 79499.0,
    "subs": 1010000.0,
    "dur": 3370.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "NaLSWRD9rcQ": {
    "ts": 1767496771.0,
@@ -40835,20 +40823,20 @@
   "BFi48UNo5Q8": {
    "ts": 1796604020.0,
    "live": false,
-   "views": 552441.0,
-   "subs": 213000.0,
+   "views": 562681.0,
+   "subs": 214000.0,
    "dur": 773.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "YnlgU6Z_pG4": {
    "ts": 1796315406.0,
    "live": false,
-   "views": 549994.0,
-   "subs": 10600.0,
+   "views": 566924.0,
+   "subs": 10800.0,
    "dur": 1069.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "YkBTY8zeL1Y": {
    "ts": 1796587013.0,
@@ -40858,15 +40846,6 @@
    "dur": 535.0,
    "age": false,
    "at": 1796950805.4435177
-  },
-  "6ltX_7NzX_s": {
-   "ts": 1796241653.0,
-   "live": false,
-   "views": 43982.0,
-   "subs": 446000.0,
-   "dur": 758.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "rYqoxm3fo3w": {
    "ts": 1796544317.0,
@@ -40931,15 +40910,6 @@
    "age": false,
    "at": 1797024605.0408092
   },
-  "7GV5qkMnANI": {
-   "ts": 1796482817.0,
-   "live": false,
-   "views": 10954.0,
-   "subs": 153000.0,
-   "dur": 485.0,
-   "age": false,
-   "at": 1796916604.8788674
-  },
   "P0dbtPIaa1Y": {
    "ts": 1796133630.0,
    "live": false,
@@ -40952,11 +40922,11 @@
   "ryOODXILNwc": {
    "ts": 1796371235.0,
    "live": false,
-   "views": 663956.0,
-   "subs": 1980.0,
+   "views": 675027.0,
+   "subs": 2020.0,
    "dur": 454.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "DXSRBoZcxbY": {
    "ts": 1796655606.0,
@@ -40970,20 +40940,20 @@
   "bZRH8RSW4tM": {
    "ts": 1796639053.0,
    "live": false,
-   "views": 332175.0,
+   "views": 337740.0,
    "subs": 2390000.0,
    "dur": 734.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "hp1ynIAHQ24": {
    "ts": 1796590834.0,
    "live": false,
-   "views": 209447.0,
+   "views": 215736.0,
    "subs": 1540000.0,
    "dur": 916.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "biWBWSYNZEg": {
    "ts": 1796585331.0,
@@ -41129,23 +41099,14 @@
    "age": false,
    "at": 1797109204.6079302
   },
-  "CkmRZ2tIa4I": {
-   "ts": 1796610837.0,
-   "live": false,
-   "views": 16001.0,
-   "subs": 1790.0,
-   "dur": 1400.0,
-   "age": false,
-   "at": 1796911206.471408
-  },
   "0-NtFmK_-Ew": {
    "ts": 1796385626.0,
    "live": false,
-   "views": 61117.0,
-   "subs": 445.0,
+   "views": 67272.0,
+   "subs": 458.0,
    "dur": 245.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "QF6qNqR2H9w": {
    "ts": 1796626627.0,
@@ -41173,15 +41134,6 @@
    "dur": 1948.0,
    "age": false,
    "at": 1797103804.5308294
-  },
-  "VM06gNYmFks": {
-   "ts": 1796653626.0,
-   "live": false,
-   "views": 101923.0,
-   "subs": 185000.0,
-   "dur": 406.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "IAjoCh_eWHA": {
    "ts": 1795057930.0,
@@ -41213,11 +41165,11 @@
   "t03sttXDf1s": {
    "ts": 1796569235.0,
    "live": false,
-   "views": 353227.0,
+   "views": 368945.0,
    "subs": 25700.0,
    "dur": 685.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "IAMmO2NTEy0": {
    "ts": 1796224656.0,
@@ -41249,11 +41201,11 @@
   "vLbFjvY-DMk": {
    "ts": 1796674393.0,
    "live": false,
-   "views": 187922.0,
+   "views": 201094.0,
    "subs": 558000.0,
    "dur": 610.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "qGlqQtmT6jk": {
    "ts": 1796679009.0,
@@ -41267,38 +41219,29 @@
   "qticNdxBOUQ": {
    "ts": 1796659394.0,
    "live": false,
-   "views": 506029.0,
-   "subs": 85800.0,
+   "views": 549246.0,
+   "subs": 86300.0,
    "dur": 2619.0,
    "age": false,
-   "at": 1797132604.6438959
+   "at": 1797176539.738856
   },
   "dQX4DCNHDlM": {
    "ts": 1796660548.0,
    "live": false,
-   "views": 53440.0,
-   "subs": 738000.0,
+   "views": 57193.0,
+   "subs": 739000.0,
    "dur": 558.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "MlYcEVKCuCc": {
    "ts": 1795124160.0,
    "live": false,
-   "views": 120203.0,
-   "subs": 738000.0,
+   "views": 120333.0,
+   "subs": 739000.0,
    "dur": 634.0,
    "age": false,
-   "at": 1797107403.7977934
-  },
-  "NlreIQJ4_3s": {
-   "ts": 1796484605.0,
-   "live": false,
-   "views": 187132.0,
-   "subs": 3190000.0,
-   "dur": 585.0,
-   "age": false,
-   "at": 1796911206.471408
+   "at": 1797176539.738856
   },
   "S8yKQ5ZooHU": {
    "ts": 1796647213.0,
@@ -41312,11 +41255,11 @@
   "8JpzK0LkI3U": {
    "ts": 1796675113.0,
    "live": false,
-   "views": 15895.0,
+   "views": 16126.0,
    "subs": 52500.0,
    "dur": 1037.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "ildd0aaWpcQ": {
    "ts": 1795503249.0,
@@ -41393,11 +41336,11 @@
   "Bq_J5gnyNe8": {
    "ts": 1796499016.0,
    "live": false,
-   "views": 1768482.0,
+   "views": 1813176.0,
    "subs": 295000.0,
    "dur": 1600.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "4ETrnOLi8kM": {
    "ts": 1796492067.0,
@@ -41411,11 +41354,11 @@
   "jV02vGr-BII": {
    "ts": 1795819556.0,
    "live": false,
-   "views": 662302.0,
+   "views": 678113.0,
    "subs": 13600.0,
    "dur": 1090.0,
    "age": false,
-   "at": 1797100203.6924057
+   "at": 1797170405.2132194
   },
   "v5JQNS6DoCg": {
    "ts": 1795149388.0,
@@ -41426,15 +41369,6 @@
    "age": false,
    "at": 1797120004.1187425
   },
-  "ym24yBZeyT4": {
-   "ts": 1796737800.0,
-   "live": false,
-   "views": 63914.0,
-   "subs": 339000.0,
-   "dur": 807.0,
-   "age": false,
-   "at": 1796907605.4776278
-  },
   "uMcLKm3_GZ0": {
    "ts": 1795284598.0,
    "live": false,
@@ -41443,15 +41377,6 @@
    "dur": 880.0,
    "age": false,
    "at": 1797006604.9986434
-  },
-  "SriNpOO3bBQ": {
-   "ts": 1796731220.0,
-   "live": false,
-   "views": 14736.0,
-   "subs": 1990000.0,
-   "dur": 1289.0,
-   "age": false,
-   "at": 1796909407.6942842
   },
   "J_omYKQAd6E": {
    "ts": 1796677234.0,
@@ -41474,11 +41399,11 @@
   "AG8vNOfglN8": {
    "ts": 1795212080.0,
    "live": false,
-   "views": 386807.0,
-   "subs": 738000.0,
+   "views": 387664.0,
+   "subs": 739000.0,
    "dur": 615.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "hGpW7_dahCU": {
    "ts": 1795651223.0,
@@ -41525,15 +41450,6 @@
    "age": false,
    "at": 1797132604.6438959
   },
-  "Kn-ypDVfuxg": {
-   "ts": 1796740577.0,
-   "live": false,
-   "views": 25672.0,
-   "subs": 819.0,
-   "dur": 454.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
   "qsBU0bcpONA": {
    "ts": 1794999607.0,
    "live": false,
@@ -41573,20 +41489,20 @@
   "wWXs9eKfllg": {
    "ts": 1795465602.0,
    "live": false,
-   "views": 3236298.0,
+   "views": 3263812.0,
    "subs": 21900000.0,
    "dur": 1432.0,
    "age": false,
-   "at": 1797076806.1241114
+   "at": 1797166805.474466
   },
   "JVm5p33LQRw": {
    "ts": 1795051728.0,
    "live": false,
-   "views": 900414.0,
-   "subs": 2680.0,
+   "views": 900924.0,
+   "subs": 2690.0,
    "dur": 474.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797170405.2132194
   },
   "_YF0U8_g7AY": {
    "ts": 1795086031.0,
@@ -41600,11 +41516,11 @@
   "mNy5y2xd__8": {
    "ts": 1795441835.0,
    "live": false,
-   "views": 805261.0,
-   "subs": 1510.0,
+   "views": 832404.0,
+   "subs": 1560.0,
    "dur": 2773.0,
    "age": false,
-   "at": 1797085896.7659686
+   "at": 1797176539.738856
   },
   "xMwtoDilvek": {
    "ts": 1795156763.0,
@@ -41623,15 +41539,6 @@
    "dur": 7243.0,
    "age": false,
    "at": 1797103804.5308294
-  },
-  "2GwOw4OCOyc": {
-   "ts": 1795002617.0,
-   "live": false,
-   "views": 33941.0,
-   "subs": 737000.0,
-   "dur": 535.0,
-   "age": false,
-   "at": 1796907605.4776278
   },
   "3LSMN4qsqCI": {
    "ts": 1795199985.0,
@@ -41668,15 +41575,6 @@
    "dur": 1488.0,
    "age": false,
    "at": 1797091205.0929034
-  },
-  "3tXSzphDWOM": {
-   "ts": 1796738660.0,
-   "live": false,
-   "views": 107502.0,
-   "subs": 1220.0,
-   "dur": 455.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "0QjGE9N18H0": {
    "ts": 1795615226.0,
@@ -41726,11 +41624,11 @@
   "ZjC9c9Nk9IE": {
    "ts": 1796253371.0,
    "live": false,
-   "views": 669915.0,
-   "subs": 577000.0,
+   "views": 678830.0,
+   "subs": 578000.0,
    "dur": 846.0,
    "age": false,
-   "at": 1797089404.7268503
+   "at": 1797177605.175933
   },
   "N5chdGZVzGQ": {
    "ts": 1795180217.0,
@@ -41744,20 +41642,20 @@
   "xl1lDZLenDc": {
    "ts": 1796343238.0,
    "live": false,
-   "views": 1678260.0,
+   "views": 1728755.0,
    "subs": 3280000.0,
    "dur": 1801.0,
    "age": false,
-   "at": 1797112804.8234289
+   "at": 1797168604.8788378
   },
   "agBEh5aZ_Go": {
    "ts": 1794999639.0,
    "live": false,
-   "views": 8664992.0,
+   "views": 8674339.0,
    "subs": 20100000.0,
    "dur": 1658.0,
    "age": false,
-   "at": 1796990408.4887516
+   "at": 1797168604.8788378
   },
   "HM0ewU6BsZk": {
    "ts": 1796428830.0,
@@ -41767,15 +41665,6 @@
    "dur": 1558.0,
    "age": false,
    "at": 1796994006.0441175
-  },
-  "sdKzLIEDOZA": {
-   "ts": 1796751882.0,
-   "live": false,
-   "views": 35939.0,
-   "subs": 507000.0,
-   "dur": 3168.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "G1FfS733ySU": {
    "ts": 1795194000.0,
@@ -41789,20 +41678,20 @@
   "B6ggPAw57DQ": {
    "ts": 1796784481.0,
    "live": false,
-   "views": 4301.0,
+   "views": 6428.0,
    "subs": 468000.0,
    "dur": 98244.0,
    "age": false,
-   "at": 1796958004.6452854
+   "at": 1797176539.738856
   },
   "SEozwuKskU8": {
    "ts": 1796767421.0,
    "live": false,
-   "views": 193461.0,
-   "subs": 695000.0,
+   "views": 280968.0,
+   "subs": 703000.0,
    "dur": 4098.0,
    "age": false,
-   "at": 1796914806.2938313
+   "at": 1797168604.8788378
   },
   "3XBkQ6iA_84": {
    "ts": 1795289813.0,
@@ -41822,15 +41711,6 @@
    "age": false,
    "at": 1796949005.6676438
   },
-  "3cu6rd-G6S4": {
-   "ts": 1796812865.0,
-   "live": false,
-   "views": 103063.0,
-   "subs": 154000.0,
-   "dur": 498.0,
-   "age": false,
-   "at": 1796909407.6942842
-  },
   "3CwgNhQbplA": {
    "ts": 1796780228.0,
    "live": false,
@@ -41843,11 +41723,11 @@
   "cGz3bJ9tlK0": {
    "ts": 1796769107.0,
    "live": false,
-   "views": 61338.0,
+   "views": 64600.0,
    "subs": 2300000.0,
    "dur": 932.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "1cU2-AKGAB8": {
    "ts": 1796808158.0,
@@ -41975,15 +41855,6 @@
    "age": false,
    "at": 1796954407.82924
   },
-  "hEVGzh8FPkY": {
-   "ts": 1796746123.0,
-   "live": false,
-   "views": 27536.0,
-   "subs": 51000.0,
-   "dur": 1204.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
   "482WYfPT1RQ": {
    "ts": 1795174349.0,
    "live": false,
@@ -41992,15 +41863,6 @@
    "dur": 1341.0,
    "age": false,
    "at": 1797003006.236317
-  },
-  "5HhFdxsHYGI": {
-   "ts": 1796623717.0,
-   "live": false,
-   "views": 12905.0,
-   "subs": 2270.0,
-   "dur": 767.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "smdR6HfpRMg": {
    "ts": 1795814318.0,
@@ -42059,11 +41921,11 @@
   "8v-bTx3Bbi8": {
    "ts": 1796673742.0,
    "live": false,
-   "views": 103182.0,
-   "subs": 47600.0,
+   "views": 116695.0,
+   "subs": 47900.0,
    "dur": 1107.0,
    "age": false,
-   "at": 1797102004.1122003
+   "at": 1797166805.474466
   },
   "P7sVeF8wckc": {
    "ts": 1795032048.0,
@@ -42091,15 +41953,6 @@
    "dur": 18121.0,
    "age": false,
    "at": 1797123604.6824157
-  },
-  "LIb4peMG4e0": {
-   "ts": 1795121390.0,
-   "live": false,
-   "views": 59.0,
-   "subs": 20400.0,
-   "dur": 6806.0,
-   "age": false,
-   "at": 1796907605.4776278
   },
   "KsNI7DeozPA": {
    "ts": 1795038126.0,
@@ -42155,15 +42008,6 @@
    "age": false,
    "at": 1796950805.4435177
   },
-  "qEtPyPyw2qk": {
-   "ts": 1796830424.0,
-   "live": false,
-   "views": 10787.0,
-   "subs": 29000.0,
-   "dur": 616.0,
-   "age": false,
-   "at": 1796916604.8788674
-  },
   "AjDgWRAO9oE": {
    "ts": 1796767594.0,
    "live": false,
@@ -42172,15 +42016,6 @@
    "dur": 780.0,
    "age": false,
    "at": 1797040807.4450035
-  },
-  "aE67wYikFq8": {
-   "ts": 1796745843.0,
-   "live": false,
-   "views": 38175.0,
-   "subs": 139000.0,
-   "dur": 492.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "jVHYBmt8fQ4": {
    "ts": 1795866330.0,
@@ -42236,15 +42071,6 @@
    "age": false,
    "at": 1796954407.82924
   },
-  "USt05_tM5oc": {
-   "ts": 1796721121.0,
-   "live": false,
-   "views": 3650.0,
-   "subs": 25600.0,
-   "dur": 254.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
   "Ej0fASAz9f4": {
    "ts": 1795041218.0,
    "live": false,
@@ -42253,15 +42079,6 @@
    "dur": 231.0,
    "age": false,
    "at": 1797093003.5404701
-  },
-  "_GO-qYgeajA": {
-   "ts": 1795241725.0,
-   "live": false,
-   "views": 308978.0,
-   "subs": 63300.0,
-   "dur": 206.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "sbX2EYabuac": {
    "ts": 1795786605.0,
@@ -42302,20 +42119,20 @@
   "pIr4VsLmqkc": {
    "ts": 1795285054.0,
    "live": false,
-   "views": 149497.0,
-   "subs": 97700.0,
+   "views": 154365.0,
+   "subs": 97800.0,
    "dur": 10741.0,
    "age": false,
-   "at": 1797030006.4112573
+   "at": 1797165005.7871346
   },
   "7ei5etpjGQM": {
    "ts": 1796835617.0,
    "live": false,
-   "views": 2493851.0,
-   "subs": 1030000.0,
+   "views": 2775847.0,
+   "subs": 1040000.0,
    "dur": 707.0,
    "age": false,
-   "at": 1797080405.5323033
+   "at": 1797168604.8788378
   },
   "6YR8yrrKatM": {
    "ts": 1796844197.0,
@@ -42338,20 +42155,11 @@
   "VgVgXINjLi8": {
    "ts": 1796804666.0,
    "live": false,
-   "views": 75214.0,
-   "subs": 709.0,
+   "views": 77642.0,
+   "subs": 721.0,
    "dur": 390.0,
    "age": false,
-   "at": 1797121804.904808
-  },
-  "EH5pYnHodjM": {
-   "ts": 1795538781.0,
-   "live": false,
-   "views": 828426.0,
-   "subs": 8810.0,
-   "dur": 2383.0,
-   "age": false,
-   "at": 1796916604.8788674
+   "at": 1797170405.2132194
   },
   "uObAnlU0MgI": {
    "ts": 1795224850.0,
@@ -42392,47 +42200,29 @@
   "nC-nhjSNxDM": {
    "ts": 1796762334.0,
    "live": false,
-   "views": 124776.0,
+   "views": 130674.0,
    "subs": 249000.0,
    "dur": 2269.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "-A12dTUbhf8": {
    "ts": 1796766139.0,
    "live": false,
-   "views": 297547.0,
+   "views": 368859.0,
    "subs": 129000.0,
    "dur": 1528.0,
    "age": false,
-   "at": 1796999405.197684
+   "at": 1797176539.738856
   },
   "_kBKOUa7pYE": {
    "ts": 1796848493.0,
    "live": false,
-   "views": 15537.0,
+   "views": 18721.0,
    "subs": 6700000.0,
    "dur": 955.0,
    "age": false,
-   "at": 1797129003.9107242
-  },
-  "ZQ67eONKvv4": {
-   "ts": 1796837431.0,
-   "live": false,
-   "views": 19690.0,
-   "subs": 139000.0,
-   "dur": 506.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "2rMi-BmPu94": {
-   "ts": 1796666458.0,
-   "live": false,
-   "views": 24402.0,
-   "subs": 44200.0,
-   "dur": 974.0,
-   "age": false,
-   "at": 1796913004.5577006
+   "at": 1797177605.175933
   },
   "eNMyq9rvUgY": {
    "ts": 1796586996.0,
@@ -42460,15 +42250,6 @@
    "dur": 510.0,
    "age": false,
    "at": 1796934606.233579
-  },
-  "nWOn_VZz1dM": {
-   "ts": 1796851780.0,
-   "live": false,
-   "views": 11858.0,
-   "subs": 29000.0,
-   "dur": 460.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "cDN3YdkLRiY": {
    "ts": 1796852590.0,
@@ -42572,11 +42353,11 @@
   "ge2lwesJUEI": {
    "ts": 1795892404.0,
    "live": false,
-   "views": 158907.0,
+   "views": 161955.0,
    "subs": 508000.0,
    "dur": 3479.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797172203.876453
   },
   "KwnQu-GnuRg": {
    "ts": 1796529541.0,
@@ -42599,20 +42380,11 @@
   "Nl_H-W74gvY": {
    "ts": 1796853614.0,
    "live": false,
-   "views": 203850.0,
+   "views": 216430.0,
    "subs": 20100000.0,
    "dur": 793.0,
    "age": false,
-   "at": 1797127205.7565517
-  },
-  "Y-1RKYEbDm8": {
-   "ts": 1795469086.0,
-   "live": false,
-   "views": 4.0,
-   "subs": 184.0,
-   "dur": 871.0,
-   "age": false,
-   "at": 1796907605.4776278
+   "at": 1797177605.175933
   },
   "v2-ZMix7lI0": {
    "ts": 1794838152.0,
@@ -42622,33 +42394,6 @@
    "dur": 112.0,
    "age": false,
    "at": 1797015605.7107208
-  },
-  "lttj0PMF2o0": {
-   "ts": 1795035680.0,
-   "live": false,
-   "views": 137249.0,
-   "subs": 51500.0,
-   "dur": 325.0,
-   "age": false,
-   "at": 1796907605.4776278
-  },
-  "yBXYJYedT-8": {
-   "ts": 1795400581.0,
-   "live": false,
-   "views": 423206.0,
-   "subs": 1700000.0,
-   "dur": 239.0,
-   "age": false,
-   "at": 1796907605.4776278
-  },
-  "qHNhefnoNJw": {
-   "ts": 1796860231.0,
-   "live": false,
-   "views": 89643.0,
-   "subs": 5770000.0,
-   "dur": 2620.0,
-   "age": false,
-   "at": 1796907605.4776278
   },
   "mlOgZnUShW4": {
    "ts": 1796313487.0,
@@ -42668,32 +42413,14 @@
    "age": false,
    "at": 1796949005.6676438
   },
-  "_gZKljSljyk": {
-   "ts": 1796084276.0,
-   "live": false,
-   "views": 38778.0,
-   "subs": 44300.0,
-   "dur": 939.0,
-   "age": false,
-   "at": 1796909407.6942842
-  },
-  "uVTDfFXzUoI": {
-   "ts": 1796609030.0,
-   "live": false,
-   "views": 66483.0,
-   "subs": 107000.0,
-   "dur": 455.0,
-   "age": false,
-   "at": 1796909407.6942842
-  },
   "3W7ecfmy8_k": {
    "ts": 1796894067.0,
    "live": false,
-   "views": 47685.0,
-   "subs": 155000.0,
+   "views": 48202.0,
+   "subs": 156000.0,
    "dur": 508.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "ps15aLrG8vM": {
    "ts": 1794775190.0,
@@ -42703,15 +42430,6 @@
    "dur": 828.0,
    "age": false,
    "at": 1797107403.7977934
-  },
-  "AVzmoQr08w0": {
-   "ts": 1796883857.0,
-   "live": false,
-   "views": 4930.0,
-   "subs": 2300000.0,
-   "dur": 286.0,
-   "age": false,
-   "at": 1796909407.6942842
   },
   "2WsMtAqqFdU": {
    "ts": 1796671814.0,
@@ -42730,60 +42448,6 @@
    "dur": 170.0,
    "age": false,
    "at": 1796950805.4435177
-  },
-  "s5-0GzcJnwc": {
-   "ts": 1796846408.0,
-   "live": false,
-   "views": 10422.0,
-   "subs": 559000.0,
-   "dur": 568.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "ZWnqULnMseo": {
-   "ts": 1796434429.0,
-   "live": false,
-   "views": 190047.0,
-   "subs": 1700000.0,
-   "dur": 175.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "tggwrmQtHGA": {
-   "ts": 1796846433.0,
-   "live": false,
-   "views": 5229.0,
-   "subs": 446000.0,
-   "dur": 604.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "mNzQU79PXNc": {
-   "ts": 1796601590.0,
-   "live": false,
-   "views": 132287.0,
-   "subs": 2910000.0,
-   "dur": 945.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "uX7Bm8H3X9Q": {
-   "ts": 1796850028.0,
-   "live": false,
-   "views": 16432.0,
-   "subs": 1540000.0,
-   "dur": 964.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "FhMlWdcAASw": {
-   "ts": 1796826632.0,
-   "live": false,
-   "views": 21190.0,
-   "subs": 1160.0,
-   "dur": 499.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "EWXlEqqcHvE": {
    "ts": 1796869337.0,
@@ -42812,24 +42476,6 @@
    "age": false,
    "at": 1796952607.611154
   },
-  "iKZiOYKvCOg": {
-   "ts": 1796411019.0,
-   "live": false,
-   "views": 152422.0,
-   "subs": 1750000.0,
-   "dur": 1572.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "GsbiNCwHmqk": {
-   "ts": 1794359282.0,
-   "live": false,
-   "views": 1799922.0,
-   "subs": 63500.0,
-   "dur": 920.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
   "U3wYARm9eLA": {
    "ts": 1796910634.0,
    "live": false,
@@ -42839,15 +42485,6 @@
    "age": false,
    "at": 1797001210.0561912
   },
-  "TPF8W1_mk7I": {
-   "ts": 1795040162.0,
-   "live": false,
-   "views": 487458.0,
-   "subs": 272000.0,
-   "dur": 104.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
   "FgMySjfhIp0": {
    "ts": 1795577198.0,
    "live": false,
@@ -42856,24 +42493,6 @@
    "dur": 1927.0,
    "age": false,
    "at": 1797091205.0929034
-  },
-  "EMOkDF6SHwc": {
-   "ts": 1796410481.0,
-   "live": false,
-   "views": 60633.0,
-   "subs": 981.0,
-   "dur": 238.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
-  "13V3vbCH4cw": {
-   "ts": 1795453420.0,
-   "live": false,
-   "views": 21857.0,
-   "subs": 10300.0,
-   "dur": 10784.0,
-   "age": false,
-   "at": 1796913004.5577006
   },
   "M62V9qsLOzo": {
    "ts": 1796879822.0,
@@ -42902,15 +42521,6 @@
    "age": false,
    "at": 1796934606.233579
   },
-  "eZgEPFhQeFU": {
-   "ts": 1796882052.0,
-   "live": false,
-   "views": 11561.0,
-   "subs": 655000.0,
-   "dur": 688.0,
-   "age": false,
-   "at": 1796913004.5577006
-  },
   "aIl7UIxOpKM": {
    "ts": 1796900799.0,
    "live": false,
@@ -42919,24 +42529,6 @@
    "dur": 794.0,
    "age": false,
    "at": 1796934606.233579
-  },
-  "Bh4-Hpa2Pjg": {
-   "ts": 1796889631.0,
-   "live": false,
-   "views": 16475.0,
-   "subs": 1220.0,
-   "dur": 660.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
-  "KJkDs0dbsYQ": {
-   "ts": 1796844360.0,
-   "live": false,
-   "views": 8128.0,
-   "subs": 1620.0,
-   "dur": 759.0,
-   "age": false,
-   "at": 1796914806.2938313
   },
   "Zg2gz3VJHf4": {
    "ts": 1795438819.0,
@@ -42956,24 +42548,6 @@
    "age": false,
    "at": 1797093003.5404701
   },
-  "oY6WoNCB_f4": {
-   "ts": 1795058662.0,
-   "live": false,
-   "views": 1866219.0,
-   "subs": 7210000.0,
-   "dur": 31245.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
-  "6JZ1DS1Azt8": {
-   "ts": 1796905657.0,
-   "live": false,
-   "views": 2.0,
-   "subs": 33600.0,
-   "dur": 510.0,
-   "age": false,
-   "at": 1796914806.2938313
-  },
   "QKScPp0j_qM": {
    "ts": 1796483443.0,
    "live": false,
@@ -42983,15 +42557,6 @@
    "age": false,
    "at": 1797163205.9441159
   },
-  "P21KBIEvsvU": {
-   "ts": 1795726504.0,
-   "live": false,
-   "views": 155008.0,
-   "subs": 4530.0,
-   "dur": 880.0,
-   "age": false,
-   "at": 1796916604.8788674
-  },
   "XKLIagEkVYg": {
    "ts": 1796909140.0,
    "live": false,
@@ -43000,15 +42565,6 @@
    "dur": 520.0,
    "age": false,
    "at": 1797163205.9441159
-  },
-  "qHoSGF92Kvs": {
-   "ts": 1795262420.0,
-   "live": false,
-   "views": 92629.0,
-   "subs": 1100000.0,
-   "dur": 1467.0,
-   "age": false,
-   "at": 1796916604.8788674
   },
   "FahYuxmzsrw": {
    "ts": 1796831283.0,
@@ -43040,11 +42596,11 @@
   "A1ZEVyfBgOA": {
    "ts": 1796734823.0,
    "live": false,
-   "views": 82338.0,
-   "subs": 2240.0,
+   "views": 108790.0,
+   "subs": 2520.0,
    "dur": 276.0,
    "age": false,
-   "at": 1796990408.4887516
+   "at": 1797170405.2132194
   },
   "mQ8s3nL80y0": {
    "ts": 1795733124.0,
@@ -43112,20 +42668,20 @@
   "KnNuDfq8eiY": {
    "ts": 1796854510.0,
    "live": false,
-   "views": 631581.0,
-   "subs": 702000.0,
+   "views": 663828.0,
+   "subs": 703000.0,
    "dur": 3657.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797166805.474466
   },
   "WJfY8UjSM6M": {
    "ts": 1795175458.0,
    "live": false,
-   "views": 59936.0,
+   "views": 59962.0,
    "subs": 763000.0,
    "dur": 13933.0,
    "age": false,
-   "at": 1797098404.2962627
+   "at": 1797166805.474466
   },
   "QDUDnv3WbqY": {
    "ts": 1795605824.0,
@@ -43166,20 +42722,20 @@
   "-QqDGYHHAvo": {
    "ts": 1796909997.0,
    "live": false,
-   "views": 664240.0,
+   "views": 695745.0,
    "subs": 2390000.0,
    "dur": 832.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "56L3U_dsw8Q": {
    "ts": 1796907144.0,
    "live": false,
-   "views": 57271.0,
-   "subs": 709.0,
+   "views": 61281.0,
+   "subs": 721.0,
    "dur": 538.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "H7jkf7d_FRs": {
    "ts": 1796087737.0,
@@ -43242,7 +42798,7 @@
    "subs": 1.0,
    "dur": 7609.0,
    "age": false,
-   "at": 1797036094.369636
+   "at": 1797174005.0379574
   },
   "eLpqunW-jJg": {
    "ts": 1796757792.0,
@@ -43274,11 +42830,11 @@
   "9hy3t8SBWBo": {
    "ts": 1796839213.0,
    "live": false,
-   "views": 103078.0,
+   "views": 112263.0,
    "subs": 486000.0,
    "dur": 581.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "zO1RTW1ZfqI": {
    "ts": 1796865362.0,
@@ -43337,11 +42893,11 @@
   "eIwEkz-vkj4": {
    "ts": 1796875866.0,
    "live": false,
-   "views": 379632.0,
-   "subs": 2440000.0,
+   "views": 451240.0,
+   "subs": 2450000.0,
    "dur": 1298.0,
    "age": false,
-   "at": 1797039004.9931405
+   "at": 1797177605.175933
   },
   "JVtS6rp-3Wk": {
    "ts": 1796907602.0,
@@ -43742,11 +43298,11 @@
   "B8T0lsVPXG8": {
    "ts": 1796335447.0,
    "live": false,
-   "views": 207726.0,
+   "views": 223535.0,
    "subs": 20100000.0,
    "dur": 527.0,
    "age": false,
-   "at": 1796992206.0067062
+   "at": 1797165005.7871346
   },
   "7_28iRdz06g": {
    "ts": 1795011964.0,
@@ -43760,11 +43316,11 @@
   "Fudz2pvnJmk": {
    "ts": 1795042772.0,
    "live": false,
-   "views": 51735.0,
+   "views": 52433.0,
    "subs": 61400.0,
    "dur": 28143.0,
    "age": false,
-   "at": 1796938204.6194177
+   "at": 1797165005.7871346
   },
   "f4PV6oWXo-Y": {
    "ts": 1795186824.0,
@@ -43904,11 +43460,11 @@
   "fW6-PKcs7DY": {
    "ts": 1796930014.0,
    "live": false,
-   "views": 31008.0,
+   "views": 38872.0,
    "subs": 470000.0,
    "dur": 981.0,
    "age": false,
-   "at": 1797127205.7565517
+   "at": 1797176539.738856
   },
   "iDa2xpefDSg": {
    "ts": 1795726898.0,
@@ -44255,11 +43811,11 @@
   "NuuGDSumo8Y": {
    "ts": 1795022462.0,
    "live": false,
-   "views": 369160.0,
-   "subs": 267.0,
+   "views": 371688.0,
+   "subs": 271.0,
    "dur": 1031.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797172203.876453
   },
   "UWZ5ZnvCCPA": {
    "ts": 1796608981.0,
@@ -44273,20 +43829,20 @@
   "2EaoIgWAW5g": {
    "ts": 1795070996.0,
    "live": false,
-   "views": 546854.0,
+   "views": 548115.0,
    "subs": 13400.0,
    "dur": 37513.0,
    "age": false,
-   "at": 1797076806.1241114
+   "at": 1797172203.876453
   },
   "EMyx6GqfoW4": {
    "ts": 1796929232.0,
    "live": false,
-   "views": 22296.0,
-   "subs": 74800.0,
+   "views": 31764.0,
+   "subs": 74900.0,
    "dur": 11816.0,
    "age": false,
-   "at": 1797024605.0408092
+   "at": 1797168604.8788378
   },
   "hI4k9ewBEFA": {
    "ts": 1795194005.0,
@@ -44309,11 +43865,11 @@
   "wFq3jexiivw": {
    "ts": 1796672074.0,
    "live": false,
-   "views": 1302785.0,
-   "subs": 269000.0,
+   "views": 1477689.0,
+   "subs": 270000.0,
    "dur": 1610.0,
    "age": false,
-   "at": 1797087605.4801974
+   "at": 1797176539.738856
   },
   "J7dPhIZ3Oxc": {
    "ts": 1796977843.0,
@@ -44354,11 +43910,11 @@
   "9vh7Q6rX1yo": {
    "ts": 1796937171.0,
    "live": false,
-   "views": 68289.0,
-   "subs": 738000.0,
+   "views": 70613.0,
+   "subs": 739000.0,
    "dur": 826.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797170405.2132194
   },
   "kEcLjM3cI9A": {
    "ts": 1796925601.0,
@@ -44426,11 +43982,11 @@
   "SPVQu8S55sk": {
    "ts": 1795802437.0,
    "live": false,
-   "views": 149353.0,
-   "subs": 41000.0,
+   "views": 153084.0,
+   "subs": 41100.0,
    "dur": 1294.0,
    "age": false,
-   "at": 1797017405.7308202
+   "at": 1797174005.0379574
   },
   "Y6CKW3yj6J8": {
    "ts": 1796746225.0,
@@ -44462,20 +44018,20 @@
   "Zh6VrJuW_i8": {
    "ts": 1795017324.0,
    "live": false,
-   "views": 686647.0,
+   "views": 690763.0,
    "subs": 4170000.0,
    "dur": 1068.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "51LHjwiCzE8": {
    "ts": 1796943623.0,
    "live": false,
-   "views": 37781.0,
-   "subs": 620000.0,
+   "views": 44990.0,
+   "subs": 621000.0,
    "dur": 297.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "OVg4lvmqa5g": {
    "ts": 1796942049.0,
@@ -44957,20 +44513,20 @@
   "4bbYR_XZ7n0": {
    "ts": 1797001211.0,
    "live": false,
-   "views": 160884.0,
+   "views": 189499.0,
    "subs": 14100000.0,
    "dur": 3621.0,
    "age": false,
-   "at": 1797100203.6924057
+   "at": 1797168604.8788378
   },
   "FvbVccBoVds": {
    "ts": 1795134122.0,
    "live": false,
-   "views": 1278016.0,
+   "views": 1280487.0,
    "subs": 19600.0,
    "dur": 542.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797165005.7871346
   },
   "dBCh9I6Ui7Y": {
    "ts": 1795098738.0,
@@ -45038,11 +44594,11 @@
   "yjwyww44QUg": {
    "ts": 1796818577.0,
    "live": false,
-   "views": 11632.0,
-   "subs": 3610.0,
+   "views": 23436.0,
+   "subs": 3700.0,
    "dur": 804.0,
    "age": false,
-   "at": 1797030006.4112573
+   "at": 1797166805.474466
   },
   "74gz64vFzdM": {
    "ts": 1795267832.0,
@@ -45137,20 +44693,20 @@
   "sEvYI9GodZw": {
    "ts": 1796940007.0,
    "live": false,
-   "views": 34574.0,
-   "subs": 22100.0,
+   "views": 177227.0,
+   "subs": 24000.0,
    "dur": 2729.0,
    "age": false,
-   "at": 1797010205.4816537
+   "at": 1797168604.8788378
   },
   "lWQkMKZRpWI": {
    "ts": 1796947766.0,
    "live": false,
-   "views": 65360.0,
+   "views": 74529.0,
    "subs": 2570000.0,
    "dur": 6895.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "RQ61PTNBmvc": {
    "ts": 1795348834.0,
@@ -45164,11 +44720,11 @@
   "9a7AaqBVzhE": {
    "ts": 1796960731.0,
    "live": false,
-   "views": 32425.0,
+   "views": 41431.0,
    "subs": 333000.0,
    "dur": 796.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797172203.876453
   },
   "uGZ_gptlZEU": {
    "ts": 1796821233.0,
@@ -45227,11 +44783,11 @@
   "kR8bhkVAgBY": {
    "ts": 1795016810.0,
    "live": false,
-   "views": 2295881.0,
+   "views": 2321887.0,
    "subs": 4220000.0,
    "dur": 2090.0,
    "age": false,
-   "at": 1797015605.7107208
+   "at": 1797172203.876453
   },
   "nZMMcY67GoI": {
    "ts": 1795237986.0,
@@ -45272,11 +44828,11 @@
   "qagUpGHkFvY": {
    "ts": 1796968736.0,
    "live": false,
-   "views": 26357.0,
-   "subs": 167000.0,
+   "views": 130920.0,
+   "subs": 168000.0,
    "dur": 122.0,
    "age": false,
-   "at": 1797019205.8605099
+   "at": 1797176539.738856
   },
   "lRfM3ovenfY": {
    "ts": 1796994014.0,
@@ -45290,20 +44846,20 @@
   "XZLRiN_ta_Y": {
    "ts": 1797008955.0,
    "live": false,
-   "views": 34150.0,
-   "subs": 738000.0,
+   "views": 45317.0,
+   "subs": 739000.0,
    "dur": 680.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "Awnep3AOLtQ": {
    "ts": 1797010330.0,
    "live": false,
-   "views": 26192.0,
+   "views": 35895.0,
    "subs": 188000.0,
    "dur": 982.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797176539.738856
   },
   "KzKFKVAxt0c": {
    "ts": 1795377882.0,
@@ -45317,11 +44873,11 @@
   "LjAm__FWPug": {
    "ts": 1797012302.0,
    "live": false,
-   "views": 96914.0,
+   "views": 114774.0,
    "subs": 2360000.0,
    "dur": 775.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797177605.175933
   },
   "bKUjPX46Pb8": {
    "ts": 1796901199.0,
@@ -45362,11 +44918,11 @@
   "vsjxOOtjMVQ": {
    "ts": 1797001207.0,
    "live": false,
-   "views": 64074.0,
+   "views": 72685.0,
    "subs": 20100000.0,
    "dur": 528.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "bPZuh3AVTGw": {
    "ts": 1797012030.0,
@@ -45380,11 +44936,11 @@
   "630BqbOSVRI": {
    "ts": 1795093208.0,
    "live": false,
-   "views": 147769.0,
+   "views": 147992.0,
    "subs": 486000.0,
    "dur": 188.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "THRp7iAboYM": {
    "ts": 1795522195.0,
@@ -45578,11 +45134,11 @@
   "dckQ56Ro5_0": {
    "ts": 1795408284.0,
    "live": false,
-   "views": 142888.0,
+   "views": 145817.0,
    "subs": 4170000.0,
    "dur": 837.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797176539.738856
   },
   "0XW9_SpI72c": {
    "ts": 1795121803.0,
@@ -45596,11 +45152,11 @@
   "QoZCgFF_bXA": {
    "ts": 1796497905.0,
    "live": false,
-   "views": 839595.0,
+   "views": 853292.0,
    "subs": 8130000.0,
    "dur": 905.0,
    "age": false,
-   "at": 1797114603.6028488
+   "at": 1797166805.474466
   },
   "TH3JptU3FFw": {
    "ts": 1796635149.0,
@@ -45614,11 +45170,11 @@
   "C-d9-wK-AUY": {
    "ts": 1797026649.0,
    "live": false,
-   "views": 208460.0,
-   "subs": 702000.0,
+   "views": 275018.0,
+   "subs": 703000.0,
    "dur": 3609.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "U974hd_N71k": {
    "ts": 1795154398.0,
@@ -45632,20 +45188,20 @@
   "0RpkvxLleug": {
    "ts": 1797018489.0,
    "live": false,
-   "views": 136832.0,
+   "views": 183736.0,
    "subs": 164000.0,
    "dur": 3285.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797166805.474466
   },
   "mghhlMi5-vI": {
    "ts": 1795624395.0,
    "live": false,
-   "views": 1247262.0,
-   "subs": 85700.0,
+   "views": 1254045.0,
+   "subs": 86200.0,
    "dur": 2311.0,
    "age": false,
-   "at": 1797118203.6540732
+   "at": 1797168604.8788378
   },
   "ZAIsPuXSabQ": {
    "ts": 1796994029.0,
@@ -45668,11 +45224,11 @@
   "WcGjWr64gr0": {
    "ts": 1797017691.0,
    "live": false,
-   "views": 61575.0,
+   "views": 73833.0,
    "subs": 673000.0,
    "dur": 1551.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797170405.2132194
   },
   "XeIiSOGQxuU": {
    "ts": 1795050015.0,
@@ -45713,11 +45269,11 @@
   "mY1M6iW_hnM": {
    "ts": 1796857420.0,
    "live": false,
-   "views": 69807.0,
-   "subs": 577000.0,
+   "views": 116106.0,
+   "subs": 578000.0,
    "dur": 343.0,
    "age": false,
-   "at": 1797037205.1851888
+   "at": 1797176539.738856
   },
   "2JVS0FH1uLI": {
    "ts": 1796947213.0,
@@ -45776,11 +45332,11 @@
   "L8QgWR4oxIM": {
    "ts": 1797024949.0,
    "live": false,
-   "views": 98258.0,
+   "views": 116721.0,
    "subs": 2910000.0,
    "dur": 2769.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "6dLpDhdmv7U": {
    "ts": 1796141548.0,
@@ -45803,11 +45359,11 @@
   "LOai-SBOeW0": {
    "ts": 1797018570.0,
    "live": false,
-   "views": 44234.0,
-   "subs": 379.0,
+   "views": 58509.0,
+   "subs": 439.0,
    "dur": 679.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "H9PFD27cn7I": {
    "ts": 1796352885.0,
@@ -45830,11 +45386,11 @@
   "gOshEEbeLVM": {
    "ts": 1796859029.0,
    "live": false,
-   "views": 32638.0,
+   "views": 39289.0,
    "subs": 853000.0,
    "dur": 342.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "81bZtfJhrFg": {
    "ts": 1797016012.0,
@@ -46064,11 +45620,11 @@
   "38DSzmnF0U0": {
    "ts": 1796769127.0,
    "live": false,
-   "views": 1287665.0,
+   "views": 1510093.0,
    "subs": 5040000.0,
    "dur": 1197.0,
    "age": false,
-   "at": 1797121804.904808
+   "at": 1797166805.474466
   },
   "KiPjx0gjCeo": {
    "ts": 1796350029.0,
@@ -46091,11 +45647,11 @@
   "yIQa0_y3PtE": {
    "ts": 1797033620.0,
    "live": false,
-   "views": 59845.0,
+   "views": 86638.0,
    "subs": 20100000.0,
    "dur": 166.0,
    "age": false,
-   "at": 1797078605.3470523
+   "at": 1797168604.8788378
   },
   "IYkPs9LeV_A": {
    "ts": 1796943497.0,
@@ -46235,11 +45791,11 @@
   "kh-TdEg1KIo": {
    "ts": 1797054253.0,
    "live": false,
-   "views": 22821.0,
+   "views": 52915.0,
    "subs": 168000.0,
    "dur": 917.0,
    "age": false,
-   "at": 1797111003.7715561
+   "at": 1797176539.738856
   },
   "KJx_cWPnjGk": {
    "ts": 1796400035.0,
@@ -46271,11 +45827,11 @@
   "WH6vDjo-wpc": {
    "ts": 1797048718.0,
    "live": false,
-   "views": 43334.0,
+   "views": 68366.0,
    "subs": 628000.0,
    "dur": 537.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "rqiSTnp9r-0": {
    "ts": 1797048925.0,
@@ -46325,11 +45881,11 @@
   "zr0hDuW4g98": {
    "ts": 1796997419.0,
    "live": false,
-   "views": 82462.0,
-   "subs": 38300.0,
+   "views": 151270.0,
+   "subs": 38400.0,
    "dur": 750.0,
    "age": false,
-   "at": 1797112804.8234289
+   "at": 1797172203.876453
   },
   "CavHi-rD6mw": {
    "ts": 1795880833.0,
@@ -46604,11 +46160,11 @@
   "FVYDZhayC7M": {
    "ts": 1796983806.0,
    "live": false,
-   "views": 818750.0,
-   "subs": 738000.0,
+   "views": 984697.0,
+   "subs": 739000.0,
    "dur": 1377.0,
    "age": false,
-   "at": 1797098404.2962627
+   "at": 1797166805.474466
   },
   "fZ42SiHMnmA": {
    "ts": 1796146396.0,
@@ -46658,20 +46214,20 @@
   "zVF7rU0fLOw": {
    "ts": 1796918430.0,
    "live": false,
-   "views": 63308.0,
+   "views": 70917.0,
    "subs": 23300000.0,
    "dur": 1278.0,
    "age": false,
-   "at": 1797100203.6924057
+   "at": 1797168604.8788378
   },
   "IES4jGu-FVs": {
    "ts": 1795629620.0,
    "live": false,
-   "views": 722112.0,
+   "views": 729441.0,
    "subs": 1540000.0,
    "dur": 1075.0,
    "age": false,
-   "at": 1797100203.6924057
+   "at": 1797165005.7871346
   },
   "WyBdGfKSmCo": {
    "ts": 1795375186.0,
@@ -46712,11 +46268,11 @@
   "MM3WlthzYNY": {
    "ts": 1797094981.0,
    "live": false,
-   "views": 2265.0,
-   "subs": 738000.0,
+   "views": 94408.0,
+   "subs": 739000.0,
    "dur": 672.0,
    "age": false,
-   "at": 1797102004.1122003
+   "at": 1797168604.8788378
   },
   "6K9fFLZ3e6Q": {
    "ts": 1794560431.0,
@@ -46748,11 +46304,11 @@
   "4vM__VSbByc": {
    "ts": 1797092934.0,
    "live": false,
-   "views": 1336.0,
+   "views": 33128.0,
    "subs": 122000.0,
    "dur": 111210.0,
    "age": false,
-   "at": 1797103804.5308294
+   "at": 1797165005.7871346
   },
   "J7CyShoL_a4": {
    "ts": 1796836248.0,
@@ -46847,11 +46403,11 @@
   "dr6p-hSjej8": {
    "ts": 1797087294.0,
    "live": false,
-   "views": 7933.0,
+   "views": 45931.0,
    "subs": 118000.0,
    "dur": 512.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797176539.738856
   },
   "jD7_zmcVuEM": {
    "ts": 1797047805.0,
@@ -46892,11 +46448,11 @@
   "OZGqIQ2Mh_E": {
    "ts": 1796698806.0,
    "live": false,
-   "views": 55098.0,
-   "subs": 755.0,
+   "views": 58040.0,
+   "subs": 834.0,
    "dur": 609.0,
    "age": false,
-   "at": 1797107403.7977934
+   "at": 1797177605.175933
   },
   "RFncflswZoY": {
    "ts": 1796918431.0,
@@ -46937,11 +46493,11 @@
   "kOZh1Gqkl6g": {
    "ts": 1797090521.0,
    "live": false,
-   "views": 32598.0,
-   "subs": 562000.0,
+   "views": 271819.0,
+   "subs": 563000.0,
    "dur": 745.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "FOmyUIgPl-s": {
    "ts": 1796835761.0,
@@ -46964,11 +46520,11 @@
   "w4pDzcpfOp4": {
    "ts": 1797104335.0,
    "live": false,
-   "views": 403.0,
+   "views": 13798.0,
    "subs": 2640000.0,
    "dur": 1578.0,
    "age": false,
-   "at": 1797109204.6079302
+   "at": 1797177605.175933
   },
   "UI6CUU08-rA": {
    "ts": 1797098403.0,
@@ -47162,11 +46718,11 @@
   "0-DbFgPfz6k": {
    "ts": 1796174122.0,
    "live": false,
-   "views": 2790519.0,
+   "views": 2803814.0,
    "subs": 18300000.0,
    "dur": 1114.0,
    "age": false,
-   "at": 1797114603.6028488
+   "at": 1797170405.2132194
   },
   "unQFNN9Eo9I": {
    "ts": 1795604736.0,
@@ -47180,11 +46736,11 @@
   "1ReyVNDmwS4": {
    "ts": 1795186828.0,
    "live": false,
-   "views": 841624.0,
+   "views": 843163.0,
    "subs": 146000.0,
    "dur": 801.0,
    "age": false,
-   "at": 1797116404.852952
+   "at": 1797165005.7871346
   },
   "ktp7cz7FbhA": {
    "ts": 1797114244.0,
@@ -47216,11 +46772,11 @@
   "P1YTXjZRUpw": {
    "ts": 1794668406.0,
    "live": false,
-   "views": 71619.0,
+   "views": 71623.0,
    "subs": 25700.0,
    "dur": 1275.0,
    "age": false,
-   "at": 1797120004.1187425
+   "at": 1797168604.8788378
   },
   "BuoEBQYYVYI": {
    "ts": 1795530314.0,
@@ -47241,13 +46797,13 @@
    "at": 1797121804.904808
   },
   "Sw7B2QUrKNo": {
-   "ts": 1797117130.0,
-   "live": true,
-   "views": 2743.0,
+   "ts": 1797138005.0,
+   "live": false,
+   "views": 35501.0,
    "subs": 188000.0,
-   "dur": null,
+   "dur": 18264.0,
    "age": false,
-   "at": 1797123604.6824157
+   "at": 1797168604.8788378
   },
   "IeI9gjKU2o0": {
    "ts": 1795268090.0,
@@ -47297,11 +46853,11 @@
   "_d4VDk4_j60": {
    "ts": 1795138831.0,
    "live": false,
-   "views": 1270390.0,
-   "subs": 351.0,
+   "views": 1301122.0,
+   "subs": 355.0,
    "dur": 407.0,
    "age": false,
-   "at": 1797125405.0004086
+   "at": 1797174005.0379574
   },
   "uKtzJDNacYE": {
    "ts": 1797098408.0,
@@ -47351,11 +46907,11 @@
   "1tUA4iX4ObM": {
    "ts": 1796983065.0,
    "live": false,
-   "views": 13349.0,
-   "subs": 44100.0,
+   "views": 20460.0,
+   "subs": 44200.0,
    "dur": 290.0,
    "age": false,
-   "at": 1797129003.9107242
+   "at": 1797177605.175933
   },
   "TZZQOq-_Xpo": {
    "ts": 1797087031.0,
@@ -47815,6 +47371,357 @@
    "dur": 1252.0,
    "age": false,
    "at": 1797163205.9441159
+  },
+  "r3oAEokOT5w": {
+   "ts": 1795195662.0,
+   "live": false,
+   "views": 2816043.0,
+   "subs": 44800.0,
+   "dur": 981.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "3upEvj2bKV8": {
+   "ts": 1796254417.0,
+   "live": false,
+   "views": 309152.0,
+   "subs": 5770000.0,
+   "dur": 4045.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "rzbNsTljYZI": {
+   "ts": 1795723679.0,
+   "live": false,
+   "views": 686528.0,
+   "subs": 333000.0,
+   "dur": 815.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "PDEcNUAx7Dk": {
+   "ts": 1795487419.0,
+   "live": false,
+   "views": 409252.0,
+   "subs": 13600.0,
+   "dur": 855.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "lkAAitXY1_8": {
+   "ts": 1797026430.0,
+   "live": false,
+   "views": 309557.0,
+   "subs": 2390000.0,
+   "dur": 915.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "wxGSCo4AJhg": {
+   "ts": 1797132608.0,
+   "live": false,
+   "views": 3151953.0,
+   "subs": 54200000.0,
+   "dur": 4151.0,
+   "age": false,
+   "at": 1797165005.7871346
+  },
+  "bI_iL-jWTK8": {
+   "ts": 1796578415.0,
+   "live": false,
+   "views": 32313.0,
+   "subs": 508000.0,
+   "dur": 3148.0,
+   "age": false,
+   "at": 1797166805.474466
+  },
+  "fZve3q8Xw8s": {
+   "ts": 1796216401.0,
+   "live": false,
+   "views": 18521.0,
+   "subs": 508000.0,
+   "dur": 3517.0,
+   "age": false,
+   "at": 1797166805.474466
+  },
+  "uJW-iSV1MAA": {
+   "ts": 1796058021.0,
+   "live": false,
+   "views": 129285.0,
+   "subs": 1780.0,
+   "dur": 1055.0,
+   "age": false,
+   "at": 1797166805.474466
+  },
+  "x--7zbfGFbw": {
+   "ts": 1797166417.0,
+   "live": false,
+   "views": 7846.0,
+   "subs": 2400000.0,
+   "dur": 1051.0,
+   "age": false,
+   "at": 1797168604.8788378
+  },
+  "lWWRnZGjvMo": {
+   "ts": 1796764647.0,
+   "live": false,
+   "views": 190003.0,
+   "subs": 590000.0,
+   "dur": 1132.0,
+   "age": false,
+   "at": 1797168604.8788378
+  },
+  "Pa95531QZY0": {
+   "ts": 1796952860.0,
+   "live": false,
+   "views": 29773.0,
+   "subs": 13600.0,
+   "dur": 795.0,
+   "age": false,
+   "at": 1797168604.8788378
+  },
+  "WB9cv-JacT8": {
+   "ts": 1795360453.0,
+   "live": false,
+   "views": 20012.0,
+   "subs": 60.0,
+   "dur": 1091.0,
+   "age": false,
+   "at": 1797168604.8788378
+  },
+  "iiZ2HHcmXfU": {
+   "ts": 1796345558.0,
+   "live": false,
+   "views": 50672.0,
+   "subs": 17400.0,
+   "dur": 653.0,
+   "age": false,
+   "at": 1797168604.8788378
+  },
+  "6YUuyIXQSC0": {
+   "ts": 1796943633.0,
+   "live": false,
+   "views": 60104.0,
+   "subs": 621000.0,
+   "dur": 281.0,
+   "age": false,
+   "at": 1797170405.2132194
+  },
+  "165i-sdItco": {
+   "ts": 1795236144.0,
+   "live": false,
+   "views": 407975.0,
+   "subs": 878000.0,
+   "dur": 933.0,
+   "age": false,
+   "at": 1797170405.2132194
+  },
+  "4NahF3c_YhQ": {
+   "ts": 1796650089.0,
+   "live": false,
+   "views": 18086.0,
+   "subs": 837.0,
+   "dur": 727.0,
+   "age": false,
+   "at": 1797170405.2132194
+  },
+  "oWojm3YEBjQ": {
+   "ts": 1796561674.0,
+   "live": false,
+   "views": 81532.0,
+   "subs": 1090.0,
+   "dur": 2025.0,
+   "age": false,
+   "at": 1797170405.2132194
+  },
+  "pUi_z04neK4": {
+   "ts": 1794901319.0,
+   "live": false,
+   "views": 195383.0,
+   "subs": 2450000.0,
+   "dur": 1350.0,
+   "age": false,
+   "at": 1797172203.876453
+  },
+  "Sz1Dx4h2ldg": {
+   "ts": 1796441083.0,
+   "live": false,
+   "views": 876605.0,
+   "subs": 411000.0,
+   "dur": 1231.0,
+   "age": false,
+   "at": 1797172203.876453
+  },
+  "aJMoKGmLos0": {
+   "ts": 1794781679.0,
+   "live": false,
+   "views": 2958416.0,
+   "subs": 411000.0,
+   "dur": 717.0,
+   "age": false,
+   "at": 1797172203.876453
+  },
+  "-0S8VyN0ZI8": {
+   "ts": 1795035633.0,
+   "live": false,
+   "views": 66496.0,
+   "subs": 63300.0,
+   "dur": 3431.0,
+   "age": false,
+   "at": 1797172203.876453
+  },
+  "lGAxJFIDxKk": {
+   "ts": 1796563229.0,
+   "live": false,
+   "views": 82273.0,
+   "subs": 816000.0,
+   "dur": 3462.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "C5Evkc3cIrQ": {
+   "ts": 1795381803.0,
+   "live": false,
+   "views": 67958.0,
+   "subs": 46000.0,
+   "dur": 1820.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "1k_jDk8XLd8": {
+   "ts": 1795121090.0,
+   "live": false,
+   "views": 529790.0,
+   "subs": 2640000.0,
+   "dur": 907.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "m-K7USx1qWM": {
+   "ts": 1795456670.0,
+   "live": false,
+   "views": 248597.0,
+   "subs": 578000.0,
+   "dur": 795.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "gZhYfI71Y3o": {
+   "ts": 1797117942.0,
+   "live": false,
+   "views": 28918.0,
+   "subs": 40900.0,
+   "dur": 2242.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "6XYYkYAb7Uk": {
+   "ts": 1797015926.0,
+   "live": false,
+   "views": 153650.0,
+   "subs": 5770000.0,
+   "dur": 1652.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "qHNhefnoNJw": {
+   "ts": 1796860231.0,
+   "live": false,
+   "views": 168199.0,
+   "subs": 5770000.0,
+   "dur": 2620.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "jWhq6eJ551I": {
+   "ts": 1796565620.0,
+   "live": false,
+   "views": 1099880.0,
+   "subs": 1070000.0,
+   "dur": 2265.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "nRmOrIn-_M8": {
+   "ts": 1797145235.0,
+   "live": false,
+   "views": 21143.0,
+   "subs": 156000.0,
+   "dur": 511.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "tBxmRlWHtxc": {
+   "ts": 1797095800.0,
+   "live": false,
+   "views": 14322.0,
+   "subs": 45400.0,
+   "dur": 482.0,
+   "age": false,
+   "at": 1797176539.738856
+  },
+  "BDOmLSjChmo": {
+   "ts": 1797136260.0,
+   "live": false,
+   "views": 112588.0,
+   "subs": 2910000.0,
+   "dur": 838.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "qEtPyPyw2qk": {
+   "ts": 1796830424.0,
+   "live": false,
+   "views": 14797.0,
+   "subs": 29200.0,
+   "dur": 616.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "huPK_IqguZc": {
+   "ts": 1797108225.0,
+   "live": false,
+   "views": 52913.0,
+   "subs": 197000.0,
+   "dur": 627.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "UGUvQMJ4u7k": {
+   "ts": 1797174020.0,
+   "live": false,
+   "views": 967.0,
+   "subs": 20100000.0,
+   "dur": 3027.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "r2eajySyxfs": {
+   "ts": 1796831213.0,
+   "live": false,
+   "views": 48921.0,
+   "subs": 1510000.0,
+   "dur": 1760.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "2ZcDlsbyINM": {
+   "ts": 1796516148.0,
+   "live": false,
+   "views": 2996.0,
+   "subs": 47900.0,
+   "dur": 856.0,
+   "age": false,
+   "at": 1797177605.175933
+  },
+  "DbIvS88icDE": {
+   "ts": 1794695905.0,
+   "live": true,
+   "views": 16851.0,
+   "subs": 6160.0,
+   "dur": null,
+   "age": false,
+   "at": 1797177605.175933
   }
  }
 }

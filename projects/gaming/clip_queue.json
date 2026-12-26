@@ -82925,7 +82925,13 @@
    "credits": 0,
    "made_by": null,
    "forced_route": null,
-   "stage": "discovered"
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,390,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   },
   "wxGSCo4AJhg": {
    "id": "wxGSCo4AJhg",
@@ -82951,7 +82957,287 @@
    "credits": 0,
    "made_by": null,
    "forced_route": null,
-   "stage": "discovered"
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 54,200,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "x--7zbfGFbw": {
+   "id": "x--7zbfGFbw",
+   "url": "https://www.youtube.com/watch?v=x--7zbfGFbw",
+   "title": "GTA 6 - The Unlikeable Masterpiece",
+   "channel": "DarkViperAU",
+   "cid": "UCV6mNrW8CrmWtcxWfQXy11g",
+   "subs": 2400000.0,
+   "views": 7764,
+   "dur": 1052,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 7764.0,
+   "history": [
+    {
+     "t": "2026-12-13T08:31:20-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,400,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
+  },
+  "6XYYkYAb7Uk": {
+   "id": "6XYYkYAb7Uk",
+   "url": "https://www.youtube.com/watch?v=6XYYkYAb7Uk",
+   "title": "GTA 6 - What Happens if you Fail the Sinfrontera Heist? (Alternate Ending)",
+   "channel": "TmarTn2",
+   "cid": "UC36MGPfPwOWafAXauiV4LdA",
+   "subs": 5770000.0,
+   "views": 153650,
+   "dur": 1652,
+   "type": "gameplay",
+   "live": false,
+   "spoiler": true,
+   "age_restricted": false,
+   "vph": 3443.9145987109973,
+   "history": [
+    {
+     "t": "2026-12-13T10:43:49-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-13T10:43:54-05:00",
+     "stage": "skipped",
+     "note": "auto: spoiler-risk / cutscene-ending title, never queued"
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped"
+  },
+  "nRmOrIn-_M8": {
+   "id": "nRmOrIn-_M8",
+   "url": "https://www.youtube.com/watch?v=nRmOrIn-_M8",
+   "title": "*BEST WAY* GTA 6 FAST MONEY GLITCH - Simple Method! *No Car Dup* (Insane)",
+   "channel": "Musty Sky",
+   "cid": "UC6eHAehLoKYpDe2tEi6bVYA",
+   "subs": 156000.0,
+   "views": 21143,
+   "dur": 511,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2431.414628626548,
+   "history": [
+    {
+     "t": "2026-12-13T10:43:51-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 156,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "UGUvQMJ4u7k": {
+   "id": "UGUvQMJ4u7k",
+   "url": "https://www.youtube.com/watch?v=UGUvQMJ4u7k",
+   "title": "GTA 6 - All Kenton Quests and Treasure Locations",
+   "channel": "IGN",
+   "cid": "UCKy1dAqELo0zrOtPkf0eTMw",
+   "subs": 20100000.0,
+   "views": 959,
+   "dur": 3027,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 959.0,
+   "history": [
+    {
+     "t": "2026-12-13T11:01:28-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 20,100,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "WH6vDjo-wpc": {
+   "id": "WH6vDjo-wpc",
+   "url": "https://www.youtube.com/watch?v=WH6vDjo-wpc",
+   "title": "GTA 6 - All BULLETPROOF Cars & Locations!",
+   "channel": "Digital Car Addict",
+   "cid": "UCD9qy7cc3bb5rrMjJ9tRTTA",
+   "subs": 628000.0,
+   "views": 68366,
+   "dur": 537,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1909.5584818163875,
+   "history": [
+    {
+     "t": "2026-12-13T11:01:29-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 628,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "BDOmLSjChmo": {
+   "id": "BDOmLSjChmo",
+   "url": "https://www.youtube.com/watch?v=BDOmLSjChmo",
+   "title": "GTA 6: NEW SECRET ATLANTIS CITY DISCOVERED!",
+   "channel": "MrDalekJD",
+   "cid": "UCMUP9j-QidC_S0KLlO06uCg",
+   "subs": 2910000.0,
+   "views": 112588,
+   "dur": 838,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 9803.24284163048,
+   "history": [
+    {
+     "t": "2026-12-13T11:01:29-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "high",
+   "risk_why": [
+    "huge channel 2,910,000 subs"
+   ],
+   "route": "guide",
+   "hold": "channel_question"
+  },
+  "LOai-SBOeW0": {
+   "id": "LOai-SBOeW0",
+   "url": "https://www.youtube.com/watch?v=LOai-SBOeW0",
+   "title": "GTA 6 All 16 SCOOP Container Locations (Free Cars)",
+   "channel": "Vicenox",
+   "cid": "UCTv_sQ7LmK31BidphQhSo3g",
+   "subs": 439.0,
+   "views": 58509,
+   "dur": 680,
+   "type": "guide",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 1324.4390667941964,
+   "history": [
+    {
+     "t": "2026-12-13T11:01:33-05:00",
+     "stage": "discovered",
+     "note": ""
+    },
+    {
+     "t": "2026-12-13T11:01:33-05:00",
+     "stage": "routed",
+     "note": "guide risk=low (no flags)"
+    },
+    {
+     "t": "2026-12-13T11:01:45-05:00",
+     "stage": "skipped",
+     "note": "source gate: other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames) | The video shows gameplay and the map from GTA V, not GTA 6."
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "skipped",
+   "risk": "low",
+   "risk_why": [],
+   "route": "guide",
+   "gate": {
+    "verdict": "other_game",
+    "pass": false,
+    "watermark": "none",
+    "overlay_text": "heavy",
+    "gore_flag": false,
+    "reason": "The video shows gameplay and the map from GTA V, not GTA 6.",
+    "fail": "other_game, heavy overlay text, mixed footage (non-GTA6 or promo frames)",
+    "source": "gemini",
+    "model": "gemini-3.1-pro-preview",
+    "sheet": "/home/williamdownard/.openclaw/workspace/projects/gaming/out/queue/review/LOai-SBOeW0.source.jpg"
+   }
+  },
+  "huPK_IqguZc": {
+   "id": "huPK_IqguZc",
+   "url": "https://www.youtube.com/watch?v=huPK_IqguZc",
+   "title": "I Broke The GTA 6 Cross Map World Record AGAIN (5:58.22)",
+   "channel": "Mogi",
+   "cid": "UCDGdZ9h1v-nT_or_Lmxl4Ww",
+   "subs": 197000.0,
+   "views": 52879,
+   "dur": 627,
+   "type": "other",
+   "live": false,
+   "spoiler": false,
+   "age_restricted": false,
+   "vph": 2743.786642803434,
+   "history": [
+    {
+     "t": "2026-12-13T11:01:33-05:00",
+     "stage": "discovered",
+     "note": ""
+    }
+   ],
+   "credits": 0,
+   "made_by": null,
+   "forced_route": null,
+   "stage": "discovered",
+   "risk": "medium",
+   "risk_why": [
+    "large channel 197,000 subs"
+   ],
+   "route": "own_cut",
+   "hold": "channel_question"
   }
  },
  "channels": {
@@ -87584,6 +87870,19 @@
    "name": "Gaming and fix ",
    "skips": 0,
    "ignored": false
+  },
+  "UCTv_sQ7LmK31BidphQhSo3g": {
+   "name": "Vicenox",
+   "skips": 0,
+   "ignored": false
+  },
+  "UCDGdZ9h1v-nT_or_Lmxl4Ww": {
+   "name": "Mogi",
+   "skips": 0,
+   "ignored": false,
+   "question_sent": true,
+   "question_item": "huPK_IqguZc",
+   "held_silent": true
   }
  }
 }
