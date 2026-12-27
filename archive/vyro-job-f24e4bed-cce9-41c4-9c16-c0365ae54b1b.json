@@ -1,0 +1,72 @@
+{
+  "id": "f24e4bed-cce9-41c4-9c16-c0365ae54b1b",
+  "agentId": "main",
+  "name": "Vyro submit sweeper (10 min)",
+  "description": "Recurring submit sweeper (William 2026-11-09, built 2026-11-22): every 10 min 7 AM-10:50 PM ET runs scripts/vyro_sweep.py find; submits live unsubmitted TikToks to open joined Vyro campaigns by link paste. Config: vyro-sweep-config.json (set open=true per campaign). Replaces the old hourly job 768c132c (kept disabled). Silent unless it submitted or needs William.",
+  "enabled": false,
+  "createdAtMs": 1795352768821,
+  "schedule": {
+    "kind": "cron",
+    "expr": "*/10 7-22 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "You are the Vyro submit sweeper (script-runner). Workspace projects/clips: /home/williamdownard/.openclaw/workspace/projects/clips. William's rule (USER.md 2026-11-09): submit live TikTok posts only, to a Vyro campaign he has joined that is OPEN, link paste only (\"Submit post\" > \"Use a link instead\"), once per post, the first 3 posts per campaign (pending cap), stop quietly at 3 pending with 0 approved. Never Join, payouts, settings, connect, cash out, never delete a pending submission, never boost or promote a post.\n\n1. Run via exec: python3 -I /home/williamdownard/.openclaw/workspace/projects/clips/scripts/vyro_sweep.py find\n2. If the output is exactly NONE, reply exactly NO_REPLY. Do nothing else.\n3. Otherwise it prints JSON {candidates, notes}. For each candidate, oldest first, one at a time: open https://app.vyro.com/campaigns/add-clips in ONE browser tab (default profile, already signed in; reuse the tab, never open a second one). On the campaign's card confirm it still shows Live (not 'Submissions closed') and Pending is below 3; if not, run vyro_sweep.py mark <key> blocked \"campaign closed or pending cap\" and move on. Click that campaign's 'Submit post', choose 'Use a link instead', paste the candidate's exact link, confirm all the form's checks pass, submit. If a 'Wait before posting again' dialog appears: click Ok, run mark <key> blocked \"wait dialog\", STOP. For candidates with source yt-dlp the caption was already checked by the script. After submitting, verify the campaign's My submissions count rose, then run: python3 -I .../vyro_sweep.py mark <key> submitted \"<time ET>\". Never submit the same link twice; if unsure whether it went through, check My submissions first.\n4. STOP and send one short final message (this reply is delivered to William) on ANY unexpected prompt, error, payment/identity/tax/payout/terms screen, code or login prompt, or missing linked account. Do not retry.\n5. Final reply: if something was submitted, one line per submission (clip key, campaign, time ET); if only blocked/notes with nothing for William to decide, NO_REPLY; otherwise only what needs William.\nKeep it brief; this is a mechanical job.",
+    "model": "anthropic/claude-haiku-5-5",
+    "lightContext": true,
+    "toolsAllow": [
+      "*"
+    ]
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "5390086974"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "trusted"
+  },
+  "state": {
+    "lastRunAtMs": 1795407324195,
+    "lastRunStatus": "error",
+    "lastStatus": "error",
+    "lastDurationMs": 4403,
+    "lastDeliveryStatus": "unknown",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 10,
+    "consecutiveSkipped": 0,
+    "lastDiagnostics": {
+      "summary": "Failed to authenticate: OAuth session expired and could not be refreshed",
+      "entries": [
+        {
+          "ts": 1795407328366,
+          "source": "agent-run",
+          "severity": "error",
+          "message": "Failed to authenticate: OAuth session expired and could not be refreshed"
+        }
+      ]
+    },
+    "lastDiagnosticSummary": "Failed to authenticate: OAuth session expired and could not be refreshed",
+    "lastErrorReason": "auth",
+    "lastDeliveryError": "Failed to authenticate: OAuth session expired and could not be refreshed",
+    "lastFailureAlertAtMs": 1795387203066,
+    "lastError": "Failed to authenticate: OAuth session expired and could not be refreshed",
+    "autoDisabled": {
+      "reason": "consecutive-failures",
+      "atMs": 1795407328598,
+      "consecutiveErrors": 10
+    }
+  },
+  "updatedAtMs": 1795407328598,
+  "configRevision": "sha256:x40cxpmkAUhKg068d4kjOqKSXkB7xkkvl8p4pffGPf4",
+  "lastRunAtMs": 1795407324195,
+  "lastRunStatus": "error",
+  "lastRunError": "Failed to authenticate: OAuth session expired and could not be refreshed",
+  "lastDeliveryStatus": "unknown",
+  "lastDeliveryError": "Failed to authenticate: OAuth session expired and could not be refreshed",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}

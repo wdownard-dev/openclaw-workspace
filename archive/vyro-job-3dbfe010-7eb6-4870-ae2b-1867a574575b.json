@@ -1,0 +1,81 @@
+{
+  "id": "3dbfe010-7eb6-4870-ae2b-1867a574575b",
+  "owner": {
+    "agentId": "main",
+    "sessionKey": "agent:main:main",
+    "accountId": "default"
+  },
+  "agentId": "main",
+  "name": "Vyro campaign scout (daily)",
+  "description": "Re-enabled 2026-11-22 (Resume Vyro test). Scout scans Vyro campaigns read-only and reports new, ending-soon or nearly-spent ones. Test window Nov 22 - Dec 6 2026.",
+  "enabled": false,
+  "createdAtMs": 1792717319260,
+  "schedule": {
+    "kind": "cron",
+    "expr": "30 7 * * *",
+    "tz": "America/New_York"
+  },
+  "sessionTarget": "isolated",
+  "wakeMode": "now",
+  "payload": {
+    "kind": "agentTurn",
+    "message": "TELEGRAM HYGIENE (William, 2026-11-08): Send at most ONE message per run, and only for a finished result, a failure, or a decision William must make. Never send progress, status or 'in progress / retrying / working on it / digest follows' messages, and do not use the message tool mid-run for progress. If nothing is new or actionable, reply NO_REPLY. Non-urgent routine numbers belong in the 8:15 AM digest, not a separate message. When a decision is needed, name the specific clip or item and offer 2-3 clear options so he can answer in one word.\n\nDelegate to the scout agent: call sessions_spawn with agentId='scout', runTimeoutSeconds=2400 and this task: 'Run your Vyro campaign scouting duty (see your AGENTS.md, including the Vyro browser method: one pinned tab, write the report as you go). Read /home/williamdownard/.openclaw/workspace/projects/clips/campaigns/scout-report.md first to know what the last report said, then rescan every campaign (read-only, never click Join/Submit/payout/connect/cash-out, never type into forms; if signed out, report that and stop) and overwrite the report with a new ranked version including a What changed section. Return: the top 3 with one line each, any campaign ending within 3 days or over 80% paid out, any NEW campaign since the last report, and any change to a campaign William has joined (days left, percent paid, rules). Under 120 words.' When Scout's summary comes back: if nothing is new, nothing is ending within 3 days or over 80% paid out, and nothing changed for a joined campaign, reply exactly NO_REPLY. Otherwise send William a short Telegram-friendly message with the new or urgent items and your one-line recommendation. If Scout fails or times out, send William one short message saying so. Never join a campaign yourself.",
+    "lightContext": true,
+    "toolsAllow": [
+      "*"
+    ],
+    "model": "anthropic/claude-sonnet-5-5"
+  },
+  "delivery": {
+    "mode": "announce",
+    "channel": "telegram",
+    "to": "5390086974"
+  },
+  "scheduledToolPolicy": {
+    "version": 1,
+    "mode": "account",
+    "ownerSessionKey": "agent:main:main",
+    "ownerAccountId": "default"
+  },
+  "state": {
+    "lastRunAtMs": 1798029000032,
+    "lastRunStatus": "error",
+    "lastStatus": "error",
+    "lastDurationMs": 7630,
+    "lastDeliveryStatus": "unknown",
+    "lastFailureNotificationDeliveryStatus": "not-requested",
+    "consecutiveErrors": 10,
+    "consecutiveSkipped": 0,
+    "scheduleActivatedAtMs": 1795352779040,
+    "scheduleErrorCount": 0,
+    "lastDiagnostics": {
+      "summary": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing)",
+      "entries": [
+        {
+          "ts": 1798029007269,
+          "source": "agent-run",
+          "severity": "error",
+          "message": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing)"
+        }
+      ]
+    },
+    "lastDiagnosticSummary": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing)",
+    "lastErrorReason": "billing",
+    "lastDeliveryError": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing) | credit_balance_exhausted | ⚠️ openai (gpt-6.2-sol) returned a billing error — check your account's balance and usage limits before trying again.",
+    "lastFailureAlertAtMs": 1797424207818,
+    "lastError": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing) | credit_balance_exhausted | ⚠️ openai (gpt-6.2-sol) returned a billing error — check your account's balance and usage limits before trying again.",
+    "autoDisabled": {
+      "reason": "consecutive-failures",
+      "atMs": 1798029007662,
+      "consecutiveErrors": 10
+    }
+  },
+  "updatedAtMs": 1798029007662,
+  "configRevision": "sha256:TYvi8vQW2TzEUApc4cOihQNSFZWTe7vIypshu8r7e6Y",
+  "lastRunAtMs": 1798029000032,
+  "lastRunStatus": "error",
+  "lastRunError": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing) | credit_balance_exhausted | ⚠️ openai (gpt-6.2-sol) returned a billing error — check your account's balance and usage limits before trying again.",
+  "lastDeliveryStatus": "unknown",
+  "lastDeliveryError": "All models failed (2): anthropic/claude-sonnet-5-5: Your organization has disabled Claude subscription access for Claude Code · Use an Anthropic API key instead, or ask your admin to enable access (unknown) | openai/gpt-6.2-sol: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/. (billing) | credit_balance_exhausted | ⚠️ openai (gpt-6.2-sol) returned a billing error — check your account's balance and usage limits before trying again.",
+  "lastFailureNotificationDeliveryStatus": "not-requested"
+}
