@@ -1,0 +1,3 @@
+[main/sessions/main/48bc16a5-f733-450f-8be1-5872e2adb9f3#L3] Assistant: TV package with banners, dark/blurred. Nothing clears the bar. Log it. NO_REPLY
+[main/sessions/main/699939b2-6b71-4f89-9f71-d6a8e87e9c45#L3] Assistant: The process exited but the poll returned no output. I'll read the full log to get the TGSEND lines. NO_REPLY
+[main/sessions/main/a5d575a5-5d1a-4fc8-a472-9660ce6e51f1#L3] Assistant: Digest is empty, and the scan's detail step failed for all 300 videos (YouTube bot-check). So I'll send the one short error message. NO_REPLY
