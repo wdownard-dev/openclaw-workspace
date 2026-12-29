@@ -1,0 +1,6 @@
+[main/sessions/main/3c042fa2-cb36-4e6a-8ca7-b10ddf15c423#L3] Assistant: Queue holds 11 approved unbuilt topics (10 or more), so I'll send at most 2. NO_REPLY
+[main/sessions/main/baf8cd91-5cd0-468e-b2f8-0e1dce233c49#L3] Assistant: Let me run searches. NO_REPLY
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7795] User: callback_data: guide_ok_t90856d4
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7796] Assistant: Approved "The Shotgun They Couldn't Find". Its primary source is JoltzGTA, and the approved queue is now 12 unbuilt guides, about 3–4 days' worth. The scout is finding topics again, so the YouTube bot-check problem from yesterday's scan seems to have cleared.
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7797] User: callback_data: guide_ok_t10f5f8f
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7798] Assistant: Approved "Best Assault Rifle". Its primary source is Vexies, and the approved queue is now 13 unbuilt guides, about 3–4 days' worth.
