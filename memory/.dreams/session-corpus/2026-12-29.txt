@@ -1,0 +1,3 @@
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7841] User: callback_data: guide_ok_t80ce90d
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7849] User: callback_data: guide_ok_tdfb04f8
+[main/sessions/main/eefc8fc2-7227-4c48-bd30-7b316fa3642e#L7863] Assistant: Recorded both approvals: **Introduction to grind** and **Bullet Velocity Changes**. The queue now has **15 approved, unbuilt topics**. Neither was built or posted. The scout mislabeled both as car guides, so I’d verify what the footage actually covers before building e
